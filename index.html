@@ -4090,7 +4090,7 @@ window.VIRADA_QUENTE = {
       "sinal": "\"ponte preta\" em alta, 2 mil+ buscas nas últimas horas (Google Trends, Esportes, 10/12 às 10h49; rotina de tendências às 10h26). Manchete da coluna de Rodrigo Mattos entre as mais lidas do UOL (9/12, à noite); \"fair play\" e Anresf na home do ge (9/12). Sem termo próprio no Google Trends, que mede busca.",
       "redes": "Reel explicador: \"30 clubes querem tirar a Ponte Preta do campeonato. O crime? Ir à Justiça.\" O que é o fair play da CBF, por que a liminar irrita quem paga em dia e o que o Flamengo, que assinou, ganha com isso. Pergunta final: clube que deve pode se proteger na Justiça comum?",
       "uol": "Matéria de tribunal e dinheiro: a regra do Manual de Competições contra a liminar de recuperação judicial. Quem assinou, o que a denúncia pede, o que a Lei da SAF e a Lei de Falências garantem à Ponte e o precedente para Inter e Corinthians, também protegidos na Justiça. Ouvir Anresf, Ponte e um dos signatários.",
-      "fontes": "UOL (Rodrigo Mattos), 9/12: https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/09/clubes-preparam-denuncia-contra-ponte-preta-por-acao-anti-fair-play.htm ; ge, 9/12: https://ge.globo.com/futebol/noticia/2026/12/09/agencia-de-fair-play-descarta-adiamento-de-punicoes-a-clubes.ghtml"
+      "fontes": [{"nome": "UOL (Rodrigo Mattos), 9/12", "url": "https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/09/clubes-preparam-denuncia-contra-ponte-preta-por-acao-anti-fair-play.htm"}, {"nome": "ge, 9/12", "url": "https://ge.globo.com/futebol/noticia/2026/12/09/agencia-de-fair-play-descarta-adiamento-de-punicoes-a-clubes.ghtml"}]
     },
     {
       "id": "vasco-andrey-atletico",
@@ -6278,7 +6278,7 @@ window.VIRADA_CLASSICO = {
     }
     function card(t){
       var perguntas = (t.apuracao||[]).map(function(q){ return '<li>' + esc(q) + '</li>'; }).join("");
-      var fontes = (t.fontes||[]).map(function(f){ return link(f.url, f.nome); }).join(" · ");
+      var fontes = [].concat(t.fontes||[]).map(function(f){return typeof f==="string"?{nome:f}:f;}).map(function(f){ return link(f.url, f.nome); }).join(" · ");
       return '<div class="ideaCard">' +
         '<span class="athFmt">' + esc(t.pilar) + '</span>' + novoTag(t) +
         '<p class="ideaNew" style="margin-top:12px">' + esc(t.titulo) + '</p>' +
@@ -6447,7 +6447,7 @@ window.VIRADA_CLASSICO = {
           '<span>' + (r.fatos||[]).map(esc).join(" · ") + '</span></div>';
       }).join("") || '<p class="radarColSub">' + ((CAM.rota||[]).length ? 'A semana acabou. O próximo caminho sai no domingo à noite.' : 'Sai no domingo à noite.') + '</p>';
       document.getElementById("hotSlot").innerHTML = (HOT.temas||[]).filter(function(t){ return !venceu(t); }).map(function(t){
-        var fontes = (t.fontes||[]).map(function(f){ return link(f.url, f.nome); }).join(" · ");
+        var fontes = [].concat(t.fontes||[]).map(function(f){return typeof f==="string"?{nome:f}:f;}).map(function(f){ return link(f.url, f.nome); }).join(" · ");
         return '<div class="ideaCard">' +
           '<p class="ideaNew">' + esc(t.titulo) + novoTag(t) + '</p>' +
           '<p class="athHook">' + esc(t.quando) + '</p>' +
@@ -6586,7 +6586,7 @@ window.VIRADA_CLASSICO = {
           '</div>') +
         mais("O que levar e fontes",
           (e.levar ? '<p class="ideaOrig">' + esc(e.levar) + '</p>' : '') +
-          '<p class="matFontes">' + (e.fontes||[]).map(function(f){ return lk(f.url, f.nome); }).join(" · ") + '</p>') +
+          '<p class="matFontes">' + [].concat(e.fontes||[]).map(function(f){return typeof f==="string"?{nome:f}:f;}).map(function(f){ return lk(f.url, f.nome); }).join(" · ") + '</p>') +
         '<div class="ideaBtns"><button class="btn primary" type="button" data-input="' + esc(e.inputPronto) + '">Copiar roteiro</button></div>' +
       '</article>';
     }
@@ -6691,7 +6691,7 @@ window.VIRADA_CLASSICO = {
       document.getElementById("clsUpdated").textContent = "Some em " + fim.toLocaleDateString("pt-BR", {weekday:"long", day:"numeric", month:"numeric"});
     }
     document.getElementById("clsSlot").innerHTML = C.pautas.map(function(p){
-      var fontes = (p.fontes||[]).map(function(f){ return link(f.url, f.nome); }).join(" · ");
+      var fontes = [].concat(p.fontes||[]).map(function(f){return typeof f==="string"?{nome:f}:f;}).map(function(f){ return link(f.url, f.nome); }).join(" · ");
       return '<div class="ideaCard">' +
         '<span class="athFmt">' + esc(p.recorte) + '</span>' + novoTag(p) +
         '<p class="ideaNew" style="margin-top:12px">' + esc(p.titulo) + '</p>' +
