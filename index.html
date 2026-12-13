@@ -6794,16 +6794,9 @@ window.VIRADA_CLASSICO = {
     }).join("") || '<p class="radarColSub">Nada novo hoje.</p>';
   })();
 
-  /* ---------- Tendências de hoje (pedido do Igor em 2026-11-12): arquivo cifrado gravado pela rotina na nuvem ---------- */
+  /* ---------- Tendências de hoje (pedido do Igor em 2026-11-12): arquivo aberto gravado pela rotina na nuvem, sem senha desde 2026-12-13 ---------- */
   (function(){
     var slot = document.getElementById("tendSlot");
-    var chave = null;
-    try{ chave = sessionStorage.getItem("central-chave-sessao") || localStorage.getItem("central-chave"); }catch(e){}
-    if(!chave || !window.crypto || !crypto.subtle){
-      slot.innerHTML = '<div class="tdBox"><div class="tdTop"><h2>Tendências de hoje</h2></div><p class="ideaOrig">Aparecem na página online, depois da senha. A rotina na nuvem atualiza de duas em duas horas, das 7h às 23h.</p></div>';
-      return;
-    }
-    function bin(b){ return Uint8Array.from(atob(b), function(c){ return c.charCodeAt(0); }); }
     function lk(url, txt){ return /^https?:\/\//.test(String(url||"")) ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(txt) + '</a>' : esc(txt); }
     function linha(it){
       var c = it.contagem || {};
@@ -6826,12 +6819,8 @@ window.VIRADA_CLASSICO = {
     fetch("tendencias.json?t=" + Date.now(), { cache: "no-store" }).then(function(r){
       if(!r.ok) throw new Error("sem arquivo");
       return r.json();
-    }).then(function(pac){
-      return crypto.subtle.importKey("raw", bin(chave), "AES-GCM", false, ["decrypt"]).then(function(k){
-        return crypto.subtle.decrypt({ name: "AES-GCM", iv: bin(pac.iv) }, k, bin(pac.dados));
-      });
-    }).then(function(buf){
-      var T = JSON.parse(new TextDecoder().decode(buf));
+    }).then(function(T){
+      if(!T || !T.geradoEm) throw new Error("formato antigo");
       var quando = new Date(T.geradoEm);
       var horas = (Date.now() - quando.getTime()) / 36e5;
       var hh = isNaN(quando) ? "" : quando.toLocaleString("pt-BR", { weekday: "short", hour: "2-digit", minute: "2-digit" });

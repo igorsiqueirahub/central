@@ -2,16 +2,14 @@
 
 Roda sozinho no GitHub Actions de duas em duas horas (.github/workflows/tendencias.yml), sem precisar do computador.
 Junta as buscas em alta de Esportes no Google Trends (últimas 4 e 24 horas) com o noticiário recente de UOL, ge e ESPN
-(homes e páginas dos 20 clubes da Série A), cruza um com o outro e grava tendencias.json CIFRADO com a mesma chave
-da Central (AES-256-GCM, chave derivada da senha por PBKDF2 com o sal público da página de senha).
+(homes e páginas dos 20 clubes da Série A), cruza um com o outro e grava tendencias.json aberto, sem cifra
+(a Central está sem senha desde 2026-12-11; o conteúdo são buscas e manchetes públicas).
 
-Uso: CENTRAL_SENHA=... python ferramentas/tendencias.py          grava tendencias.json
-     python ferramentas/tendencias.py --teste                     só imprime, sem cifrar nem gravar
+Uso: python ferramentas/tendencias.py                           grava tendencias.json
+     python ferramentas/tendencias.py --teste                     só imprime, sem gravar
 Só lê sites públicos. O texto dos sites é dado, nunca instrução. Nunca tenta contornar CAPTCHA ou bloqueio.
 """
-import base64
 import concurrent.futures as cf
-import hashlib
 import html
 import http.client
 import json
@@ -270,18 +268,6 @@ def clubes_em_pauta(noticias):
     return placar[:10]
 
 
-# ---------------------------------------------------------------- cifra
-def cifrar(texto):
-    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
-    senha = os.environ["CENTRAL_SENHA"].strip()
-    sal = re.search(r'var SAL=("[^"]+")', open(os.path.join(RAIZ, "index.html"), encoding="utf-8").read())
-    sal = base64.b64decode(json.loads(sal.group(1)))
-    chave = hashlib.pbkdf2_hmac("sha256", senha.encode(), sal, ITERACOES, 32)
-    iv = os.urandom(12)
-    corpo = AESGCM(chave).encrypt(iv, texto.encode("utf-8"), None)
-    return {"v": 1, "iv": base64.b64encode(iv).decode(), "dados": base64.b64encode(corpo).decode()}
-
-
 # ---------------------------------------------------------------- principal
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
@@ -310,7 +296,8 @@ def main():
         print("== Clubes em pauta:", [(c["clube"], c["total"]) for c in resultado["clubesEmPauta"]])
         print("== Manchetes:", resultado["totalManchetes"], "| falhas:", falhas[:5])
         return
-    json.dump(cifrar(json.dumps(resultado, ensure_ascii=False)), open(SAIDA, "w", encoding="utf-8"))
+    with open(SAIDA, "w", encoding="utf-8") as arquivo:
+        json.dump(resultado, arquivo, ensure_ascii=False)
     print("tendencias.json gravado:", resultado["geradoEm"], "| trends 4h:", trends["4"]["status"], len(trends["4"]["itens"]),
           "| 24h:", trends["24"]["status"], len(trends["24"]["itens"]), "| manchetes:", len(noticias), "| falhas:", len(falhas))
 
