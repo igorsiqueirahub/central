@@ -1959,8 +1959,8 @@
 <!-- Dados (arquivos .js com window.* para funcionar em file://) -->
 <script>/* Metadados do painel. A Construtora/radar reescreve a cada atualização. */
 window.VIRADA_META = {
-  "atualizadoEm": "2026-12-13T22:48:07-03:00",
-  "geradoPor": "radar de domingo",
+  "atualizadoEm": "2026-12-14T11:52:04-03:00",
+  "geradoPor": "radar diário",
   "brandId": 7888390,
   "periodoDias": 30
 };
@@ -2154,6 +2154,21 @@ window.VIRADA_SEGUIDORES = {
       "data": "2026-12-09",
       "seguidores": 1883,
       "ganho": -2
+    },
+    {
+      "data": "2026-12-10",
+      "seguidores": 1885,
+      "ganho": 2
+    },
+    {
+      "data": "2026-12-11",
+      "seguidores": 1885,
+      "ganho": 0
+    },
+    {
+      "data": "2026-12-12",
+      "seguidores": 1885,
+      "ganho": 0
     }
   ]
 };
@@ -2170,15 +2185,6 @@ window.VIRADA_RESULTADOS = [
     "salvos": 8,
     "comentarios": 16,
     "compartilhamentos": 24
-  },
-  {
-    "data": "2026-11-11",
-    "titulo": "Daronco volta a apitar o Palmeiras: a escala da 35ª",
-    "url": "https://www.instagram.com/reel/DflPZtlhh5Q/",
-    "views": 571,
-    "salvos": 0,
-    "comentarios": 1,
-    "compartilhamentos": 0
   }
 ];
 </script>
@@ -2203,7 +2209,7 @@ window.VIRADA_NEWSLETTER = {
  * performance (só continuidade, ex "+160% vs media"; "" no radar) }, porqueAgora,
  * inputPronto (o texto pronto pra colar no Claude: "Roda o motor ...") }
  * O botão "Rodar o motor" do painel copia o inputPronto. Proibido travessão nos textos.
- * Atualizado pelo radar de domingo em 2026-12-13. Pautas olham pra frente: a agenda dos próximos dias. */
+ * Atualizado pelo radar diário em 2026-12-14. Pautas olham pra frente: a agenda dos próximos dias. */
 window.VIRADA_PAUTAS = {
   "continuidade": [
     {
@@ -2214,7 +2220,7 @@ window.VIRADA_PAUTAS = {
         "tipo": "continuidade",
         "fonte": "Seu Reel de 15/11 (Pedrinho reeleito), 6.196 views",
         "referencia": "https://www.instagram.com/reel/DfvsJcbh6_K/",
-        "performance": "+83% vs media"
+        "performance": "6.196 views, único Reel do período"
       },
       "porqueAgora": "O título foi na sexta (11/12), e a recusa, no sábado (ge, 12/12). Postar até quarta (16/12), enquanto a janela esquenta.",
       "inputPronto": "Roda o motor sobre o Vasco recusar proposta por Andrey, 18 anos, que tinha oferta de 10 milhões de euros do Atlético de Madrid e fez os três gols da Supercopa Sub-20 na mesma semana, como parte 2 do Pedrinho reeleito. Fonte: https://ge.globo.com/futebol/times/vasco/noticia/2026/12/12/com-novo-patamar-financeiro-vasco-blinda-saidas-de-titulares-e-planeja-manter-principais-ativos-em-2027.ghtml"
@@ -2222,17 +2228,43 @@ window.VIRADA_PAUTAS = {
   ],
   "radarExterno": [
     {
-      "id": "jorginho-antidoping",
-      "titulo": "Jorginho caiu no antidoping. E agora?",
-      "angulo": "Explicador em cima da sua apuração: diurético no exame da semifinal, sem suspensão preventiva porque é substância especificada, e defesa alegando ingestão involuntária. Novo: o julgamento é na segunda, 14/12, por vídeo, e a decisão não sai no mesmo dia; a pena vai de advertência a quatro anos, conforme a culpa (ge, 4/12). Sua matéria de 4/12 mostra que o caso circulava no Flamengo desde outubro. Sem afirmar culpa.",
+      "id": "fla-danilo-dirigente",
+      "titulo": "O Flamengo não vai ter diretor de futebol. Vai ter três, e um deles ainda joga",
+      "angulo": "Gancho: \"Quem manda no futebol do Flamengo agora?\" O cargo de Boto foi dividido: Barroca cuida da ponte com a área técnica, o diretor jurídico Rodrigo Monteiro vai mais para o mercado, e Danilo começa a virar dirigente no último ano como zagueiro (ge, 14/12). O clube fala em modelo europeu, e a mudança também reduz custos. O que não está claro: quem dá a palavra final [CONFIRMAR]. Pergunta final: jogador pode opinar no contrato do colega?",
       "origem": {
         "tipo": "radar",
-        "fonte": "Suas matérias no UOL, 1 e 4/12",
-        "referencia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/04/jorginho-entra-de-ferias-no-flamengo-com-julgamento-de-doping-a-vista.ghtm",
+        "fonte": "ge, 14/12",
+        "referencia": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/flamengo-define-nova-estrutura-do-futebol-para-2027-e-planeja-danilo-em-transicao-para-futuro-dirigente.ghtml",
         "performance": ""
       },
-      "porqueAgora": "O julgamento é na segunda (14/12). Postar de manhã, antes da audiência.",
-      "inputPronto": "Roda o motor sobre o julgamento de Jorginho na Conmebol em 14/12, matéria minha no UOL: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/04/jorginho-entra-de-ferias-no-flamengo-com-julgamento-de-doping-a-vista.ghtm"
+      "porqueAgora": "A estrutura saiu hoje (14/12), e Bap deve explicar em breve. Postar até terça (15/12), antes da explicação.",
+      "inputPronto": "Roda o motor sobre o Flamengo dividir o cargo de José Boto entre Barroca, Rodrigo Monteiro e Danilo, que ainda joga em 2027. Fonte: https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/flamengo-define-nova-estrutura-do-futebol-para-2027-e-planeja-danilo-em-transicao-para-futuro-dirigente.ghtml"
+    },
+    {
+      "id": "copa-feminina-ingresso-fila",
+      "titulo": "Tentou comprar ingresso da Copa Feminina e deu erro? Veja quando abre para todo mundo",
+      "angulo": "Serviço com bastidor: a venda de hoje é só para cartão Visa, abriu com fila e erro relatados por torcedores (UOL, 14/12) e fecha em 21/12, às 6h. No mesmo dia, às 10h, abre para todos, até 23/3/2027 (ge, 14/12). A primeira etapa já levou 596.521 ingressos. Pergunta final: conseguiu comprar ou ficou na fila?",
+      "origem": {
+        "tipo": "radar",
+        "fonte": "UOL e ge, 14/12",
+        "referencia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/venda-ingressos-copa-feminina-relatos-erros-filas-site.ghtm",
+        "performance": ""
+      },
+      "porqueAgora": "A venda abriu hoje (14/12), e a busca por \"fifa\" subiu com o tema. Postar hoje; repetir o serviço na véspera de 21/12.",
+      "inputPronto": "Roda o motor sobre a venda de ingressos da Copa Feminina, com erros na fase Visa e abertura para todos em 21/12, às 10h. Fontes: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/venda-ingressos-copa-feminina-relatos-erros-filas-site.ghtm e https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/14/fifa-abre-segunda-janela-de-venda-de-ingressos-da-copa-do-mundo-feminina-de-2027-com-exclusividade.ghtml"
+    },
+    {
+      "id": "jorginho-antidoping",
+      "titulo": "Jorginho foi ouvido pela Conmebol. Por que a resposta pode demorar?",
+      "angulo": "Explicador com a sua apuração de hoje: depoimento por vídeo, defesa que fala em confusão com um comprimido da esposa, pena que pode chegar a dois anos e resultado que não sai na hora. O detalhe que é seu: a CBF não foi notificada ao longo do processo. Sem afirmar culpa. Pergunta final: o Flamengo deve procurar um substituto agora ou esperar?",
+      "origem": {
+        "tipo": "radar",
+        "fonte": "Sua matéria no UOL, 14/12",
+        "referencia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/jorginho-encara-julgamento-por-doping-que-pode-impactar-carreira-e-flamengo.ghtm",
+        "performance": ""
+      },
+      "porqueAgora": "A audiência é hoje (14/12). Postar à noite ou na terça (15/12), depois de confirmar que ela aconteceu; se for antes, trocar o título para \"vai ser ouvido\".",
+      "inputPronto": "Roda o motor sobre a audiência de Jorginho na Conmebol em 14/12 e por que o resultado não sai na hora, matéria minha no UOL: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/jorginho-encara-julgamento-por-doping-que-pode-impactar-carreira-e-flamengo.ghtm"
     },
     {
       "id": "supercopa-mesma-data-carioca",
@@ -2258,8 +2290,7 @@ window.VIRADA_PAUTAS = {
         "performance": ""
       },
       "porqueAgora": "O UOL publicou os detalhes neste domingo (13/12). Postar na segunda à noite ou na terça, sem disputar espaço com o julgamento de Jorginho.",
-      "inputPronto": "Roda o motor sobre a manipulação na Série B2 do Carioca, com ex-PM apontado pela polícia como chefe, ameaça armada ao árbitro e o gestor do Barra Mansa suspenso por 360 dias no TJD. Tratar como investigação, sem cravar culpa. Fonte: https://www.uol.com.br/esporte/ultimas-noticias/2026/12/13/arma-na-cara-e-ameacas-como-miliciano-agia-para-alterar-resultados-no-rj.htm",
-      "novoEm": "13/12 19h"
+      "inputPronto": "Roda o motor sobre a manipulação na Série B2 do Carioca, com ex-PM apontado pela polícia como chefe, ameaça armada ao árbitro e o gestor do Barra Mansa suspenso por 360 dias no TJD. Tratar como investigação, sem cravar culpa. Fonte: https://www.uol.com.br/esporte/ultimas-noticias/2026/12/13/arma-na-cara-e-ameacas-como-miliciano-agia-para-alterar-resultados-no-rj.htm"
     },
     {
       "id": "motsepe-dono-do-algoz",
@@ -2272,8 +2303,7 @@ window.VIRADA_PAUTAS = {
         "performance": ""
       },
       "porqueAgora": "A final é na quarta (16/12), às 13h. Postar até terça à noite.",
-      "inputPronto": "Roda o motor sobre Patrice Motsepe, dono do Mamelodi Sundowns, que eliminou o Palmeiras, e presidente da Confederação Africana, aliado de Infantino na eleição da Fifa. Sem sugerir influência no jogo. Fonte: https://www.espn.com.br/futebol/artigo/_/id/17628615/dono-mamelodi-sundowns-palmeiras-bilionario-mineracao-tambem-preside-confederacao-africana",
-      "novoEm": "13/12 5h"
+      "inputPronto": "Roda o motor sobre Patrice Motsepe, dono do Mamelodi Sundowns, que eliminou o Palmeiras, e presidente da Confederação Africana, aliado de Infantino na eleição da Fifa. Sem sugerir influência no jogo. Fonte: https://www.espn.com.br/futebol/artigo/_/id/17628615/dono-mamelodi-sundowns-palmeiras-bilionario-mineracao-tambem-preside-confederacao-africana"
     },
     {
       "id": "yuri-multa-flamengo",
@@ -2289,33 +2319,6 @@ window.VIRADA_PAUTAS = {
       "inputPronto": "Roda o motor sobre a liminar que liberou Yuri Alberto do Corinthians, a multa de R$ 500 milhões que o clube diz que ele driblou e o Flamengo citado no processo. Fontes: https://www.espn.com.br/futebol/corinthians/artigo/_/id/17630152/justica-corinthians-acusa-yuri-oportunismo-de-quinhentos-milhoes-cita-possivel-ida-flamengo e https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/11/justica-concede-liminar-e-determina-liberacao-imediata-de-yuri-alberto-pelo-corinthians.ghtml"
     },
     {
-      "id": "fla-tecnico-ate-a-eleicao",
-      "titulo": "Papa assina até 2028. Mas o contrato tem uma porta de saída depois do primeiro ano",
-      "angulo": "Novo (ge e ESPN, 13/12): ele se despediu do Del Valle neste domingo, vem para o Rio e traz quatro auxiliares. Gancho: \"O contrato do novo técnico do Flamengo tem uma porta de saída. E ela abre bem na época da eleição.\" Papa assina até o fim de 2028, com rescisão amigável depois da primeira temporada, e saiu do Del Valle sem multa (ge, 11/12). O mandato de Bap acaba no fim de 2027. Junta a isso a sina: Ramírez, Paiva e Anselmi vieram do mesmo clube e não vingaram no Brasil (UOL, 12/12). Ligar a cláusula à eleição é interpretação: [CONFIRMAR] quem pode acioná-la. Pergunta final: ele chega ao segundo ano?",
-      "origem": {
-        "tipo": "radar",
-        "fonte": "ge, 11/12; UOL, 12/12",
-        "referencia": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/11/flamengo-costurou-acordo-rapido-com-joaquin-papa-trara-auxiliares-e-aguarda-tecnico-no-rio-para-assinar.ghtml",
-        "performance": ""
-      },
-      "porqueAgora": "Papa se despediu do Del Valle neste domingo (13/12) e está a caminho do Rio para assinar, sem data divulgada. Postar na segunda ou no dia da chegada.",
-      "inputPronto": "Roda o motor sobre o contrato de Joaquín Papa com o Flamengo: até o fim de 2028, com rescisão amigável depois da primeira temporada, quando acaba o mandato de Bap. Fontes: https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/11/flamengo-costurou-acordo-rapido-com-joaquin-papa-trara-auxiliares-e-aguarda-tecnico-no-rio-para-assinar.ghtml e https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/flamengo-papa-tenta-quebrar-tabu-e-repetir-no-brasil-sucesso-no-del-valle.ghtm",
-      "novoEm": "13/12 19h"
-    },
-    {
-      "id": "copa-feminina-barata-2014",
-      "titulo": "A Copa de 2014 custou R$ 27 bilhões. A de 2027 já tem R$ 710 milhões federais, e a conta não fechou",
-      "angulo": "Gancho: \"Em 2014 foram R$ 27 bilhões de dinheiro público. Agora o governo federal fala em R$ 710 milhões, mas a conta ainda está aberta.\" Cerca de R$ 500 milhões vão para segurança; estados e municípios ficam fora do número, e no Maracanã a dupla Fla-Flu diz que o aluguel não paga a instalação provisória (sua matéria no UOL, 12/12). Os oito estádios são reaproveitados de 2014, a Fifa promete cerca de R$ 4 bilhões e não há portal de transparência como o de 2014 (sua matéria no UOL, 11/12). Pergunta final: você sabe quanto a Copa custa pra você?",
-      "origem": {
-        "tipo": "radar",
-        "fonte": "Suas matérias no UOL, 11 e 12/12",
-        "referencia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/copa-2027-tera-r-710-mi-do-governo-federal-mas-ainda-calcula-conta-final.ghtm",
-        "performance": ""
-      },
-      "porqueAgora": "A pré-venda para cartões Visa abre na segunda (14/12), às 10h, e vai até 21/12. Postar na semana da venda.",
-      "inputPronto": "Roda o motor sobre os R$ 710 milhões do governo federal na Copa Feminina, comparados com os R$ 27 bilhões de 2014, e a conta que falta de estados e municípios. Matéria minha no UOL: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/copa-2027-tera-r-710-mi-do-governo-federal-mas-ainda-calcula-conta-final.ghtm"
-    },
-    {
       "id": "corinthians-posse-suspensa",
       "titulo": "O Corinthians elegeu um presidente, e a Justiça não deixou ele tomar posse. Quem manda em janeiro?",
       "angulo": "Novo (ge, 13/12, à tarde): sem posse garantida, Janikian já tem quatro diretores escolhidos, e o do jurídico, Luiz Alberto Bussab, foi nomeado pelo presidente em exercício. Novo (ge, 13/12): se os R$ 65 milhões da XP demorarem, o clube antecipa a renovação com o BMG, de R$ 7 milhões, para fechar a dívida com a comissão de Vítor Pereira e afastar a perda de seis pontos; Armando Mendonça, presidente em exercício, garante o time na Série A (ge, 12/12). Gancho: \"O Corinthians pode virar o ano sem presidente.\" A 4ª Vara Cível do Tatuapé suspendeu a posse de Sergio Janikian e dos 200 conselheiros até a perícia da eleição de 28/11, sem anular o pleito (ge, 10/12). No mesmo dia, Stabile se licenciou e o relator da Comissão de Ética pediu a destituição dele por dez anos (ge, 10/12). Pela leitura do estatuto ouvida pelo UOL, Romeu Tuma Jr. pode assumir em janeiro [CONFIRMAR]. E tudo isso com sete transfer bans e o prazo da Fifa em 31/12. Pergunta final: quem assina o acordo que evita a perda de pontos?",
@@ -2326,24 +2329,10 @@ window.VIRADA_PAUTAS = {
         "performance": ""
       },
       "porqueAgora": "O prazo da Fifa é 31/12, a 18 dias, e a posse marcada para 4/1 segue suspensa. Postar no começo da semana.",
-      "inputPronto": "Roda o motor sobre a Justiça suspendendo a posse de Sergio Janikian no Corinthians até a perícia da eleição, com Stabile licenciado e Tuma Jr. podendo assumir em janeiro. Fontes: https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/10/justica-suspende-posse-de-presidente-eleito-do-corinthians-ate-conclusao-de-pericia-sobre-eleicao.ghtml e https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/10/romeu-tuma-jr-pode-assumir-presidencia-do-corinthians-em-janeiro.ghtm . Novo: https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/13/corinthians-estuda-antecipar-renovacao-do-patrocinio-com-bmg-caso-xp-nao-libere-r-65-milhoes.ghtml e https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/13/luiz-alberto-bussab-sera-o-diretor-juridico-do-corinthians-na-gestao-de-sergio-janikian.ghtml",
-      "novoEm": "13/12 19h"
-    },
-    {
-      "id": "cbf-limpa-selecao",
-      "titulo": "A CBF ia tirar quatro. Ancelotti pediu, e Juan pode ficar",
-      "angulo": "Gancho: \"O Ancelotti não escolheu quem sai. Mas pode ter segurado um.\" Novo (ge, 12/12): Ancelotti pediu a permanência de Juan, e a CBF reviu a demissão e reabriu conversas até a Copa de 2030, com decisão esperada até o Natal e valores revistos; Sérgio Dimas também fica. Novos cortes não estão descartados. Na sexta (11/12), a CBF confirmou em nota a saída só de Rodrigo Caetano e Cícero Souza, por reestruturação administrativa e orçamentária (sua matéria no UOL, 11/12). O técnico respeitou os outros cortes (ge, 12/12). Por trás, a conta das bets (rombo de R$ 420 milhões). Pergunta final: corte de custo ou mudança de poder?",
-      "origem": {
-        "tipo": "radar",
-        "fonte": "ge, 12/12; sua matéria no UOL, 11/12",
-        "referencia": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/12/12/ancelotti-intervem-e-cbf-reabre-conversas-por-renovacao-com-juan-ate-a-copa-de-2030.ghtml",
-        "performance": ""
-      },
-      "porqueAgora": "O recesso da CBF começa na segunda (14/12), e a decisão sobre Juan sai até o Natal. Postar antes da sexta (18/12), quando os clubes se reúnem na CBF.",
-      "inputPronto": "Roda o motor sobre Ancelotti fazer a CBF reabrir a conversa com Juan, com Rodrigo Caetano e Cícero Souza de saída. Matéria minha no UOL: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/cbf-anuncia-saida-de-rodrigo-caetano-do-cargo-de-coordenador-da-selecao.ghtm . Fonte: https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/12/12/ancelotti-intervem-e-cbf-reabre-conversas-por-renovacao-com-juan-ate-a-copa-de-2030.ghtml"
+      "inputPronto": "Roda o motor sobre a Justiça suspendendo a posse de Sergio Janikian no Corinthians até a perícia da eleição, com Stabile licenciado e Tuma Jr. podendo assumir em janeiro. Fontes: https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/10/justica-suspende-posse-de-presidente-eleito-do-corinthians-ate-conclusao-de-pericia-sobre-eleicao.ghtml e https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/10/romeu-tuma-jr-pode-assumir-presidencia-do-corinthians-em-janeiro.ghtm . Novo: https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/13/corinthians-estuda-antecipar-renovacao-do-patrocinio-com-bmg-caso-xp-nao-libere-r-65-milhoes.ghtml e https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/13/luiz-alberto-bussab-sera-o-diretor-juridico-do-corinthians-na-gestao-de-sergio-janikian.ghtml"
     }
   ],
-  "atualizadoEm": "2026-12-13T22:48:07-03:00"
+  "atualizadoEm": "2026-12-14T11:52:04-03:00"
 };
 </script>
 <script>/* Do The Athletic pro Brasil (seção pedida pelo Igor em 2026-11-07).
@@ -2362,8 +2351,28 @@ window.VIRADA_PAUTAS = {
  * Máximo 6 ideias. O site do The Athletic bloqueia leitura automática: matéria específica só entra
  * quando o Igor manda o link ou o texto. Proibido travessão. Nada de fato sem fonte. */
 window.VIRADA_ATHLETIC = {
-  "atualizadoEm": "2026-12-13T17:45:00-03:00",
+  "atualizadoEm": "2026-12-14T11:52:04-03:00",
   "ideias": [
+    {
+      "id": "como-chegamos-jorginho-conmebol",
+      "formato": "Como chegamos aqui",
+      "titulo": "De um exame na Libertadores à audiência por vídeo: os dois meses em que o caso Jorginho correu longe do torcedor",
+      "comoContam": "Partem do fato de hoje e voltam no tempo, data por data, mostrando quem sabia o quê em cada momento.",
+      "gancho": "Hoje, Jorginho fala à Conmebol por vídeo. Em outubro, quando o caso já circulava no Flamengo, ele ainda jogaria a volta da semifinal e perderia um dos pênaltis. A CBF não foi notificada.",
+      "adaptacao": "Base: suas matérias de 1, 4 e 14/12, com a circulação interna em meados de outubro, a ausência de suspensão provisória, a falta de aviso à CBF e a alegação de confusão com um comprimido da esposa.",
+      "uol": "Estrutura: 1) a audiência de hoje; 2) a revelação em 1/12; 3) a gestão de resultado, quando o caso ainda não era público; 4) o pênalti na semifinal; 5) o dia do exame; 6) o que falta. Documentos centrais: regulamento antidopagem da Conmebol e datas do processo [CONFIRMAR]. Ouvir: defesa, Flamengo, Conmebol, CBF e um especialista em antidopagem.",
+      "apuracao": [
+        "Em que dias foram a coleta, a notificação ao clube e a contraprova? [CONFIRMAR]",
+        "A Conmebol tinha obrigação de avisar a CBF, e em que fase? [CONFIRMAR]",
+        "Por que o Flamengo negou, em outubro, ter sido notificado, como você contou em 1/12?",
+        "Qual o prazo para a decisão e para recurso? [CONFIRMAR]"
+      ],
+      "porqueFunciona": "O torcedor viu o pênalti e viu a notícia do doping, mas não viu que os dois momentos corriam juntos.",
+      "redes": "Carrossel de linha do tempo, do hoje para trás, com uma data por slide. Sem afirmar culpa. Pergunta final: o torcedor deveria ter sabido antes?",
+      "referencia": "",
+      "inputPronto": "Pauta pra matéria no UOL no formato como chegamos aqui: a linha do tempo do caso Jorginho, da audiência de hoje de volta ao exame, com quem sabia o quê em cada data. Sem afirmar culpa. Matérias minhas: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/jorginho-encara-julgamento-por-doping-que-pode-impactar-carreira-e-flamengo.ghtm , https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/04/jorginho-entra-de-ferias-no-flamengo-com-julgamento-de-doping-a-vista.ghtm e https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/01/jorginho-e-pego-em-antidoping-na-libertadores-e-sera-julgado-pela-conmebol.ghtm",
+      "inputRedes": "Roda o motor sobre a linha do tempo do caso Jorginho, da audiência de 14/12 de volta ao exame da Libertadores, em carrossel. Matéria minha no UOL: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/jorginho-encara-julgamento-por-doping-que-pode-impactar-carreira-e-flamengo.ghtm"
+    },
     {
       "id": "pergunta-derivada-papa-clausula",
       "formato": "A pergunta que a notícia abre",
@@ -2464,26 +2473,6 @@ window.VIRADA_ATHLETIC = {
       "referencia": "",
       "inputPronto": "Pauta pra matéria no UOL no formato o efeito que ninguém viu: quanto tempo Flamengo e Fluminense ficam sem o Maracanã por causa da Copa Feminina, e quem paga, com a Fifa dizendo que está resolvido e o consórcio dizendo que a conta não fecha. Munição minha: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/copa-2027-tera-r-710-mi-do-governo-federal-mas-ainda-calcula-conta-final.ghtm . Fonte: https://ge.globo.com/futebol/noticia/2026/12/08/governo-considera-invalido-acordo-do-maracana-com-a-fifa-e-fla-flu-renegocia-para-copa-2027.ghtml",
       "inputRedes": "Roda o motor sobre o Maracanã na Copa Feminina: a Fifa diz que está resolvido, e o Consórcio Fla-Flu acha que o aluguel não paga a conta. Matéria minha no UOL: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/copa-2027-tera-r-710-mi-do-governo-federal-mas-ainda-calcula-conta-final.ghtm"
-    },
-    {
-      "id": "um-numero-camisa-sem-bet",
-      "formato": "Um número explica",
-      "titulo": "R$ 100 milhões em três anos: o número que mostra quanto vale uma camisa grande sem bet",
-      "comoContam": "Escolhem um único número e constroem a matéria inteira em volta dele: de onde vem, com o que se compara e o que ele revela sobre o sistema.",
-      "gancho": "Na final da Copa do Brasil, o peito do Palmeiras trocou uma bet por uma fintech. O contrato tem um número: R$ 100 milhões fixos em três anos. Ele é a primeira régua do futebol brasileiro depois das bets, e o Flamengo, com a Betano suspensa, está olhando para ela.",
-      "adaptacao": "Base: Palmeiras e Sportingbet renegociaram e a Pierre Finance assumiu o master, R$ 100 milhões fixos em três anos mais até R$ 20 milhões em bônus (UOL, 5/12); Betano suspensa no Flamengo até março de 2027, com mais de R$ 600 milhões contratados para 2027 e 2028 (sua matéria, 16/11); o Flamengo só aceitaria um fixo perto de R$ 268 milhões (Rodrigo Mattos, UOL, 20/11); Superbet deixando São Paulo e Fluminense (UOL, 17/11).",
-      "uol": "Estrutura: 1) o número e a cena da estreia na final; 2) a conta anual (cerca de R$ 33 milhões fixos por ano) comparada ao que a bet pagava no Palmeiras [CONFIRMAR valor do contrato anterior]; 3) a régua aplicada aos outros grandes: Flamengo, São Paulo, Fluminense, Corinthians e Botafogo, quem tinha bet, quanto e em que situação está; 4) quem fora das bets tem caixa para ocupar camisas (fintechs, bancos, varejo); 5) o que muda se a MP cair em 5/3/2027. Documento central: os contratos informados pelos clubes e os balanços. Ouvir: diretores de marketing de dois clubes, uma agência de patrocínio e um especialista em mercado publicitário.",
-      "apuracao": [
-        "Quanto a Sportingbet pagava ao Palmeiras por ano no master? [CONFIRMAR]",
-        "Quais outros grandes negociam com fintechs ou bancos para 2027? [CONFIRMAR]",
-        "O Flamengo já vendeu o master por jogo para janeiro, e por quanto? [CONFIRMAR]",
-        "A Pierre Finance tem cláusula de saída se as bets voltarem? [CONFIRMAR]"
-      ],
-      "porqueFunciona": "Um número fácil de guardar vira a régua do mercado inteiro e responde à pergunta do torcedor: quanto o meu clube perde sem a bet.",
-      "redes": "Reel de 50 segundos: \"R$ 100 milhões. Guarda esse número.\" A régua aplicada a Flamengo, São Paulo e Fluminense, com a pergunta final: quem paga a conta do fim das bets?",
-      "referencia": "",
-      "inputPronto": "Pauta pra matéria no UOL no formato um número explica: os R$ 100 milhões em três anos da Pierre Finance no Palmeiras como régua das camisas sem bet, comparada a Flamengo, São Paulo, Fluminense e Corinthians. Munição minha: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/16/flamengo-tem-contrato-com-bet-suspenso-e-faz-orcamento-para-2027-r-15-bi.ghtm e UOL, 5/12: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/05/palmeiras-renegocia-contrato-e-sportingbet-deixa-patrocinio-master.ghtm",
-      "inputRedes": "Roda o motor sobre os R$ 100 milhões da Pierre Finance no Palmeiras como a nova régua das camisas sem bet. Matéria minha no UOL: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/16/flamengo-tem-contrato-com-bet-suspenso-e-faz-orcamento-para-2027-r-15-bi.ghtm"
     }
   ]
 };
@@ -2501,13 +2490,13 @@ window.VIRADA_ATHLETIC = {
  * stjd.radar (máx 4, assunto que pode parar no tribunal): { titulo, fato, caminho, vigiar, fonte, url }
  * Proibido travessão nos textos. Dado sem fonte leva [CONFIRMAR]. */
 window.VIRADA_MATERIAS = {
-  "atualizadoEm": "2026-12-13T22:48:07-03:00",
+  "atualizadoEm": "2026-12-14T11:52:04-03:00",
   "temas": [
     {
       "id": "jorginho-diuretico-historico",
       "titulo": "Diurético na Libertadores: o que a Conmebol e o CAS já decidiram em casos como o de Jorginho",
       "pilar": "Tribunais",
-      "noAr": "Novo (5/12): o julgamento é na segunda, 14/12, por videoconferência, e a decisão não sai no mesmo dia; a pena vai de advertência a quatro anos, conforme a culpa (ge, 4/12). Sua matéria (4/12): a defesa alega ingestão involuntária, e o caso circulava no Flamengo desde meados de outubro. Sua matéria no UOL (1/12): exame antes da semifinal achou um diurético; Jorginho não foi suspenso preventivamente, o Flamengo mandou informações à Conmebol e a CBF não foi notificada (fase de gestão de resultado). Nos bastidores, o clube fala em dose menor que um comprimido. O ge diz que a Conmebol marcou julgamento (manchete). Você já explicou o rito e citou Jefté, do Palmeiras (furosemida, TJD-AD). Novo: a contraprova também deu positivo, e o julgamento é na semana que vem, na sede da Conmebol, em Luque (ge, 1/12); a imprensa europeia repercute (UOL, 2/12). Novo (UOL, 2/12): Mauro Cezar levantou os precedentes (Musto, 11 meses no CAS com 15 e 22 ng/ml; Onana, 9 meses; Deco, pena anulada em 2014 depois de reanálise negativa) e lembrou o limite mínimo de 20 ng/ml da Agência Mundial Antidopagem para seis diuréticos desde 2021; PVC diz que os rumores duraram 38 dias, desde 23/10, e que a Conmebol, informalmente, não explica a duração deles.",
+      "noAr": "Novo (sua matéria no UOL, 14/12): a audiência é hoje, virtual, com depoimento do jogador; a defesa diz que ele se confundiu com um comprimido da esposa, a pena pode chegar a dois anos de suspensão e o resultado não sai na hora. A CBF não foi notificada ao longo do processo. Novo (5/12): o julgamento é na segunda, 14/12, por videoconferência, e a decisão não sai no mesmo dia; a pena vai de advertência a quatro anos, conforme a culpa (ge, 4/12). Sua matéria (4/12): a defesa alega ingestão involuntária, e o caso circulava no Flamengo desde meados de outubro. Sua matéria no UOL (1/12): exame antes da semifinal achou um diurético; Jorginho não foi suspenso preventivamente, o Flamengo mandou informações à Conmebol e a CBF não foi notificada (fase de gestão de resultado). Nos bastidores, o clube fala em dose menor que um comprimido. O ge diz que a Conmebol marcou julgamento (manchete). Você já explicou o rito e citou Jefté, do Palmeiras (furosemida, TJD-AD). Novo: a contraprova também deu positivo, e o julgamento é na semana que vem, na sede da Conmebol, em Luque (ge, 1/12); a imprensa europeia repercute (UOL, 2/12). Novo (UOL, 2/12): Mauro Cezar levantou os precedentes (Musto, 11 meses no CAS com 15 e 22 ng/ml; Onana, 9 meses; Deco, pena anulada em 2014 depois de reanálise negativa) e lembrou o limite mínimo de 20 ng/ml da Agência Mundial Antidopagem para seis diuréticos desde 2021; PVC diz que os rumores duraram 38 dias, desde 23/10, e que a Conmebol, informalmente, não explica a duração deles.",
       "lacuna": "O próximo passo é o precedente: quantos casos de diurético a Conmebol julgou, quais penas saíram, quantos foram ao CAS e o que pesou (grau de culpa, origem da substância). Isso dá ao torcedor o risco real e mostra se o Flamengo conta com Jorginho em 2027.",
       "apuracao": [
         "Concentração no laudo de Jorginho e se fica acima do limite de 20 ng/ml da Agência Mundial Antidopagem; o Flamengo vai pedir reanálise? [CONFIRMAR]",
@@ -2518,8 +2507,12 @@ window.VIRADA_MATERIAS = {
       ],
       "quemOuvir": "Flamengo (departamento médico e jurídico), Conmebol, advogados de direito desportivo antidopagem, ABCD para o contraste com o rito nacional.",
       "inputPronto": "Pauta pra matéria no UOL: precedentes de diurético na Conmebol e no CAS para medir o risco de Jorginho, continuidade da minha matéria https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/01/jorginho-e-pego-em-antidoping-na-libertadores-e-sera-julgado-pela-conmebol.ghtm. Me ajuda a estruturar a matéria.",
-      "prazo": "Segunda (14/12), dia do julgamento; segue viva até a decisão, que pode ficar para 2027.",
+      "prazo": "Hoje (14/12), dia do julgamento; segue viva até a decisão, que pode ficar para 2027.",
       "fontes": [
+        {
+          "nome": "Sua matéria no UOL, 14/12",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/jorginho-encara-julgamento-por-doping-que-pode-impactar-carreira-e-flamengo.ghtm"
+        },
         {
           "nome": "ge, 4/12 (data e cenários)",
           "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/04/julgamento-de-jorginho-do-flamengo-ja-tem-data-na-conmebol-entenda-possiveis-cenarios.ghtml"
@@ -2531,10 +2524,60 @@ window.VIRADA_MATERIAS = {
       ]
     },
     {
+      "id": "fla-cargo-boto-em-tres",
+      "titulo": "O cargo de Boto virou três: quem assina, quem negocia e quem responde no futebol do Flamengo em 2027",
+      "pilar": "Bastidores",
+      "noAr": "ge (14/12): a função de diretor executivo será desmembrada. Eduardo Barroca liga a área técnica aos departamentos, o diretor jurídico Rodrigo Monteiro fica mais à frente do mercado e o zagueiro Danilo, no último ano como jogador, começa a transição para dirigente. O clube desistiu de um CEO para o futebol e fala em reduzir custos. Não está claro se Monteiro centraliza as negociações.",
+      "lacuna": "O organograma saiu, a cadeia de decisão não. Falta dizer quem aprova uma compra, qual o limite de cada um, quanto a divisão economiza e como Danilo participa de decisões sobre colegas de elenco.",
+      "apuracao": [
+        "Quem dá a palavra final em contratação, venda e renovação, e a partir de que valor o assunto sobe para Bap ou para um conselho? [CONFIRMAR no estatuto e com o clube]",
+        "Quanto custava o departamento com Boto e quanto custa o modelo novo? [CONFIRMAR]",
+        "Danilo terá função formal em 2027 ou só um aprendizado? Haverá regra para decisões sobre companheiros? [CONFIRMAR]",
+        "Quem toca as renovações de Pedro, Rossi e Léo Pereira a partir de agora?"
+      ],
+      "prazo": "Antes da explicação que Bap deve dar em breve sobre o modelo, sem data.",
+      "fontes": [
+        {
+          "nome": "ge, 14/12",
+          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/flamengo-define-nova-estrutura-do-futebol-para-2027-e-planeja-danilo-em-transicao-para-futuro-dirigente.ghtml"
+        },
+        {
+          "nome": "Sua matéria no UOL, 3/12 (renovações)",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/03/boto-tem-renovacao-de-pedro-como-um-dos-ultimos-atos-em-saida-do-flamengo.ghtm"
+        }
+      ],
+      "inputPronto": "Pauta pra matéria no UOL: o Flamengo dividiu o cargo de José Boto entre Barroca, Rodrigo Monteiro e Danilo, que ainda joga em 2027. Me ajuda a estruturar a matéria sobre a cadeia de decisão: quem negocia, quem aprova, quanto economiza e como fica um jogador em transição para dirigente. Fonte: https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/flamengo-define-nova-estrutura-do-futebol-para-2027-e-planeja-danilo-em-transicao-para-futuro-dirigente.ghtml . Munição minha: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/03/boto-tem-renovacao-de-pedro-como-um-dos-ultimos-atos-em-saida-do-flamengo.ghtm"
+    },
+    {
+      "id": "copa-feminina-fila-ingressos",
+      "titulo": "Fila, erro e cartão exclusivo: as perguntas que a Fifa ainda não respondeu sobre os ingressos da Copa Feminina",
+      "pilar": "Dinheiro",
+      "noAr": "UOL (14/12): a venda exclusiva para cartões Visa abriu às 10h com relatos de demora na fila virtual e de erro na hora de finalizar, com a mensagem \"O acesso está temporariamente restrito\". A primeira etapa, de 1 a 8/12, vendeu 596.521 ingressos. ge (14/12): a exclusividade vai até 21/12, às 6h, e a venda aberta a todos começa no mesmo dia, às 10h, e segue até 23/3/2027.",
+      "lacuna": "O relato do torcedor já está no ar. Falta a resposta da Fifa, quantos ingressos foram separados para a fase Visa e o que os órgãos de defesa do consumidor dizem sobre venda restrita a uma bandeira.",
+      "apuracao": [
+        "O que causou o erro, e quem perdeu o lugar na fila terá nova chance? [CONFIRMAR com a Fifa]",
+        "Quantos ingressos por jogo foram reservados para a fase Visa e quantos sobram para 21/12? [CONFIRMAR]",
+        "Procon e Senacon receberam reclamações? A legislação da Copa trata da venda por bandeira? [CONFIRMAR]",
+        "Ainda há entrada para Brasil x Nova Zelândia, no Maracanã?"
+      ],
+      "prazo": "Hoje e amanhã; volta a ser assunto em 21/12, às 10h, quando a venda abre para todos.",
+      "fontes": [
+        {
+          "nome": "UOL, 14/12",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/venda-ingressos-copa-feminina-relatos-erros-filas-site.ghtm"
+        },
+        {
+          "nome": "ge, 14/12",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/14/fifa-abre-segunda-janela-de-venda-de-ingressos-da-copa-do-mundo-feminina-de-2027-com-exclusividade.ghtml"
+        }
+      ],
+      "inputPronto": "Pauta pra matéria no UOL: a venda de ingressos da Copa Feminina para cartões Visa abriu com fila e erros. Me ajuda a estruturar a cobrança à Fifa e as perguntas ao Procon e à Senacon, sem afirmar irregularidade, e um serviço sobre a venda aberta em 21/12. Fontes: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/venda-ingressos-copa-feminina-relatos-erros-filas-site.ghtm e https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/14/fifa-abre-segunda-janela-de-venda-de-ingressos-da-copa-do-mundo-feminina-de-2027-com-exclusividade.ghtml"
+    },
+    {
       "id": "fla-tecnico-mandato-2027",
       "titulo": "Contrato até 2028, porta de saída em 2027: a cláusula de Papa cai no fim do mandato de Bap, e a história mostra o risco",
       "pilar": "Política",
-      "noAr": "Novo (ge e ESPN, 13/12): Papa se despediu do Del Valle neste domingo, no 1 a 1 com o Barcelona de Guayaquil, e está a caminho do Rio; na entrevista de despedida, ele anunciou quatro auxiliares: Ignacio Risso, braço direito, Adrián Magallanes, auxiliar técnico, Ignacio Barboza, preparador físico, e Juan Giuffra, analista de desempenho, esperados no Rio para assinar e começar em janeiro (ge, 13/12, à noite; texto anterior do ge citava três nomes, com Roberto Aboian). Novo (ge, 11/12, à noite): o contrato de Papa vai até o fim de 2028, com cláusula de rescisão amigável depois da primeira temporada, e o Del Valle o liberou sem multa, em acordo costurado por Bap por telefone; falta a data da chegada ao Rio. Novo (ge, 11/12, à tarde): Bap anunciou Joaquín Papa, uruguaio ex-Independiente del Valle, como técnico, com contrato de dois anos, e Eduardo Barroca como coordenador técnico, por um ano com opção de mais um. Papa tinha contrato com o Del Valle até o fim de 2027; ele também teve propostas do México e da Argentina. Rafael Guanaes, que deixou o Mirassol, chegou a ser procurado. Barroca estava apalavrado com o Goiás e assume cargo inédito na gestão Bap, elo entre elenco e diretoria e atenção à transição da base. Sua matéria no UOL (11/12): depois do não de Jardine, o Flamengo quer técnico jovem com títulos, salário abaixo do patamar anterior e contrato que evite rusga, já que o mandato de Bap acaba no fim de 2027; Joaquín Papa, do Independiente del Valle, é nome ventilado internamente. PVC (UOL, 10/12) aponta Papa como favorito. O ge (10/12) mostra que, desde Jesus, metade dos técnicos saiu mesmo campeão.",
+      "noAr": "Novo (ge, 14/12): o clube não terá substituto para Boto, e a tendência é que Bap siga atuante no futebol; foi ele quem liderou a busca pelo técnico. Novo (ge e ESPN, 13/12): Papa se despediu do Del Valle neste domingo, no 1 a 1 com o Barcelona de Guayaquil, e está a caminho do Rio; na entrevista de despedida, ele anunciou quatro auxiliares: Ignacio Risso, braço direito, Adrián Magallanes, auxiliar técnico, Ignacio Barboza, preparador físico, e Juan Giuffra, analista de desempenho, esperados no Rio para assinar e começar em janeiro (ge, 13/12, à noite; texto anterior do ge citava três nomes, com Roberto Aboian). Novo (ge, 11/12, à noite): o contrato de Papa vai até o fim de 2028, com cláusula de rescisão amigável depois da primeira temporada, e o Del Valle o liberou sem multa, em acordo costurado por Bap por telefone; falta a data da chegada ao Rio. Novo (ge, 11/12, à tarde): Bap anunciou Joaquín Papa, uruguaio ex-Independiente del Valle, como técnico, com contrato de dois anos, e Eduardo Barroca como coordenador técnico, por um ano com opção de mais um. Papa tinha contrato com o Del Valle até o fim de 2027; ele também teve propostas do México e da Argentina. Rafael Guanaes, que deixou o Mirassol, chegou a ser procurado. Barroca estava apalavrado com o Goiás e assume cargo inédito na gestão Bap, elo entre elenco e diretoria e atenção à transição da base. Sua matéria no UOL (11/12): depois do não de Jardine, o Flamengo quer técnico jovem com títulos, salário abaixo do patamar anterior e contrato que evite rusga, já que o mandato de Bap acaba no fim de 2027; Joaquín Papa, do Independiente del Valle, é nome ventilado internamente. PVC (UOL, 10/12) aponta Papa como favorito. O ge (10/12) mostra que, desde Jesus, metade dos técnicos saiu mesmo campeão.",
       "lacuna": "O ge contou a cláusula, mas não a ligou à eleição: a primeira temporada termina no mesmo fim de 2027 em que acaba o mandato de Bap. Falta dizer se a saída vale para os dois lados, se foi pensada por causa da troca de comando e quantos técnicos do Flamengo atravessaram uma. É o próximo passo da sua matéria de 11/12.",
       "apuracao": [
         "Desde 2013, quantos técnicos do Flamengo foram contratados no último ano de um mandato, e quantos ficaram com o presidente seguinte?",
@@ -2578,8 +2621,7 @@ window.VIRADA_MATERIAS = {
           "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/10/flamengo-e-instavel-desde-jesus-so-filipe-luis-fez-um-ano-e-metade-dos-tecnicos-saiu-mesmo-campeao.ghtml"
         }
       ],
-      "inputPronto": "Pauta pra matéria no UOL: Papa assina com o Flamengo até o fim de 2028, com cláusula de rescisão amigável depois da primeira temporada, quando acaba o mandato de Bap. Me ajuda a estruturar a matéria que cruza a cláusula com a eleição e com o histórico de técnicos que atravessaram troca de presidente. Fonte: https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/11/flamengo-costurou-acordo-rapido-com-joaquin-papa-trara-auxiliares-e-aguarda-tecnico-no-rio-para-assinar.ghtml . Munição minha: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/flamengo-avalia-perfis-tecnicos-apos-conversa-frustrada-por-jardine.ghtm",
-      "novoEm": "13/12 19h"
+      "inputPronto": "Pauta pra matéria no UOL: Papa assina com o Flamengo até o fim de 2028, com cláusula de rescisão amigável depois da primeira temporada, quando acaba o mandato de Bap. Me ajuda a estruturar a matéria que cruza a cláusula com a eleição e com o histórico de técnicos que atravessaram troca de presidente. Fonte: https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/11/flamengo-costurou-acordo-rapido-com-joaquin-papa-trara-auxiliares-e-aguarda-tecnico-no-rio-para-assinar.ghtml . Munição minha: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/flamengo-avalia-perfis-tecnicos-apos-conversa-frustrada-por-jardine.ghtm"
     },
     {
       "id": "supercopa-mesma-data-carioca",
@@ -2683,8 +2725,7 @@ window.VIRADA_MATERIAS = {
           "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/11/justica-concede-liminar-e-determina-liberacao-imediata-de-yuri-alberto-pelo-corinthians.ghtml"
         }
       ],
-      "inputPronto": "Pauta pra matéria no UOL: o Corinthians acusou Yuri Alberto, na Justiça do Trabalho, de \"oportunismo\" para escapar da multa de R$ 500 milhões e citou o Flamengo como possível destino; a liminar liberou o atacante. Me ajuda a estruturar a matéria sobre o que sobra da cláusula indenizatória numa rescisão indireta e o risco para quem contratar. Fonte: https://www.espn.com.br/futebol/corinthians/artigo/_/id/17630152/justica-corinthians-acusa-yuri-oportunismo-de-quinhentos-milhoes-cita-possivel-ida-flamengo",
-      "novoEm": "13/12 5h"
+      "inputPronto": "Pauta pra matéria no UOL: o Corinthians acusou Yuri Alberto, na Justiça do Trabalho, de \"oportunismo\" para escapar da multa de R$ 500 milhões e citou o Flamengo como possível destino; a liminar liberou o atacante. Me ajuda a estruturar a matéria sobre o que sobra da cláusula indenizatória numa rescisão indireta e o risco para quem contratar. Fonte: https://www.espn.com.br/futebol/corinthians/artigo/_/id/17630152/justica-corinthians-acusa-yuri-oportunismo-de-quinhentos-milhoes-cita-possivel-ida-flamengo"
     },
     {
       "id": "corinthians-fifa-justica",
@@ -2807,14 +2848,13 @@ window.VIRADA_MATERIAS = {
           "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/13/pacaembu-shows-grama-e-mais-os-desafios-do-sao-paulo-por-2-casa-em-2027.ghtm"
         }
       ],
-      "inputPronto": "Pauta pra matéria no UOL: Maracanã e São Januário trocam o gramado ao mesmo tempo, e Flamengo e Vasco começam o Carioca de 2027 longe do Rio. Me ajuda a estruturar a matéria com a conta dos mandos vendidos, a regra da Ferj e a situação do Fluminense. Fontes: https://ge.globo.com/futebol/times/vasco/noticia/2026/12/13/vasco-inicia-troca-completa-do-gramado-de-sao-januario-e-debate-grama-mista-com-sintetico.ghtml e https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/12/flamengo-disputara-rodadas-iniciais-do-campeonato-carioca-longe-do-rio-de-janeiro-veja-locais.ghtml",
-      "novoEm": "13/12 9h"
+      "inputPronto": "Pauta pra matéria no UOL: Maracanã e São Januário trocam o gramado ao mesmo tempo, e Flamengo e Vasco começam o Carioca de 2027 longe do Rio. Me ajuda a estruturar a matéria com a conta dos mandos vendidos, a regra da Ferj e a situação do Fluminense. Fontes: https://ge.globo.com/futebol/times/vasco/noticia/2026/12/13/vasco-inicia-troca-completa-do-gramado-de-sao-januario-e-debate-grama-mista-com-sintetico.ghtml e https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/12/flamengo-disputara-rodadas-iniciais-do-campeonato-carioca-longe-do-rio-de-janeiro-veja-locais.ghtml"
     },
     {
       "id": "flu-saf-lazuli-parada",
       "titulo": "Um ano de espera pela SAF: o que trava a Lazuli no Fluminense, com salário atrasado e corte para 2027",
       "pilar": "Dinheiro",
-      "noAr": "Novo (ge, 11/12): o Fluminense pagou o salário de novembro na tarde de sexta, depois da reportagem sobre o atraso; o 13º sai em duas parcelas, a segunda em janeiro. A única venda relevante do ano foi Bernal, por cerca de R$ 37 milhões, contra meta de R$ 218 milhões; o déficit supera R$ 150 milhões, e a folha tem de cair 30% em 2027. Ganso saiu depois de uma proposta com 50% de redução salarial (ge, 12/12). ge (11/12): o Fluminense tem atrasos salariais e projeta cortes para 2027, enquanto a venda da SAF para a Lazuli Partners está parada há mais de um ano. ge (10/12): a Câmara do Rio adiou a votação da venda do potencial construtivo de Laranjeiras.",
+      "noAr": "Novo (ESPN, 14/12): sem condições de comprar direitos de jogadores, o Fluminense entende que precisa vender; pede 22 milhões de euros por Martinelli e aceita negociar por 20 milhões, mas ainda não recebeu proposta oficial. Novo (ge, 11/12): o Fluminense pagou o salário de novembro na tarde de sexta, depois da reportagem sobre o atraso; o 13º sai em duas parcelas, a segunda em janeiro. A única venda relevante do ano foi Bernal, por cerca de R$ 37 milhões, contra meta de R$ 218 milhões; o déficit supera R$ 150 milhões, e a folha tem de cair 30% em 2027. Ganso saiu depois de uma proposta com 50% de redução salarial (ge, 12/12). ge (11/12): o Fluminense tem atrasos salariais e projeta cortes para 2027, enquanto a venda da SAF para a Lazuli Partners está parada há mais de um ano. ge (10/12): a Câmara do Rio adiou a votação da venda do potencial construtivo de Laranjeiras.",
       "lacuna": "Falta a linha do tempo da negociação com a Lazuli, as condições pendentes e o que o Conselho Deliberativo já aprovou, cruzado com o orçamento de 2027 do Conselho Fiscal.",
       "apuracao": [
         "Quais condições a Lazuli ainda não cumpriu? [CONFIRMAR]",
@@ -2823,6 +2863,10 @@ window.VIRADA_MATERIAS = {
       ],
       "prazo": "Antes da reapresentação de janeiro.",
       "fontes": [
+        {
+          "nome": "ESPN, 14/12 (ativos de mercado)",
+          "url": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17639931/fluminense-sem-busca-reforcos-martinelli-tres-ativos-mercado-precos-definidos"
+        },
         {
           "nome": "ge, 11/12 (atraso e pagamento)",
           "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/11/fluminense-atrasa-salarios-de-novembro-ferias-e-13o-terceiro-de-funcionarios-e-jogadores.ghtml"
@@ -3005,8 +3049,7 @@ window.VIRADA_MATERIAS = {
           "url": "https://www.uol.com.br/esporte/colunas/pvc/2026/12/07/cbf-muda-direcao-e-precisa-de-novo-trilho-apos-trocar-cupula-da-selecao.htm"
         }
       ],
-      "inputPronto": "Pauta pra matéria no UOL: Ancelotti fez a CBF reabrir a conversa com Juan, Sérgio Dimas fica, e Rodrigo Caetano e Cícero Souza saem. Quero fechar quem assume, quanto a CBF economiza e até onde vai o poder do técnico. Munição minha: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/cbf-anuncia-saida-de-rodrigo-caetano-do-cargo-de-coordenador-da-selecao.ghtm . Fonte do caso Juan: https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/12/12/ancelotti-intervem-e-cbf-reabre-conversas-por-renovacao-com-juan-ate-a-copa-de-2030.ghtml",
-      "novoEm": "13/12 19h"
+      "inputPronto": "Pauta pra matéria no UOL: Ancelotti fez a CBF reabrir a conversa com Juan, Sérgio Dimas fica, e Rodrigo Caetano e Cícero Souza saem. Quero fechar quem assume, quanto a CBF economiza e até onde vai o poder do técnico. Munição minha: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/cbf-anuncia-saida-de-rodrigo-caetano-do-cargo-de-coordenador-da-selecao.ghtm . Fonte do caso Juan: https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/12/12/ancelotti-intervem-e-cbf-reabre-conversas-por-renovacao-com-juan-ate-a-copa-de-2030.ghtml"
     },
     {
       "id": "motsepe-dono-clube-caf-fifa",
@@ -3036,8 +3079,7 @@ window.VIRADA_MATERIAS = {
           "url": "https://www.timeslive.co.za/sport/soccer/2026-11-21-caf-endorses-infantino-for-re-election-as-fifa-president/"
         }
       ],
-      "inputPronto": "Pauta pra matéria no UOL: Patrice Motsepe é dono do Mamelodi Sundowns, que eliminou o Palmeiras, e presidente da Confederação Africana, aliado de Infantino. Me ajuda a estruturar a matéria sobre o que as regras da Fifa dizem desse conflito e se seria permitido na Conmebol e na CBF, sem sugerir influência no jogo. Fonte: https://www.espn.com.br/futebol/artigo/_/id/17628615/dono-mamelodi-sundowns-palmeiras-bilionario-mineracao-tambem-preside-confederacao-africana",
-      "novoEm": "13/12 5h"
+      "inputPronto": "Pauta pra matéria no UOL: Patrice Motsepe é dono do Mamelodi Sundowns, que eliminou o Palmeiras, e presidente da Confederação Africana, aliado de Infantino. Me ajuda a estruturar a matéria sobre o que as regras da Fifa dizem desse conflito e se seria permitido na Conmebol e na CBF, sem sugerir influência no jogo. Fonte: https://www.espn.com.br/futebol/artigo/_/id/17628615/dono-mamelodi-sundowns-palmeiras-bilionario-mineracao-tambem-preside-confederacao-africana"
     },
     {
       "id": "conmebol-formato-intercontinental",
@@ -3059,8 +3101,7 @@ window.VIRADA_MATERIAS = {
           "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/13/rebaixamento-sul-americano-intercontinental-vitimas.ghtm"
         }
       ],
-      "inputPronto": "Pauta pra matéria no UOL: a Conmebol disse em 2025 que trabalhava com a Fifa para mudar o caminho do sul-americano no Intercontinental, e o Palmeiras caiu na semifinal. Me ajuda a estruturar a cobrança: o que foi pedido, o que a Fifa respondeu e o que pode mudar em 2027. Fonte: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/13/rebaixamento-sul-americano-intercontinental-vitimas.ghtm",
-      "novoEm": "13/12 9h"
+      "inputPronto": "Pauta pra matéria no UOL: a Conmebol disse em 2025 que trabalhava com a Fifa para mudar o caminho do sul-americano no Intercontinental, e o Palmeiras caiu na semifinal. Me ajuda a estruturar a cobrança: o que foi pedido, o que a Fifa respondeu e o que pode mudar em 2027. Fonte: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/13/rebaixamento-sul-americano-intercontinental-vitimas.ghtm"
     },
     {
       "id": "stjd-jogo-de-compadres",
@@ -3126,8 +3167,7 @@ window.VIRADA_MATERIAS = {
           "url": "https://www.fferj.com.br/central-documentos"
         }
       ],
-      "inputPronto": "Pauta pra matéria no UOL: o próximo passo do caso Barra Mansa. O TJD do Rio suspendeu por 360 dias o gestor terceirizado do futebol e absolveu o clube e o presidente, enquanto a polícia aponta um ex-PM como chefe da manipulação na Série B2 do Carioca. Quero mostrar quem controla os contratos de terceirização e o que a Ferj checa, sem tratar investigado como culpado. Me ajuda a estruturar. Fonte: https://www.uol.com.br/esporte/ultimas-noticias/2026/12/13/arma-na-cara-e-ameacas-como-miliciano-agia-para-alterar-resultados-no-rj.htm",
-      "novoEm": "13/12 19h"
+      "inputPronto": "Pauta pra matéria no UOL: o próximo passo do caso Barra Mansa. O TJD do Rio suspendeu por 360 dias o gestor terceirizado do futebol e absolveu o clube e o presidente, enquanto a polícia aponta um ex-PM como chefe da manipulação na Série B2 do Carioca. Quero mostrar quem controla os contratos de terceirização e o que a Ferj checa, sem tratar investigado como culpado. Me ajuda a estruturar. Fonte: https://www.uol.com.br/esporte/ultimas-noticias/2026/12/13/arma-na-cara-e-ameacas-como-miliciano-agia-para-alterar-resultados-no-rj.htm"
     },
     {
       "id": "racismo-final-copa-do-brasil",
@@ -3204,8 +3244,7 @@ window.VIRADA_MATERIAS = {
           "url": "https://www.anresf.org.br/comunicacao-e-educacao/comunicacao"
         }
       ],
-      "inputPronto": "Pauta pra matéria no UOL: a Ponte Preta driblou o fair play da Anresf com recuperação judicial, Inter e Corinthians têm liminares de 60 dias, e a CBF estuda acabar com o auxílio à Série B. Quero o placar de quem usa a Justiça contra o fair play antes da janela. Me ajuda a estruturar. Fontes: https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/08/acoes-na-justica-ameacam-fair-play-e-cbf-estuda-medidas-extras.htm e https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/08/clubes-abrem-mercado-diante-de-crise-fair-play-e-nova-regra-para-gringos.ghtm",
-      "novoEm": "13/12 13h"
+      "inputPronto": "Pauta pra matéria no UOL: a Ponte Preta driblou o fair play da Anresf com recuperação judicial, Inter e Corinthians têm liminares de 60 dias, e a CBF estuda acabar com o auxílio à Série B. Quero o placar de quem usa a Justiça contra o fair play antes da janela. Me ajuda a estruturar. Fontes: https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/08/acoes-na-justica-ameacam-fair-play-e-cbf-estuda-medidas-extras.htm e https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/08/clubes-abrem-mercado-diante-de-crise-fair-play-e-nova-regra-para-gringos.ghtm"
     },
     {
       "id": "fifa-plano-96-anos",
@@ -3342,16 +3381,28 @@ window.VIRADA_MATERIAS = {
       "id": "orcamentos-2027-sem-bet-sem-serie-a",
       "titulo": "Sem bet e sem Série A: os orçamentos de 2027 que já mostram o tamanho do corte, do Flamengo ao Inter",
       "pilar": "Dinheiro",
-      "noAr": "Novo (ESPN): o Conselho Deliberativo do Grêmio aprovou em 8/12 o orçamento de 2027, com déficit de R$ 98 milhões. Fluminense (ge, 5/12): o Conselho Fiscal aprovou o orçamento de 2027 com déficit de pouco mais de R$ 18,3 milhões; patrocínio e publicidade caem 59%, de R$ 123,5 milhões para R$ 50 milhões, pela saída do máster depois da MP das bets; premiações caem de R$ 63,6 milhões para R$ 48,3 milhões e o Sócio Futebol, de R$ 71 milhões para R$ 49,8 milhões; o parecer pede \"extrema austeridade\" e o texto vai ao Conselho Deliberativo. Inter (ge, 6/12): a TV cai de R$ 155,2 milhões para cerca de R$ 24 milhões na Série B, perto do que o futebol custa por mês (R$ 20,7 milhões). Flamengo: o Conselho de Administração aprovou em 7/12 o orçamento, com receita de R$ 1,536 bilhão e déficit de R$ 90 milhões (ge, 8/12), com a Betano suspensa até março (sua matéria, 16/11; edital de 1/12). Palmeiras: trocou a Sportingbet pela Pierre, de até R$ 120 milhões (UOL e ge, 5/12).",
+      "noAr": "Novo (UOL, 14/12): o orçamento do Corinthians prevê R$ 187 milhões em patrocínios em 2027, contra R$ 256 milhões em 2026, queda de R$ 69 milhões (27%), já contando um máster novo; no futebol, a receita sem venda de jogadores cai de R$ 773 milhões para R$ 639 milhões. Novo (ESPN, 14/12): o Fluminense estima perder R$ 86 milhões por ano sem as bets e trata Martinelli, Hércules, Savarino e Canobbio como ativos de mercado. Novo (UOL, 14/12): o futebol do São Paulo teve déficit de R$ 98,7 milhões até setembro, quando o orçamento previa superávit de R$ 60,9 milhões. Novo (ESPN): o Conselho Deliberativo do Grêmio aprovou em 8/12 o orçamento de 2027, com déficit de R$ 98 milhões. Fluminense (ge, 5/12): o Conselho Fiscal aprovou o orçamento de 2027 com déficit de pouco mais de R$ 18,3 milhões; patrocínio e publicidade caem 59%, de R$ 123,5 milhões para R$ 50 milhões, pela saída do máster depois da MP das bets; premiações caem de R$ 63,6 milhões para R$ 48,3 milhões e o Sócio Futebol, de R$ 71 milhões para R$ 49,8 milhões; o parecer pede \"extrema austeridade\" e o texto vai ao Conselho Deliberativo. Inter (ge, 6/12): a TV cai de R$ 155,2 milhões para cerca de R$ 24 milhões na Série B, perto do que o futebol custa por mês (R$ 20,7 milhões). Flamengo: o Conselho de Administração aprovou em 7/12 o orçamento, com receita de R$ 1,536 bilhão e déficit de R$ 90 milhões (ge, 8/12), com a Betano suspensa até março (sua matéria, 16/11; edital de 1/12). Palmeiras: trocou a Sportingbet pela Pierre, de até R$ 120 milhões (UOL e ge, 5/12).",
       "lacuna": "Cada orçamento saiu isolado. Ninguém pôs lado a lado quanto cada grande do Rio perde de bet em 2027, o que cada um corta e quem já tem substituto.",
       "apuracao": [
         "Quanto o máster pesava em cada orçamento de 2026 (Flamengo, Fluminense, Vasco, Botafogo) e quanto entra no lugar em 2027 [CONFIRMAR nos documentos de cada clube]",
-        "O que o Conselho de Administração do Flamengo muda na proposta na segunda (7/12)?",
+        "O que mudou entre a proposta e o orçamento aprovado pelo Conselho de Administração do Flamengo em 7/12? [CONFIRMAR]",
         "Quando o Conselho Deliberativo do Fluminense vota o orçamento? [CONFIRMAR]",
         "Vasco e Botafogo já apresentaram os números de 2027? [CONFIRMAR]"
       ],
       "quemOuvir": "Diretorias financeiras de Flamengo e Fluminense, conselhos fiscais, Vasco e Botafogo (SAF), especialistas em finanças do futebol.",
       "fontes": [
+        {
+          "nome": "UOL, 14/12 (Corinthians)",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/corinthians-preve-perder-r-69-mi-em-patrocinios-apos-saida-das-bets.ghtm"
+        },
+        {
+          "nome": "ESPN, 14/12 (Fluminense)",
+          "url": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17639931/fluminense-sem-busca-reforcos-martinelli-tres-ativos-mercado-precos-definidos"
+        },
+        {
+          "nome": "UOL, 14/12 (São Paulo)",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/futebol-do-sao-paulo-troca-superavit-por-deficit-de-r-98-mi-ate-setembro.ghtm"
+        },
         {
           "nome": "ESPN (orçamento do Grêmio)",
           "url": "https://www.espn.com.br/futebol/gremio/artigo/_/id/17619956/orcamento-gremio-2027-deficit-assustador-metas-numeros"
@@ -3369,8 +3420,8 @@ window.VIRADA_MATERIAS = {
           "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/16/flamengo-tem-contrato-com-bet-suspenso-e-faz-orcamento-para-2027-r-15-bi.ghtm"
         }
       ],
-      "inputPronto": "Pauta pra matéria no UOL: comparar os orçamentos de 2027 dos grandes sem bet e o tombo do Inter na Série B, com o gancho da votação do orçamento do Flamengo na segunda (7/12). Fontes: https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/05/conselho-fiscal-do-fluminense-aprova-orcamento-para-2027-mas-sinaliza-necessidade-de-austeridade.ghtml e https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/06/inter-gasta-com-futebol-atual-por-mes-quase-o-que-recebera-de-tv-em-todo-2027-veja-valores.ghtml",
-      "prazo": "Dezembro, com os orçamentos de Flamengo (aprovado em 7/12) e Fluminense (no Conselho Deliberativo) [CONFIRMAR data do Fluminense]."
+      "inputPronto": "Pauta pra matéria no UOL: comparar o que Flamengo, Fluminense e Corinthians perdem sem as bets em 2027 e o que cada um corta ou põe à venda, com a ressalva de que cada orçamento usa um critério. Fontes: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/corinthians-preve-perder-r-69-mi-em-patrocinios-apos-saida-das-bets.ghtm , https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17639931/fluminense-sem-busca-reforcos-martinelli-tres-ativos-mercado-precos-definidos e https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/08/conselho-do-flamengo-aprova-orcamento-para-2027-veja-detalhes.ghtml",
+      "prazo": "Esta semana: os números de Corinthians, Fluminense e São Paulo saíram nesta segunda (14/12)."
     },
     {
       "id": "credores-torcedores-sp-vasco-inter",
@@ -3426,8 +3477,7 @@ window.VIRADA_MATERIAS = {
           "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/06/inter-gasta-com-futebol-atual-por-mes-quase-o-que-recebera-de-tv-em-todo-2027-veja-valores.ghtml"
         }
       ],
-      "inputPronto": "Pauta pra matéria no UOL: os clubes que dependem de torcedor rico. São Paulo com cinco famílias a CDI, Inter com Delcir Sonda pela terceira vez no ano, Grêmio repassando 30% das vendas de 2027 a Celso Rigo e o Vasco com o investidor da SAF. Me ajuda a estruturar a comparação: quanto, a que juro, com que garantia e quem aprovou. Fontes: https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/11/entenda-como-vai-funcionar-o-projeto-do-sao-paulo-com-familias-milionarias-numero-aumentou.ghtml , https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/11/inter-recorre-a-delcir-sonda-pela-terceira-vez-no-ano-para-quitar-dividas-veja-valores.ghtml , https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/11/gremio-preve-r-220-milhoes-em-vendas-de-atletas-em-2027-e-vai-repassar-30percent-para-empresario.ghtml",
-      "novoEm": "13/12 9h"
+      "inputPronto": "Pauta pra matéria no UOL: os clubes que dependem de torcedor rico. São Paulo com cinco famílias a CDI, Inter com Delcir Sonda pela terceira vez no ano, Grêmio repassando 30% das vendas de 2027 a Celso Rigo e o Vasco com o investidor da SAF. Me ajuda a estruturar a comparação: quanto, a que juro, com que garantia e quem aprovou. Fontes: https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/11/entenda-como-vai-funcionar-o-projeto-do-sao-paulo-com-familias-milionarias-numero-aumentou.ghtml , https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/11/inter-recorre-a-delcir-sonda-pela-terceira-vez-no-ano-para-quitar-dividas-veja-valores.ghtml , https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/11/gremio-preve-r-220-milhoes-em-vendas-de-atletas-em-2027-e-vai-repassar-30percent-para-empresario.ghtml"
     },
     {
       "id": "eleicoes-paulistas-comando-em-aberto",
@@ -3522,8 +3572,7 @@ window.VIRADA_MATERIAS = {
           "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/02/situacao-nao-registra-chapa-portugal-gouvea-e-candidato-unico-e-sera-presidente-do-sao-paulo.ghtml"
         }
       ],
-      "inputPronto": "Pauta pra matéria no UOL: as eleições de Corinthians, São Paulo e Santos terminaram, e cada clube vira o ano de um jeito: Teixeira reeleito, Gouvêa chegando e Janikian com a posse suspensa. Me ajuda a estruturar o que cada eleição destravou e o que segue parado. Fontes: https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/12/com-recorde-de-votos-marcelo-teixeira-e-reeleito-presidente-do-santos.ghtml e https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/10/justica-suspende-posse-de-presidente-eleito-do-corinthians-ate-conclusao-de-pericia-sobre-eleicao.ghtml",
-      "novoEm": "13/12 19h"
+      "inputPronto": "Pauta pra matéria no UOL: as eleições de Corinthians, São Paulo e Santos terminaram, e cada clube vira o ano de um jeito: Teixeira reeleito, Gouvêa chegando e Janikian com a posse suspensa. Me ajuda a estruturar o que cada eleição destravou e o que segue parado. Fontes: https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/12/com-recorde-de-votos-marcelo-teixeira-e-reeleito-presidente-do-santos.ghtml e https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/10/justica-suspende-posse-de-presidente-eleito-do-corinthians-ate-conclusao-de-pericia-sobre-eleicao.ghtml"
     },
     {
       "id": "santos-neymar-pai-ceo-conflito",
@@ -3549,8 +3598,7 @@ window.VIRADA_MATERIAS = {
           "url": "https://www.espn.com.br/futebol/santos/artigo/_/id/17630358/marcelo-teixeira-reeleito-presidente-santos-deve-seguir-neymar-pai-como-braco-direito-nova-gestao"
         }
       ],
-      "inputPronto": "Pauta pra matéria no UOL: Marcelo Teixeira foi reeleito no Santos e vai renovar com Neymar pai como CEO, enquanto o clube negocia a renovação de Neymar. Me ajuda a estruturar a matéria sobre quem decide, o que diz o estatuto e as perguntas para os dois lados. Fontes: https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/13/divida-bilionaria-renovacoes-e-mais-veja-os-principais-desafios-de-marcelo-teixeira-reeleito-no-santos.ghtml e https://www.espn.com.br/futebol/santos/artigo/_/id/17630358/marcelo-teixeira-reeleito-presidente-santos-deve-seguir-neymar-pai-como-braco-direito-nova-gestao",
-      "novoEm": "13/12 5h"
+      "inputPronto": "Pauta pra matéria no UOL: Marcelo Teixeira foi reeleito no Santos e vai renovar com Neymar pai como CEO, enquanto o clube negocia a renovação de Neymar. Me ajuda a estruturar a matéria sobre quem decide, o que diz o estatuto e as perguntas para os dois lados. Fontes: https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/13/divida-bilionaria-renovacoes-e-mais-veja-os-principais-desafios-de-marcelo-teixeira-reeleito-no-santos.ghtml e https://www.espn.com.br/futebol/santos/artigo/_/id/17630358/marcelo-teixeira-reeleito-presidente-santos-deve-seguir-neymar-pai-como-braco-direito-nova-gestao"
     },
     {
       "id": "corinthians-oito-bans-inter",
@@ -3610,8 +3658,7 @@ window.VIRADA_MATERIAS = {
           "nome": "ge, 7/12 (PGFN)",
           "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/07/corinthians-chega-a-seis-meses-de-atraso-em-acordo-e-mantem-risco-de-perder-desconto-de-r-600-mi.ghtml"
         }
-      ],
-      "novoEm": "13/12 5h"
+      ]
     },
     {
       "id": "queda-quem-paga-a-conta",
@@ -3658,8 +3705,7 @@ window.VIRADA_MATERIAS = {
           "url": "https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/02/como-fica-a-receita-de-clubes-da-ffu-e-libra-com-cenarios-de-rebaixamentos.htm"
         }
       ],
-      "inputPronto": "Pauta pra matéria no UOL: quem paga a conta da queda depois da última rodada, clube a clube, começando pelo Botafogo (GDA, recuperação judicial e TV que cai até 70%), com Grêmio, Inter e Mirassol e o efeito no contrato da Libra. Me ajuda a estruturar a matéria para quinta. Fontes: https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/02/gda-vai-assumir-o-botafogo-em-caso-de-rebaixamento-entenda-cenario-nos-bastidores-da-saf.ghtml e https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/02/como-fica-a-receita-de-clubes-da-ffu-e-libra-com-cenarios-de-rebaixamentos.htm",
-      "novoEm": "13/12 19h"
+      "inputPronto": "Pauta pra matéria no UOL: quem paga a conta da queda depois da última rodada, clube a clube, começando pelo Botafogo (GDA, recuperação judicial e TV que cai até 70%), com Grêmio, Inter e Mirassol e o efeito no contrato da Libra. Me ajuda a estruturar a matéria para quinta. Fontes: https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/02/gda-vai-assumir-o-botafogo-em-caso-de-rebaixamento-entenda-cenario-nos-bastidores-da-saf.ghtml e https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/02/como-fica-a-receita-de-clubes-da-ffu-e-libra-com-cenarios-de-rebaixamentos.htm"
     },
     {
       "id": "pgfn-corinthians-galo",
@@ -3761,8 +3807,7 @@ window.VIRADA_MATERIAS = {
         "fato": "Novo (ge, 13/12): o preparador físico Cristiano Nunes, na seleção desde meados de 2025, também está de saída e deve ir para o Inter com Jair Ventura. Novo (ge, 12/12): Ancelotti pediu a permanência de Juan, e a CBF reviu a demissão e reabriu conversas até a Copa de 2030, com decisão esperada até o Natal e valores revistos; Sérgio Dimas também fica. Novos cortes não estão descartados. Na sexta (11/12), a CBF confirmou em nota a saída só de Rodrigo Caetano e Cícero Souza, por reestruturação administrativa e orçamentária (sua matéria no UOL, 11/12). A CBF decidiu não renovar com o coordenador executivo Rodrigo Caetano, o coordenador técnico Juan, o gerente Cícero Souza e o supervisor Sérgio Dimas, com contratos até 31/12; a comissão de Ancelotti está imune, e a CBF entra em recesso em 14/12 (ge, 7/12). A decisão partiu da CBF, sem renegociação (Joanna de Assis, UOL, 7/12). A Sub-17 de Cícero caiu para a Itália nos pênaltis nas quartas (CBF, 7/12). Novo (UOL, 8/12): a CBF vai ouvir Ancelotti antes de escolher os substitutos e pensa num executivo bem mais barato que Caetano; o corte é ligado à perda estimada de R$ 400 milhões por ano com as bets (Rodrigo Mattos). Caetano é alvo do Corinthians e do Atlético-MG, que anunciou a saída de Paulo Bracks no mesmo dia (UOL, 8/12).",
         "desdobramento": "Próximo passo: o acerto com Juan até o Natal, em condições revistas, e quem assume as funções de Caetano e Cícero. Perguntar à CBF se haverá novos cortes [CONFIRMAR].",
         "fonte": "ge, 12 e 13/12; CBF e UOL, 11/12",
-        "url": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/12/12/ancelotti-intervem-e-cbf-reabre-conversas-por-renovacao-com-juan-ate-a-copa-de-2030.ghtml",
-        "novoEm": "13/12 19h"
+        "url": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/12/12/ancelotti-intervem-e-cbf-reabre-conversas-por-renovacao-com-juan-ate-a-copa-de-2030.ghtml"
       },
       {
         "titulo": "CBF chama o contrato da FFU de entrave para a liga",
@@ -3786,13 +3831,13 @@ window.VIRADA_MATERIAS = {
         "data": "Até 15/12",
         "tipo": "Diretoria",
         "evento": "Boto trabalha em transição, com a renovação de Pedro na mesa",
-        "detalhe": "Rossi e Léo Pereira também têm renovação pendente (sua matéria no UOL, 3/12). A ESPN (11/12) diz que o último dia é domingo, 13/12 [CONFIRMAR]."
+        "detalhe": "Boto se despediu do Ninho no sábado, 12/12 (ge, 14/12); sua matéria de 3/12 fala em transição até 15/12. Rossi e Léo Pereira também têm renovação pendente (sua matéria, 3/12)."
       },
       {
         "data": "14/12",
         "tipo": "Tribunal",
         "evento": "Jorginho é julgado pela Conmebol por videoconferência",
-        "detalhe": "Decisão não sai no mesmo dia e pode ficar para 2027 (ge, 4/12)."
+        "detalhe": "Audiência virtual, com depoimento do jogador; o resultado não sai na hora (sua matéria no UOL, 14/12) e pode ficar para 2027 (ge, 4/12)."
       },
       {
         "data": "Antes da Copa Feminina",
@@ -3870,7 +3915,7 @@ window.VIRADA_MATERIAS = {
         "recorte": "Política",
         "titulo": "O fim da onda portuguesa? Boto se diz o primeiro diretor estrangeiro do Brasil, e o Flamengo desiste do cargo",
         "jaSaiu": "O Record publicou a frase (30/11). Não encontrei o mapa dos executivos estrangeiros na Série A.",
-        "ideia": "Atualizado (11/12): Jardine recusou e deve ir para o Orlando City (ge, 9/12), e o Flamengo não vai repetir a figura de diretor de futebol, buscando um gerente ou CEO (UOL, 10/12). O clube que puxou a onda portuguesa perde técnico e diretor portugueses sem substituto definido. O Boto se disse \"o primeiro diretor estrangeiro a trabalhar no Brasil e no Flamengo\" e previu que os clubes vão \"importar este tipo de profissionais\". Testar a frase e mapear os executivos de futebol estrangeiros da Série A em 2026, a começar por Admar Lopes, no Vasco. Comparar com a onda de técnicos portugueses e perguntar o que muda quando o diretor também vem de fora.",
+        "ideia": "Atualizado (ge, 14/12): Boto não terá substituto específico, e a função será dividida em três. Atualizado (11/12): Jardine recusou e deve ir para o Orlando City (ge, 9/12), e o Flamengo não vai repetir a figura de diretor de futebol, e também desistiu da ideia de um CEO (ge, 14/12). O clube que puxou a onda portuguesa perde técnico e diretor portugueses sem substituto definido. O Boto se disse \"o primeiro diretor estrangeiro a trabalhar no Brasil e no Flamengo\" e previu que os clubes vão \"importar este tipo de profissionais\". Testar a frase e mapear os executivos de futebol estrangeiros da Série A em 2026, a começar por Admar Lopes, no Vasco. Comparar com a onda de técnicos portugueses e perguntar o que muda quando o diretor também vem de fora.",
         "comoApurar": "Organogramas dos 20 clubes da Série A; histórico de diretores estrangeiros no Brasil. Só contestar o \"primeiro\" com caso anterior documentado [CONFIRMAR].",
         "prazo": "Até a saída de Boto, no fim do ano.",
         "fonte": "Record (Portugal), entrevista com José Boto, 30/11",
@@ -3938,7 +3983,7 @@ window.VIRADA_MATERIAS = {
         "jaSaiu": "O ge mostrou as faixas de pena, de advertência a quatro anos (4/12); você contou a data e a linha da defesa (4/12). Não encontrei quem cruzasse cada faixa com os jogos de 2027.",
         "ideia": "Pegar as penas possíveis e transformar em jogos: quantas partidas de Supercopa, Carioca, Libertadores e Brasileiro ele perderia em cada cenário e quando voltaria, com o contrato do jogador, de 34 anos, como pano de fundo.",
         "comoApurar": "Regulamento antidopagem da Conmebol e Código Mundial [CONFIRMAR artigos]; calendário de 2027 da CBF e da Conmebol; contrato de Jorginho [CONFIRMAR vínculo].",
-        "prazo": "Segunda (14/12), dia do julgamento; segue até a decisão.",
+        "prazo": "Hoje (14/12), dia do julgamento; segue até a decisão.",
         "fonte": "ge, 4/12; sua matéria no UOL, 4/12",
         "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/04/julgamento-de-jorginho-do-flamengo-ja-tem-data-na-conmebol-entenda-possiveis-cenarios.ghtml",
         "inputPronto": "Pauta pra matéria no UOL: o que cada faixa de pena possível para Jorginho tira do Flamengo em 2027, em jogos e datas. Munição minha: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/04/jorginho-entra-de-ferias-no-flamengo-com-julgamento-de-doping-a-vista.ghtm"
@@ -4036,106 +4081,72 @@ window.VIRADA_MATERIAS = {
     ],
     "doDia": [
       {
-        "data": "2026-12-13",
-        "recorte": "Bastidores",
-        "noticia": "O Flamengo vai com os titulares desde a estreia no Carioca, em 13 ou 14/1, e joga em Belém, Manaus e Cariacica (ge e UOL, 12/12). O calendário que a Ferj publicou na sexta tem a quarta data do estadual em 24/1, dia da Supercopa contra o Palmeiras.",
-        "fonte": "Ferj, 11/12; UOL, 12/12",
-        "url": "https://static.fferj.com.br/media/upload/transparencia/0d7c3bd62ee54b6f95c5977b15ddadea.pdf",
-        "titulo": "O Carioca marca rodada para o dia da Supercopa, e o Flamengo vira quebra-cabeça",
-        "ideia": "Mostrar o choque entre o documento da Ferj e a data da CBF, para onde pode ir o jogo do Flamengo e o que sobra de descanso. São quatro compromissos em 12 dias, com nove de pré-temporada e técnico novo. O Maracanã também deve reabrir em 23 ou 24/1, sem dono definido para a estreia da grama.",
-        "porqueAgora": "A Ferj só atende em plantão remoto de 14 a 18/12 e depois volta em 4/1.",
-        "jaSaiu": "Não encontrei. O ge deu a data do Maracanã e a tabela dos três primeiros jogos.",
-        "comoApurar": "Departamento de Competições da Ferj, CBF, Flamengo e Palmeiras.",
-        "cuidado": "O documento traz datas-base, não a tabela: a partida do Flamengo pode ser antecipada ou adiada [CONFIRMAR].",
-        "inputPronto": "Pauta pra matéria no UOL: o calendário da Ferj tem rodada do Carioca em 24/1, dia da Supercopa Flamengo x Palmeiras. Para onde vai o jogo do Flamengo? Me ajuda a estruturar. Fontes: https://static.fferj.com.br/media/upload/transparencia/0d7c3bd62ee54b6f95c5977b15ddadea.pdf e https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/flamengo-fara-tres-primeiros-jogos-do-carioca-fora-do-rio-de-janeiro.ghtm"
-      },
-      {
-        "data": "2026-12-13",
-        "recorte": "Dinheiro",
-        "noticia": "Papa anunciou quatro auxiliares ao se despedir do Del Valle: Ignacio Risso, Adrián Magallanes, Ignacio Barboza e Juan Giuffra (ge, 13/12, à noite); Jardim levou a comissão dele.",
-        "fonte": "ge, 13/12",
-        "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/13/joaquin-papa-anuncia-quatro-auxiliares-que-vao-formar-sua-comissao-tecnica-no-flamengo.ghtml",
-        "titulo": "A comissão que vai e volta com o técnico: quanto custa recomeçar do zero a cada troca",
-        "ideia": "Contar quantos profissionais entraram e saíram com cada técnico do Flamengo desde 2019, quanto o clube gastou em rescisões de comissão e o que sobrou de equipe permanente. A conta interessa agora, com corte de 10% na folha do futebol e Barroca no papel de elo fixo entre elenco e diretoria.",
-        "porqueAgora": "Os nomes saíram na noite deste domingo, e os contratos ainda serão assinados no Rio.",
-        "jaSaiu": "O ge deu os nomes. Nas leituras desta rodada, não encontrei o levantamento do custo das trocas.",
-        "comoApurar": "Balanços do Flamengo (rescisões e folha do futebol), anúncios oficiais de cada comissão, BID e diretoria.",
-        "cuidado": "O custo da comissão de Papa e o das rescisões não foram divulgados [CONFIRMAR].",
-        "inputPronto": "Pauta pra matéria no UOL: quanto custa ao Flamengo trocar a comissão técnica inteira junto com o treinador. Papa traz quatro auxiliares, e Jardim levou todos os dele. Quero o histórico desde 2019 e a conta nos balanços. Me ajuda a estruturar. Fonte: https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/13/joaquin-papa-anuncia-quatro-auxiliares-que-vao-formar-sua-comissao-tecnica-no-flamengo.ghtml"
-      },
-      {
-        "data": "2026-12-13",
-        "recorte": "Bastidores",
-        "noticia": "Eduardo Barroca indicou Joaquín Papa e André Jardine antes mesmo de assinar com o Flamengo, e terá carta branca para opinar no trabalho do técnico (UOL, 13/12).",
-        "fonte": "UOL, 13/12",
-        "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/13/barroca-teve-participacao-ativa-em-escolha-de-tecnico-do-flamengo.ghtm",
-        "titulo": "Quem responde se Papa não der certo? O futebol do Flamengo sem um dono só",
-        "ideia": "O coordenador que indicou o técnico também vai opinar no trabalho dele, e a função de Boto será dividida entre mais de uma pessoa. Desenhar quem indica, quem contrata, quem assina e quem demite, e comparar com o modelo em que Boto concentrava o cargo. Os prazos também contam: Barroca tem um ano de contrato, com opção de mais um, e Papa pode sair depois da primeira temporada.",
-        "porqueAgora": "O UOL revelou a participação de Barroca hoje, nos últimos dias de Boto no clube.",
-        "jaSaiu": "O UOL contou a participação na escolha, e a ESPN, a divisão das funções de Boto. Nas leituras desta rodada, não encontrei o mapa de quem decide o quê.",
-        "comoApurar": "Diretoria do Flamengo, nota oficial de 11/12, estatuto e alçadas de contratação [CONFIRMAR].",
-        "inputPronto": "Pauta pra matéria no UOL: Barroca indicou Papa antes de assinar com o Flamengo, e a função de Boto será dividida. Me ajuda a estruturar o mapa de quem decide o quê no futebol do clube em 2027. Fonte: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/13/barroca-teve-participacao-ativa-em-escolha-de-tecnico-do-flamengo.ghtm",
-        "novoEm": "13/12 9h"
-      },
-      {
-        "data": "2026-12-13",
-        "recorte": "Dinheiro",
-        "noticia": "O Palmeiras fechou 2026 com R$ 361,3 milhões em premiações, e o Flamengo, campeão brasileiro, foi o segundo, R$ 221 milhões atrás; o título do Brasileirão e a semifinal da Libertadores renderam cerca de R$ 55 milhões cada ao Rubro-Negro (ge, 13/12).",
-        "fonte": "ge, 13/12",
-        "url": "https://ge.globo.com/gato-mestre/noticia/2026/12/13/ranking-de-premiacoes-palmeiras-fecha-ano-na-lideranca-com-r-361-milhoes-e-cresce-12percent-veja-lista.ghtml",
-        "titulo": "Campeão e R$ 221 milhões atrás: quanto o Flamengo conta com taça para fechar 2027",
-        "ideia": "O ge deu o ranking; a pauta é levar o número para o orçamento. Com a bet suspensa e prejuízo de R$ 90 milhões projetado, quanto de premiação o Flamengo pôs na conta de 2027, até que fase de cada torneio, e quanto da taça fica no clube depois de pagar o elenco. O ano do Palmeiras mostra o tamanho do desvio que uma boa campanha nas copas provoca.",
-        "porqueAgora": "O ranking saiu hoje, com o orçamento recém-aprovado e a diretoria oferecendo salário menor com premiação mais agressiva, caso de Jardine (UOL, 10/12).",
-        "jaSaiu": "O ge publicou o ranking e a distância entre os dois. Nas leituras desta rodada, não encontrei a comparação com a meta de premiação de 2027.",
-        "comoApurar": "Orçamento de 2027 e balancetes na transparência do clube, regra de premiação do elenco, tabelas de prêmios de CBF, Conmebol e Libra.",
-        "inputPronto": "Pauta pra matéria no UOL: o Flamengo foi campeão brasileiro e terminou 2026 R$ 221 milhões atrás do Palmeiras em premiações. Me ajuda a estruturar a matéria sobre quanto o clube conta com taça para fechar o orçamento de 2027 e quanto do prêmio fica com o elenco. Fonte: https://ge.globo.com/gato-mestre/noticia/2026/12/13/ranking-de-premiacoes-palmeiras-fecha-ano-na-lideranca-com-r-361-milhoes-e-cresce-12percent-veja-lista.ghtml",
-        "cuidado": "A distância inclui o Brasileirão, mas o ranking geral do ge não, porque a FFU não abriu os valores. Não compare com o ranking de 2025 sem conferir o critério [CONFIRMAR].",
-        "novoEm": "13/12 13h"
-      },
-      {
-        "data": "2026-12-13",
-        "recorte": "Bastidores",
-        "noticia": "O Palmeiras marcou a volta do elenco para 6 de janeiro, dois dias depois do Flamengo, e Abel só deve se reapresentar semanas mais tarde, com férias maiores autorizadas por Leila Pereira (ge, 13/12).",
-        "fonte": "ge, 13/12",
-        "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/13/palmeiras-marca-data-de-reapresentacao-do-elenco-em-2027.ghtml",
-        "titulo": "33 dias contra 25: a conta das férias antes da Supercopa, e um técnico que pode chegar em cima da hora",
-        "ideia": "Montar dois calendários lado a lado. O Flamengo parou em 2/12 e volta em 4/1, 33 dias depois. O Palmeiras parou em 12/12 e volta em 6/1, 25 dias depois, com estreia no Paulista prevista para o fim de semana de 10/1, contra o Capivariano. Até 24/1, são 20 dias de trabalho para um e 18 para o outro, mas Papa chega novo ao clube e Abel volta depois do elenco. Quem tem a vantagem?",
-        "porqueAgora": "A data do Palmeiras saiu na tarde deste domingo, e o Flamengo já definiu que joga o Carioca com os titulares.",
-        "jaSaiu": "O ge deu a data do Palmeiras, e a preparação do Flamengo saiu no sábado. Nas leituras desta rodada, não encontrei a comparação.",
-        "comoApurar": "Datas de reapresentação dos dois clubes, regra de férias dos atletas, preparadores físicos e tabelas de Ferj e FPF.",
-        "inputPronto": "Pauta pra matéria no UOL: a conta das férias de Flamengo e Palmeiras antes da Supercopa de 24/1. O Flamengo volta em 4/1, com técnico novo; o Palmeiras, em 6/1, sem Abel nas primeiras semanas. Quero os dois calendários lado a lado e o que preparadores físicos dizem. Me ajuda a estruturar. Fonte: https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/13/palmeiras-marca-data-de-reapresentacao-do-elenco-em-2027.ghtml",
-        "cuidado": "As contas de dias são minhas, pelas datas publicadas. Falta a data da volta de Abel e como o clube completa os 30 dias de férias dos atletas [CONFIRMAR].",
-        "novoEm": "13/12 19h"
-      },
-      {
-        "data": "2026-12-13",
-        "recorte": "Campo e bola",
-        "noticia": "Papa contou que, em cerca de 25 dos 55 jogos do ano no Del Valle, trocou oito ou dez jogadores, e terá nove dias de trabalho antes da estreia no Flamengo (ge, 12 e 13/12).",
-        "fonte": "ge, 13/12",
-        "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/13/novo-tecnico-do-flamengo-joaquin-papa-ja-venceu-16-jogos-seguidos-e-tem-sonho-de-ganhar-libertadores.ghtml",
-        "titulo": "O técnico que roda o time cabe no orçamento do corte?",
-        "ideia": "Ligar o método à conta do clube: um treinador que usa muita gente e muita base ajuda a direção que quer cortar 10% da folha do futebol e contratar só jogador livre. Levantar quantos atletas o Flamengo usou em 2026 e quantos eram da base, e comparar com o Del Valle de Papa.",
-        "porqueAgora": "Papa ainda vai assinar no Rio, e o elenco de 2027 está sendo montado.",
-        "jaSaiu": "O ge contou o perfil e a rotação. Não encontrei a ligação com o corte da folha.",
-        "comoApurar": "Escalações de Flamengo e Del Valle em 2026, diretoria e a base rubro-negra.",
-        "inputPronto": "Pauta pra matéria no UOL: Papa trocou oito ou dez jogadores em cerca de 25 dos 55 jogos no Del Valle. O método combina com o corte de 10% da folha no Flamengo? Me ajuda a estruturar com os números dos dois elencos. Fonte: https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/13/novo-tecnico-do-flamengo-joaquin-papa-ja-venceu-16-jogos-seguidos-e-tem-sonho-de-ganhar-libertadores.ghtml",
-        "cuidado": "A ligação entre a escolha do técnico e o corte é interpretação: [CONFIRMAR] com a diretoria.",
-        "novoEm": "13/12 5h"
-      },
-      {
-        "data": "2026-12-13",
+        "data": "2026-12-14",
         "recorte": "Tribunais",
-        "noticia": "Yuri Alberto cobra 13 parcelas de imagem, FGTS e dois salários do Corinthians, e o clube contesta que a Justiça do Trabalho possa julgar o direito de imagem (ge, 12/12); o Corinthians citou o Flamengo como possível destino (ESPN, 11/12).",
-        "fonte": "ge, 12/12",
-        "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/12/yuri-alberto-alega-na-justica-que-o-corinthians-deve-13-parcelas-de-direitos-de-imagem-veja-os-valores.ghtml",
-        "titulo": "Imagem conta como salário atrasado? A tese do Corinthians contra Yuri interessa ao Flamengo",
-        "ideia": "A defesa do Corinthians tenta tirar o direito de imagem da conta do atraso. Explicar o que a lei diz e o que mudaria para os clubes que pagam boa parte do elenco por imagem, entre eles o Flamengo, onde esse gasto subiu 37% em um ano, segundo o recorte já na Central.",
-        "porqueAgora": "As 48 horas para liberar o registro vencem neste domingo [CONFIRMAR contagem].",
-        "jaSaiu": "O ge deu as cobranças e a contestação. Não encontrei o efeito da tese para os outros clubes.",
-        "comoApurar": "Lei Geral do Esporte, decisão da 77ª Vara do Trabalho de São Paulo, advogados trabalhistas e os balanços.",
-        "inputPronto": "Pauta pra matéria no UOL: o Corinthians diz que a Justiça do Trabalho não pode julgar o direito de imagem cobrado por Yuri Alberto. O que a lei diz e o que muda para clubes como o Flamengo? Me ajuda a estruturar. Fonte: https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/12/yuri-alberto-alega-na-justica-que-o-corinthians-deve-13-parcelas-de-direitos-de-imagem-veja-os-valores.ghtml",
-        "cuidado": "O interesse do Flamengo em Yuri é alegação do Corinthians, não fato: ouvir o clube.",
-        "novoEm": "13/12 5h"
+        "noticia": "Jorginho depõe hoje, por vídeo, à Comissão Disciplinar da Conmebol; a CBF não foi notificada ao longo do processo.",
+        "fonte": "Sua matéria no UOL, 14/12",
+        "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/jorginho-encara-julgamento-por-doping-que-pode-impactar-carreira-e-flamengo.ghtm",
+        "titulo": "Se vier gancho da Conmebol, quem avisa a CBF? O caminho da punição de Jorginho até o Carioca e o Brasileirão",
+        "ideia": "Sair do julgamento e mostrar o dia seguinte: como uma eventual suspensão por doping decidida na Conmebol passa a valer nas competições da Ferj e da CBF, quem comunica quem e a partir de quando o jogador para.",
+        "porqueAgora": "A audiência é hoje e o resultado sai depois. A explicação do caminho pode ficar pronta antes da decisão.",
+        "jaSaiu": "A falta de aviso à CBF está nas suas matérias de 1, 4 e 14/12. Não encontrei o passo a passo da extensão de uma pena ao Brasil.",
+        "comoApurar": "Regulamento antidopagem da Conmebol e Código Mundial Antidopagem (reconhecimento de decisões); CBF, Ferj, ABCD e um advogado da área [CONFIRMAR artigos].",
+        "cuidado": "Não afirmar culpa nem antecipar pena.",
+        "inputPronto": "Pauta pra matéria no UOL: se a Conmebol punir Jorginho, como a suspensão passa a valer no Carioca e no Brasileirão, já que a CBF não foi notificada do processo? Me ajuda com a estrutura e as perguntas para CBF, Ferj, ABCD e Conmebol. Matéria minha: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/jorginho-encara-julgamento-por-doping-que-pode-impactar-carreira-e-flamengo.ghtm"
+      },
+      {
+        "data": "2026-12-14",
+        "recorte": "Bastidores",
+        "noticia": "Danilo vai para o último ano como jogador e deve iniciar em 2027 a transição para dirigente do Flamengo.",
+        "fonte": "ge, 14/12",
+        "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/flamengo-define-nova-estrutura-do-futebol-para-2027-e-planeja-danilo-em-transicao-para-futuro-dirigente.ghtml",
+        "titulo": "Colega hoje, chefe amanhã: como o Flamengo separa o Danilo zagueiro do Danilo dirigente",
+        "ideia": "Tratar do conflito prático: ele vai opinar sobre renovação e venda de companheiros enquanto disputa posição? Comparar com outros jogadores que viraram dirigentes no mesmo clube e ver quanto tempo houve entre uma função e outra.",
+        "porqueAgora": "O plano veio a público, e Bap deve explicar o modelo em breve (ge).",
+        "jaSaiu": "O ge contou o plano em 14/12. Não encontrei matéria sobre as regras dessa convivência.",
+        "comoApurar": "Flamengo, estafe de Danilo e ex-jogadores que fizeram a transição; contrato dele até dezembro de 2027 (UOL) [CONFIRMAR se prevê a nova função].",
+        "cuidado": "Danilo negou em nota ter participado da escolha do técnico (ge). Registrar.",
+        "inputPronto": "Pauta pra matéria no UOL: Danilo joga em 2027 e começa a virar dirigente do Flamengo. Quais limites o clube vai pôr nas decisões sobre colegas? Me ajuda com a estrutura, casos comparáveis para checar e perguntas. Fonte: https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/flamengo-define-nova-estrutura-do-futebol-para-2027-e-planeja-danilo-em-transicao-para-futuro-dirigente.ghtml"
+      },
+      {
+        "data": "2026-12-14",
+        "recorte": "Mercado",
+        "noticia": "O diretor jurídico Rodrigo Monteiro ficará mais à frente das movimentações do Flamengo no mercado.",
+        "fonte": "ge, 14/12",
+        "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/flamengo-define-nova-estrutura-do-futebol-para-2027-e-planeja-danilo-em-transicao-para-futuro-dirigente.ghtml",
+        "titulo": "O advogado que vai à mesa: o que Rodrigo Monteiro negociou no Athletico e no Botafogo antes do Flamengo",
+        "ideia": "Levantar os negócios em que ele esteve e as disputas que vieram depois, para mostrar que tipo de negociador assume parte do lugar de um diretor de futebol.",
+        "porqueAgora": "A janela abre em janeiro, e ainda não está claro se ele centraliza as conversas.",
+        "jaSaiu": "O ge resumiu a passagem por Athletico-PR (2024) e Botafogo. Não encontrei o levantamento dos negócios.",
+        "comoApurar": "Agentes, Athletico-PR e Botafogo; balanços dos dois clubes no período; processos públicos ligados a contratos [CONFIRMAR a participação dele em cada um].",
+        "inputPronto": "Pauta pra matéria no UOL: perfil de Rodrigo Monteiro, diretor jurídico que vai ficar mais à frente do mercado do Flamengo, pelos negócios em que esteve no Athletico-PR e no Botafogo. Me ajuda com o roteiro de levantamento. Fonte: https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/flamengo-define-nova-estrutura-do-futebol-para-2027-e-planeja-danilo-em-transicao-para-futuro-dirigente.ghtml"
+      },
+      {
+        "data": "2026-12-14",
+        "recorte": "Dinheiro",
+        "noticia": "A divisão da função de Boto em três faz parte de um movimento de redução de custos no futebol do Flamengo.",
+        "fonte": "ge, 14/12",
+        "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/flamengo-define-nova-estrutura-do-futebol-para-2027-e-planeja-danilo-em-transicao-para-futuro-dirigente.ghtml",
+        "titulo": "Três no lugar de um sai mais barato? A conta do futebol sem diretor executivo",
+        "ideia": "Fazer a conta inversa do discurso: o custo de Boto contra o de Barroca, o acréscimo de função de Monteiro e os quatro auxiliares de Papa, e quanto isso representa no corte de R$ 78 milhões em pessoal.",
+        "porqueAgora": "Os 60 dias de cortes vão até o fim de janeiro, e a estrutura nova já está definida.",
+        "jaSaiu": "A gestão disse que parte do corte vem das saídas de Boto e Jardim (sua matéria, 8/12). Não encontrei a conta do modelo novo.",
+        "comoApurar": "Diretoria financeira, conselheiros e balancetes na transparência do clube [CONFIRMAR salários e cargos].",
+        "inputPronto": "Pauta pra matéria no UOL: o Flamengo dividiu o cargo de diretor executivo e fala em reduzir custos. Me ajuda a montar a conta do antes e depois, com Barroca, Monteiro e os quatro auxiliares de Papa. Fontes: https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/flamengo-define-nova-estrutura-do-futebol-para-2027-e-planeja-danilo-em-transicao-para-futuro-dirigente.ghtml e https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/08/orcamento-com-deficit-acirra-briga-politica-em-reuniao-no-flamengo.ghtm"
+      },
+      {
+        "data": "2026-12-14",
+        "recorte": "Mercado",
+        "noticia": "Bruno Spindel, ex-executivo do Flamengo, contou ao ge os bastidores da compra de Arrascaeta em 2019.",
+        "fonte": "ge, 14/12",
+        "url": "https://ge.globo.com/futebol/noticia/2026/12/14/da-missao-arrascaeta-as-tres-compras-de-gerson-spindel-revela-bastidores-de-negocios-por-flamengo-e-cruzeiro.ghtml",
+        "titulo": "De Spindel a Boto: quanto cada fase do mercado gastou e devolveu ao Flamengo",
+        "ideia": "Comparar os ciclos: compras, vendas e jogadores que saíram de graça em cada fase, para ver o que o clube deixa para trás ao abrir mão de um executivo da área.",
+        "porqueAgora": "A entrevista sai no mesmo dia em que o ge mostra que o clube não terá um novo diretor.",
+        "jaSaiu": "Não encontrei a comparação entre os dois períodos.",
+        "comoApurar": "Notas explicativas dos balanços de 2019 a 2025 e balancetes de 2026, com valores corrigidos; ouvir os dois executivos.",
+        "cuidado": "As decisões passavam por mais gente: não atribuir todo negócio a uma pessoa.",
+        "inputPronto": "Pauta pra matéria no UOL: comparar o mercado do Flamengo nas fases de Bruno Spindel e José Boto, com compras, vendas e saídas sem custo, agora que o clube fica sem diretor executivo. Me ajuda com o método e as ressalvas. Fontes: https://ge.globo.com/futebol/noticia/2026/12/14/da-missao-arrascaeta-as-tres-compras-de-gerson-spindel-revela-bastidores-de-negocios-por-flamengo-e-cruzeiro.ghtml e https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/flamengo-define-nova-estrutura-do-futebol-para-2027-e-planeja-danilo-em-transicao-para-futuro-dirigente.ghtml"
       }
     ]
   },
@@ -4145,7 +4156,7 @@ window.VIRADA_MATERIAS = {
         "data": "14/12 a 21/12",
         "tipo": "Copa Feminina",
         "evento": "Pré-venda de ingressos da Copa do Mundo Feminina para cartões Visa",
-        "detalhe": "Abre na segunda (14/12), às 10h, e vai até 21/12, às 6h, horário de Brasília (ge, 9/12)."
+        "detalhe": "Abriu hoje, às 10h, com relatos de erro e fila (UOL, 14/12), e vai até 21/12, às 6h (ge, 14/12)."
       },
       {
         "data": "16/12, 13h",
@@ -4158,6 +4169,12 @@ window.VIRADA_MATERIAS = {
         "tipo": "Conselho",
         "evento": "Reunião do Conselho da Fifa, em Doha",
         "detalhe": "O Guardian confirma a reunião nesta semana, em Doha (11/12) [CONFIRMAR dia e horário]. O plano de distribuição de receitas seria finalizado nesta sessão e levado ao Congresso de março (Fifa)."
+      },
+      {
+        "data": "21/12, 10h",
+        "tipo": "Copa Feminina",
+        "evento": "Venda de ingressos da Copa Feminina abre para todos os torcedores",
+        "detalhe": "Vai até 23/3/2027, às 10h, só no portal da Fifa (ge, 14/12)."
       },
       {
         "data": "18/2/2027",
@@ -4174,6 +4191,13 @@ window.VIRADA_MATERIAS = {
     ],
     "desdobramentos": [
       {
+        "titulo": "Fifa fez acordo de US$ 415 mil com chefe de segurança da Copa demitido",
+        "fato": "David Ceasar, que chefiava a segurança da Copa de 2026, foi demitido e processou a Fifa alegando interferência política. O acordo somou US$ 415 mil, incluindo custas (Inside World Football, 14/12; o título do site fala em 500 mil). O site diz que a demissão foi pedida pelo governo Trump; a justificativa citada foi reestruturação [CONFIRMAR resposta atual da Fifa].",
+        "desdobramento": "O caso reaparece na semana do Conselho em Doha e a três meses da eleição de 18/3/2027. Pergunta para a CBF: o tema entra na conversa sobre o voto do Brasil? [CONFIRMAR]",
+        "fonte": "Inside World Football, 14/12",
+        "url": "https://www.insideworldfootball.com/2026/12/14/fifa-pays-out-500k-in-compensation-to-employee-infantino-sacked-at-request-of-trump-administration/"
+      },
+      {
         "titulo": "Fifa desiste de mexer na regra do cartão vermelho antes do Conselho de Doha",
         "fato": "A Fifa abandonou o plano de levar ao Conselho desta semana a chamada emenda Balogun, que tiraria da entidade a opção de suspender punição automática por cartão vermelho; o comitê jurídico não chegou a acordo (The Guardian, 11/12, resumo do RSS).",
         "desdobramento": "A regra que permite suspender o gancho continua. Ângulo brasileiro: comparar com o efeito suspensivo no STJD e perguntar à CBF se apoiava a mudança [CONFIRMAR].",
@@ -4185,23 +4209,14 @@ window.VIRADA_MATERIAS = {
         "fato": "A Uefa teria recuado da ameaça de boicote à Fifa (manchete da DW, 12/12), e o francês Philippe Diallo, candidato contra Infantino, desistiu de vir ao sorteio da Copa Feminina, no Rio (manchete do The Athletic, 12/12) [CONFIRMAR motivos: só manchetes lidas].",
         "desdobramento": "A oposição a Infantino chega ao Conselho de 16/12 sem o contato que teria no Rio. Vale perguntar à CBF se Diallo tinha encontro marcado com Samir Xaud ou com a Conmebol [CONFIRMAR].",
         "fonte": "DW e The Athletic (manchetes), 12/12",
-        "url": "https://www.nytimes.com/athletic/",
-        "novoEm": "13/12 19h"
+        "url": "https://www.nytimes.com/athletic/"
       },
       {
         "titulo": "Dono do Mamelodi, presidente da CAF e aliado de Infantino: Motsepe na final da Fifa",
         "fato": "Patrice Motsepe, presidente da Confederação Africana (CAF), é o dono do Mamelodi Sundowns, que eliminou o Palmeiras nos pênaltis (5 a 4, depois do 0 a 0) e decide a Copa Intercontinental contra o PSG na quarta (16/12), às 13h. Ele deixou a presidência do clube com o filho, Thlopie, ao assumir a CAF em 2021, e a ESPN o descreve como aliado próximo de Infantino (ESPN, 12/12; ge, 12/12). A CAF fechou apoio à reeleição de Infantino (TimesLive, 21/11).",
         "desdobramento": "A final cai no dia do Conselho da Fifa em Doha [CONFIRMAR]. Vale perguntar à CBF e à Conmebol se os estatutos delas permitiriam um presidente dono de clube e como a Fifa trata o conflito.",
         "fonte": "ESPN, 12/12",
-        "url": "https://www.espn.com.br/futebol/artigo/_/id/17628615/dono-mamelodi-sundowns-palmeiras-bilionario-mineracao-tambem-preside-confederacao-africana",
-        "novoEm": "13/12 5h"
-      },
-      {
-        "titulo": "Fifa teria demitido dirigente da Copa por ordem do governo Trump",
-        "fato": "Manchete do The Times (11/12): a Fifa demitiu um dirigente da Copa do Mundo por ordem do governo de Donald Trump [CONFIRMAR nome, cargo e resposta da Fifa: texto sob paywall].",
-        "desdobramento": "Se confirmado, reforça a leitura de proximidade entre Infantino e a Casa Branca a três meses da eleição de 18/3/2027; vale perguntar à CBF se o tema chega ao Conselho de 16/12, em Doha [CONFIRMAR].",
-        "fonte": "The Times (manchete), 11/12",
-        "url": "https://www.thetimes.com/"
+        "url": "https://www.espn.com.br/futebol/artigo/_/id/17628615/dono-mamelodi-sundowns-palmeiras-bilionario-mineracao-tambem-preside-confederacao-africana"
       },
       {
         "titulo": "Tashima e Diallo se reúnem para discutir programa e tática contra Infantino",
@@ -4212,10 +4227,10 @@ window.VIRADA_MATERIAS = {
       },
       {
         "titulo": "Netflix tira da Fox a TV dos Estados Unidos nas Copas de 2030 e 2034",
-        "fato": "A Netflix superou a Fox e ficou com os direitos de TV dos Estados Unidos das Copas masculinas de 2030 e 2034, segundo fontes do The Athletic (manchete, 11/12) [CONFIRMAR valor e anúncio oficial].",
+        "fato": "A Fox criticou a Fifa em comunicado e disse que pôr o jogo atrás de assinatura reduz o acesso (UOL, 14/12). O acordo com a Netflix para 2030 e 2034 ainda não foi anunciado pelas partes; segundo a Associated Press, a proposta pode chegar a US$ 4 bilhões.",
         "desdobramento": "É dinheiro novo no caixa da Fifa a três meses da eleição, e o argumento de receita que Infantino leva aos votantes. Pergunta de fundo: a Fifa já vende os direitos da Copa de 2030 e 2034 no Brasil? [CONFIRMAR]",
-        "fonte": "The Athletic (manchete), 11/12",
-        "url": "https://www.nytimes.com/athletic/"
+        "fonte": "UOL, 14/12",
+        "url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/14/tv-dos-eua-detona-fifa-por-vender-copa-do-mundo-a-netflix-reduz-o-acesso-ao-evento.htm"
       },
       {
         "titulo": "Fifa Best vira cerimônia online, e Dubai fica para depois",
@@ -4311,8 +4326,7 @@ window.VIRADA_MATERIAS = {
         "caminho": "O caso já passou pelo TJD do Rio. Recurso pode levar ao Pleno do tribunal local e, depois, ao STJD [CONFIRMAR artigo, data do julgamento e se houve recurso].",
         "vigiar": "Recurso contra a decisão do TJD, provas novas da polícia que possam reabrir o caso e o alcance da suspensão de 360 dias.",
         "fonte": "UOL, 13/12; ge, 8/12",
-        "url": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/13/arma-na-cara-e-ameacas-como-miliciano-agia-para-alterar-resultados-no-rj.htm",
-        "novoEm": "13/12 19h"
+        "url": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/13/arma-na-cara-e-ameacas-como-miliciano-agia-para-alterar-resultados-no-rj.htm"
       },
       {
         "titulo": "Grêmio x Mirassol: inquérito negado",
@@ -4336,8 +4350,7 @@ window.VIRADA_MATERIAS = {
         "caminho": "A perda de pontos por dívida vem de decisão da Fifa executada pela CBF, e as sanções da Anresf correm fora do CBJD; liminar da Justiça comum pode suspender as duas [CONFIRMAR alcance sobre a Fifa].",
         "vigiar": "Pagamentos do Corinthians, a lista da Fifa (a cada 6 horas) e as medidas extras que a CBF estuda.",
         "fonte": "ge, 1/12; UOL, 8/12; lista de registration bans da Fifa",
-        "url": "https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/09/clubes-preparam-denuncia-contra-ponte-preta-por-acao-anti-fair-play.htm",
-        "novoEm": "13/12 5h"
+        "url": "https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/09/clubes-preparam-denuncia-contra-ponte-preta-por-acao-anti-fair-play.htm"
       }
     ]
   }
@@ -4349,19 +4362,23 @@ window.VIRADA_MATERIAS = {
  * fonteSinal: de onde veio a medição e o limite dela.
  * Proibido travessão nos textos. Dado sem fonte leva [CONFIRMAR]. */
 window.VIRADA_QUENTE = {
-  "atualizadoEm": "2026-12-13T22:48:07-03:00",
+  "atualizadoEm": "2026-12-14T11:52:04-03:00",
   "semana": "14 a 21 de dezembro",
-  "fonteSinal": "Google Trends, Brasil, Esportes, 7 dias, lido no navegador às 22h37 de 13/12: \"palmeiras x sundowns\" com 2 mi+, \"leonardo jardim\" com 20 mil+ (alta de 1.000%) e \"roger machado\" com 1 mil+. Futebol europeu, UFC e NBA ocupam o resto da primeira página. Rotina de tendências da nuvem lida às 22h27. O Trends mede busca, não engajamento nas redes.",
+  "fonteSinal": "Google Trends, Brasil, Esportes, 7 dias, lido no navegador com dados das 11h41 de 14/12: \"palmeiras x sundowns\" com 2 mi+, \"fifa\" com 20 mil+ (alta de 1.000%, ligada a \"ingressos copa do mundo feminina 2027\") e \"leonardo jardim\" com 20 mil+. Futebol europeu e UFC dominam a primeira página. Rotina de tendências da nuvem gravada às 9h53. O Trends mede busca, não engajamento nas redes.",
   "temas": [
     {
       "id": "jorginho-antidoping",
-      "titulo": "Jorginho no antidoping da Conmebol: julgamento por vídeo em 14/12, decisão pode ficar para 2027",
-      "quando": "Segunda (14/12): julgamento por videoconferência na Conmebol. Novo (ge, 4/12): o julgamento está marcado para segunda, 14/12, por videoconferência, na corte da Conmebol, no Paraguai; o resultado não sai no mesmo dia e pode ficar para 2027, mas a tendência é sair antes da virada. Pena possível de advertência a quatro anos, conforme a culpa (advogado Pedro Fida ao ge). Sua matéria (4/12): Jorginho entrou de férias, a defesa alega ingestão involuntária e o caso circulava no Flamengo desde meados de outubro, antes do jogo de volta com o Estudiantes.",
+      "titulo": "Jorginho depõe hoje à Conmebol: o que está em jogo e por que a resposta não sai na hora",
+      "quando": "Hoje (14/12): audiência virtual na Comissão Disciplinar da Conmebol, com depoimento de Jorginho [CONFIRMAR hora]. O resultado não sai na hora (sua matéria no UOL, 14/12) e pode ficar para 2027 (ge, 4/12). A pena pode chegar a dois anos, segundo a sua matéria; o ge citou a faixa de advertência a quatro anos [CONFIRMAR o teto aplicável]. A defesa diz que ele se confundiu com um comprimido da esposa. A CBF não foi notificada ao longo do processo.",
       "valeAte": "2026-12-18T23:59:00-03:00",
-      "sinal": "Google Trends, Esportes, 7 dias: \"jorginho\" com 10 mil+ buscas e alta de 500% (lido em 2/12, 13h10); a repercussão do caso está entre as mais lidas do UOL nesta quarta.",
+      "sinal": "Sua matéria está no noticiário do UOL de hoje. Último volume próprio medido: \"jorginho\" com 10 mil+ buscas em 7 dias (Google Trends, 2/12); hoje o termo não aparece na primeira página.",
       "redes": "Explicador de 30 segundos: o que é resultado analítico adverso, por que diurético é proibido, por que não houve suspensão preventiva e quais as penas possíveis. Sem afirmar culpa.",
       "uol": "Matéria de continuidade: os casos de diurético em competições da Conmebol e no CAS e as penas que saíram, para medir o risco real de Jorginho em 2027. [CONFIRMAR] levantamento.",
       "fontes": [
+        {
+          "nome": "Sua matéria no UOL, 14/12",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/jorginho-encara-julgamento-por-doping-que-pode-impactar-carreira-e-flamengo.ghtm"
+        },
         {
           "nome": "Sua matéria no UOL, 4/12",
           "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/04/jorginho-entra-de-ferias-no-flamengo-com-julgamento-de-doping-a-vista.ghtm"
@@ -4387,17 +4404,25 @@ window.VIRADA_QUENTE = {
           "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/01/jorginho-e-pego-em-antidoping-na-libertadores-e-sera-julgado-pela-conmebol.ghtm"
         }
       ],
-      "inputPronto": "Roda o motor sobre o julgamento de Jorginho na Conmebol, marcado para 14/12 por vídeo, com pena de advertência a quatro anos e decisão que pode ficar para 2027. Matéria minha no UOL: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/04/jorginho-entra-de-ferias-no-flamengo-com-julgamento-de-doping-a-vista.ghtm"
+      "inputPronto": "Roda o motor sobre o julgamento de Jorginho na Conmebol hoje, 14/12: depoimento por vídeo, alegação de confusão com um comprimido da esposa e decisão que não sai na hora. Sem afirmar culpa. Matéria minha no UOL: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/jorginho-encara-julgamento-por-doping-que-pode-impactar-carreira-e-flamengo.ghtm"
     },
     {
       "id": "fla-jardine-barroca",
-      "titulo": "Papa no Flamengo: contrato até 2028, com porta de saída depois da primeira temporada, quando acaba o mandato de Bap",
-      "quando": "Novo (ge e ESPN, 13/12): Papa se despediu do Del Valle neste domingo, no 1 a 1 com o Barcelona de Guayaquil, e está a caminho do Rio; na entrevista de despedida, ele anunciou quatro auxiliares: Ignacio Risso, braço direito, Adrián Magallanes, auxiliar técnico, Ignacio Barboza, preparador físico, e Juan Giuffra, analista de desempenho, esperados no Rio para assinar e começar em janeiro (ge, 13/12, à noite; texto anterior do ge citava três nomes, com Roberto Aboian). Novo (ge, 13/12): Emerson Royal disse que o elenco já sabia que Jardim sairia e aprovou a chegada de Papa, na primeira fala pública de um jogador sobre a troca. Novo (UOL, 13/12): Barroca indicou Papa e Jardine antes de assinar, participou da escolha e terá carta branca para opinar no trabalho do técnico, como elo com a diretoria. Novo (ge, 12 e 13/12): o Flamengo desistiu do sub-20 e vai com o elenco principal desde a estreia no Carioca, em 13 ou 14/1, o que deixa Papa com cerca de nove dias de trabalho depois da reapresentação de 4/1. Ele ainda vem ao Rio para assinar, sem data, e passa as festas no Uruguai. Novo (ge, 11/12, à noite): o contrato de Papa vai até o fim de 2028, com cláusula de rescisão amigável depois da primeira temporada, e o Del Valle o liberou sem multa, em acordo costurado por Bap por telefone; falta a data da chegada ao Rio. Novo (UOL e ge, 12/12): nenhum técnico vindo do Del Valle vingou no Brasil (Ramírez, Paiva e Anselmi). Novo (Rodrigo Mattos, UOL, 12/12): a diretoria queria um \"leão com fome\", depois de se incomodar com a falta de empolgação de Jardim nos últimos meses. Novo (ESPN, 11/12): Barroca e o vice jurídico Rodrigo Monteiro dividem as funções de Boto, que sairia já no domingo (13/12); sua matéria de 3/12 fala em 15/12 [CONFIRMAR data]. O clube prometeu apresentar em breve um modelo novo de gestão do futebol (ESPN, 11/12). Novo (ge, 11/12, à tarde): Bap anunciou Joaquín Papa, uruguaio ex-Independiente del Valle, como técnico, com contrato de dois anos, e Eduardo Barroca como coordenador técnico, por um ano com opção de mais um. Papa tinha contrato com o Del Valle até o fim de 2027; ele também teve propostas do México e da Argentina. Rafael Guanaes, que deixou o Mirassol, chegou a ser procurado. Barroca estava apalavrado com o Goiás e assume cargo inédito na gestão Bap, elo entre elenco e diretoria e atenção à transição da base. Pela frente: Boto sai em 15/12 e o elenco se reapresenta em 4/1. Novo (sua matéria no UOL, 11/12): a cúpula quer técnico jovem com títulos, salário abaixo do patamar anterior e contrato que evite rusga, com o mandato acabando no fim de 2027; Joaquín Papa é nome ventilado e Barroca segue em negociação para coordenador técnico. Pela frente: escolha antes da reapresentação de 4/1 e saída de Boto em 15/12. Novo (UOL, 10/12, à noite): Joaquín Papa, uruguaio de 40 anos do Independiente del Valle, já entrevistado pela diretoria, virou o favorito (coluna de PVC); Rogério Ceni também está na mesa, com multa de R$ 5 milhões no Bahia, e o clube não deve ter mais diretor de futebol, mas busca um gerente ou CEO (Raísa Simplício, UOL). Em entrevista exclusiva ao UOL, José Boto disse que Jardim avisou Bap da saída bem antes do jogo com o Palmeiras. Novo (UOL, Rodrigo Mattos, 10/12): a divergência foi de modelo: o Flamengo ofereceu salário menor com premiação agressiva por títulos, e Jardine e o agente pediram salário fixo no patamar de Leonardo Jardim. Novo (ESPN, 10/12): Joaquín Papa, do Independiente del Valle, está na mira; Bap decide e quer avaliar outros sul-americanos; Luís Castro e Rogério Ceni correm por fora, e Barroca já trabalha sem anúncio. Novo (ge e ESPN, 9/12): André Jardine encerrou as conversas com o Flamengo e tem acerto verbal com o Orlando City, que ofereceu três anos de contrato; a proposta do Flamengo, de um ano, foi considerada baixa e de pouca valorização pelo lado do técnico (ge). O clube busca outro nome. Pela frente: escolha do técnico antes da reapresentação de 4/1, dentro do orçamento com déficit de R$ 90 milhões e meta de cortar 10% da folha do futebol (ge, 9/12); Boto sai em 15/12 (sua matéria, 3/12).",
+      "titulo": "O Flamengo sem diretor: cargo de Boto vira três, Danilo se prepara para ser dirigente e Papa vem com quatro auxiliares",
+      "quando": "Novo (ge, 14/12): a função de diretor executivo será dividida entre Eduardo Barroca, o diretor jurídico Rodrigo Monteiro e um papel de gestor pensado para Danilo, que joga em 2027 e depois encerra a carreira. O clube desistiu de um CEO e fala em reduzir custos; Bap deve explicar o modelo em breve. Pela frente: chegada de Papa e dos quatro auxiliares para assinar, sem data divulgada [CONFIRMAR]; reapresentação em 4/1; estreia no Carioca em 13 ou 14/1, com o elenco principal (ge, 12/12). O contrato de Papa vai até o fim de 2028, com rescisão amigável possível depois da primeira temporada (ge, 11/12), quando acaba o mandato de Bap.",
       "valeAte": "2026-12-21T23:59:00-03:00",
-      "sinal": "\"leonardo jardim\" subiu para 20 mil+ buscas, alta de 1.000% (Google Trends, 7 dias, 13/12, 19h10). \"joaquin papa\" com 50 mil+ buscas em 7 dias, alta de 1.000% (Google Trends, Esportes, lido às 12h59 de 12/12); eram 20 mil+ na tarde de 11/12. \"joaquin papa\" com 20 mil+ buscas em 7 dias, alta de 1.000%, com alto interesse no Rio (Google Trends, Esportes, 7 dias, lido às 17h39 de 11/12). \"joaquin papa\" com 5 mil+ buscas em 7 dias, alta de 300% (Google Trends, Esportes, 11/12, 9h05). \"andre jardine\" com 100 mil+ buscas em 7 dias e alta de 600% (Google Trends, Esportes, 7/12, 19h10). \"andre jardine\" com 100 mil+ buscas em 7 dias, alta de 700% (Google Trends, Esportes, 6/12, 17h25). \"andre jardine\" com 50 mil+ buscas e \"eduardo barroca\" com 10 mil+ em 7 dias (Google Trends, Esportes, 5/12); Reel de Mauro Cezar sobre o técnico do Flamengo com 6,4 mil curtidas e 235 comentários (4/12). Às 13h09 de 13/12, \"leonardo jardim\" estava em alta, com 2 mil+ buscas (Google Trends).",
-      "redes": "Reel: \"O Papa assina até 2028, mas o contrato tem uma porta de saída.\" Explica a cláusula depois da primeira temporada, o mandato de Bap que acaba no fim de 2027 e a sina dos técnicos do Del Valle no Brasil. Pergunta final: ele chega ao segundo ano?",
-      "uol": "Matéria de bastidor: o organograma novo do futebol sem diretor estrangeiro, quem manda em quê, quanto custa a troca dentro do corte de R$ 260 milhões e o que o orçamento votado na segunda prevê para o futebol.",
+      "sinal": "\"leonardo jardim\" com 20 mil+ buscas em 7 dias (Google Trends, 14/12); \"ge flamengo\" em alta, com 200+ em 4 horas (rotina da nuvem, 14/12, 9h53). \"joaquin papa\" chegou a 50 mil+ em 7 dias (Google Trends, 12/12).",
+      "redes": "Reel: \"O Flamengo não vai ter diretor de futebol. Vai ter três pessoas no lugar, e uma delas ainda joga.\" Explicar quem faz o quê e o que não está claro. Pergunta final: você confia nesse modelo?",
+      "uol": "Matéria de bastidor: a cadeia de decisão do futebol em 2027, quem negocia, quem aprova, quanto economiza e como fica Danilo entre o vestiário e a diretoria.",
       "fontes": [
+        {
+          "nome": "ge, 14/12 (nova estrutura)",
+          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/flamengo-define-nova-estrutura-do-futebol-para-2027-e-planeja-danilo-em-transicao-para-futuro-dirigente.ghtml"
+        },
+        {
+          "nome": "ge, 14/12 (comissão de Papa)",
+          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/comissao-de-papa-no-flamengo-reune-salva-carreiras-preparador-academico-e-amigo-de-arrascaeta-veja-perfis.ghtml"
+        },
         {
           "nome": "ge, 13/12, à noite (quatro auxiliares)",
           "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/13/joaquin-papa-anuncia-quatro-auxiliares-que-vao-formar-sua-comissao-tecnica-no-flamengo.ghtml"
@@ -4507,8 +4532,67 @@ window.VIRADA_QUENTE = {
           "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/04/flamengo-avanca-para-ter-barroca-em-novo-cargo-do-departamento-de-futebol.ghtml"
         }
       ],
-      "inputPronto": "Roda o motor sobre o contrato de Joaquín Papa com o Flamengo: até o fim de 2028, com cláusula de rescisão amigável depois da primeira temporada, no mesmo fim de 2027 em que acaba o mandato de Bap. Fontes: https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/11/flamengo-costurou-acordo-rapido-com-joaquin-papa-trara-auxiliares-e-aguarda-tecnico-no-rio-para-assinar.ghtml e https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/flamengo-papa-tenta-quebrar-tabu-e-repetir-no-brasil-sucesso-no-del-valle.ghtm",
-      "novoEm": "13/12 19h"
+      "inputPronto": "Roda o motor sobre o Flamengo dividir o cargo de José Boto em três, com Barroca, Rodrigo Monteiro e Danilo, que ainda joga em 2027. Fonte: https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/flamengo-define-nova-estrutura-do-futebol-para-2027-e-planeja-danilo-em-transicao-para-futuro-dirigente.ghtml"
+    },
+    {
+      "id": "copa-feminina-ingressos-sorteio",
+      "titulo": "Ingresso da Copa Feminina: fila e erro na venda exclusiva da Visa, e a venda aberta começa em 21/12",
+      "quando": "Hoje (14/12): a pré-venda para cartões Visa abriu às 10h com relatos de fila e de erro ao finalizar a compra (UOL). Vai até 21/12, às 6h; às 10h do mesmo dia abre a venda para todos, até 23/3/2027 (ge, 14/12). A primeira etapa vendeu 596.521 ingressos (UOL). O Brasil pega Nova Zelândia em 24/6, no Maracanã, Coreia do Norte em 29/6 e Áustria ou El Salvador em 4/7. Sua matéria (12/12): R$ 710 milhões do governo federal, sem contar estados e municípios.",
+      "valeAte": "2026-12-21T23:59:00-03:00",
+      "sinal": "\"fifa\" com 20 mil+ buscas, alta de 1.000%, ligada a \"ingressos copa do mundo feminina 2027\" (Google Trends, Esportes, 7 dias, 14/12, 11h41).",
+      "redes": "Post de serviço agora: quem pode comprar, até quando, o erro relatado e a data da venda aberta, com a orientação da Fifa de usar só o canal oficial. Pergunta: você conseguiu comprar?",
+      "uol": "Cobrança à Fifa: o que deu errado, quantos ingressos ficaram na fase Visa e o que dizem os órgãos de defesa do consumidor.",
+      "fontes": [
+        {
+          "nome": "UOL, 14/12 (erros e filas)",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/venda-ingressos-copa-feminina-relatos-erros-filas-site.ghtm"
+        },
+        {
+          "nome": "ge, 14/12 (datas)",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/14/fifa-abre-segunda-janela-de-venda-de-ingressos-da-copa-do-mundo-feminina-de-2027-com-exclusividade.ghtml"
+        },
+        {
+          "nome": "Sua matéria no UOL, 12/12 (R$ 710 milhões)",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/copa-2027-tera-r-710-mi-do-governo-federal-mas-ainda-calcula-conta-final.ghtm"
+        },
+        {
+          "nome": "ge, 12/12 (Fifa)",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/12/secretario-geral-da-fifa-diz-que-brasil-esta-bem-encaminhado-na-preparacao-para-a-copa-feminina.ghtml"
+        },
+        {
+          "nome": "ge, 11/12 (grupo do Brasil)",
+          "url": "https://ge.globo.com/futebol/copa-do-mundo-feminina/noticia/2026/12/11/brasil-e-cabeca-de-chave-do-grupo-a-da-copa-do-mundo-de-2027-veja-analise-dos-adversarios.ghtml"
+        },
+        {
+          "nome": "ge, 11/12 (caminho no mata-mata)",
+          "url": "https://ge.globo.com/futebol/copa-do-mundo-feminina/noticia/2026/12/11/copa-2027-sorteio-abre-caminho-para-brasil-encarar-espanha-nas-quartas-e-alemanha-nas-semis.ghtml"
+        },
+        {
+          "nome": "Sua matéria no UOL, 11/12 (Fifa libera acarajé)",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/fifa-flexibiliza-regra-de-marketing-e-libera-acarajes-na-copa-feminina.ghtm"
+        },
+        {
+          "nome": "Sua matéria no UOL, 11/12",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/copa-feminina-inicia-barata-e-sem-atritos-ao-contrario-do-mundial-2014.ghtm"
+        },
+        {
+          "nome": "UOL, 10/12 (repescagem)",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/10/repescagem-define-confrontos-e-pode-influenciar-caminho-do-brasil-na-copa.ghtm"
+        },
+        {
+          "nome": "ge, 8/12",
+          "url": "https://ge.globo.com/futebol/copa-do-mundo-feminina/noticia/2026/12/08/diretora-da-fifa-preve-alta-na-venda-de-ingressos-apos-sorteio-da-copa-do-mundo-feminina-de-2027.ghtml"
+        },
+        {
+          "nome": "ge, 8/12 (Maracanã)",
+          "url": "https://ge.globo.com/futebol/noticia/2026/12/08/governo-considera-invalido-acordo-do-maracana-com-a-fifa-e-fla-flu-renegocia-para-copa-2027.ghtml"
+        },
+        {
+          "nome": "CBF, 1/12",
+          "url": "https://www.cbf.com.br/noticias"
+        }
+      ],
+      "inputPronto": "Roda o motor sobre a venda de ingressos da Copa Feminina: fila e erros na fase exclusiva da Visa e a venda aberta em 21/12, às 10h. Post de serviço. Fontes: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/venda-ingressos-copa-feminina-relatos-erros-filas-site.ghtm e https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/14/fifa-abre-segunda-janela-de-venda-de-ingressos-da-copa-do-mundo-feminina-de-2027-com-exclusividade.ghtml"
     },
     {
       "id": "fla-orcamento-bap-landim",
@@ -4548,8 +4632,7 @@ window.VIRADA_QUENTE = {
           "url": "https://ge.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/08/policia-faz-operacao-contra-esquema-de-manipulacao-de-resultados-que-envolve-clube-do-rj.ghtml"
         }
       ],
-      "inputPronto": "Roda o motor sobre a manipulação de resultados na Série B2 do Carioca: a polícia aponta um ex-PM como chefe, com ameaça armada a árbitro, e o TJD suspendeu o gestor do Barra Mansa por 360 dias. Tratar como investigação. Fonte: https://www.uol.com.br/esporte/ultimas-noticias/2026/12/13/arma-na-cara-e-ameacas-como-miliciano-agia-para-alterar-resultados-no-rj.htm",
-      "novoEm": "13/12 19h"
+      "inputPronto": "Roda o motor sobre a manipulação de resultados na Série B2 do Carioca: a polícia aponta um ex-PM como chefe, com ameaça armada a árbitro, e o TJD suspendeu o gestor do Barra Mansa por 360 dias. Tratar como investigação. Fonte: https://www.uol.com.br/esporte/ultimas-noticias/2026/12/13/arma-na-cara-e-ameacas-como-miliciano-agia-para-alterar-resultados-no-rj.htm"
     },
     {
       "id": "cbf-limpa-selecao",
@@ -4585,8 +4668,7 @@ window.VIRADA_QUENTE = {
           "url": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/12/07/rodrigo-caetano-juan-e-cicero-souza-estao-de-saida-da-cbf.ghtml"
         }
       ],
-      "inputPronto": "Roda o motor sobre Ancelotti ter feito a CBF reabrir a conversa com Juan, enquanto Rodrigo Caetano e Cícero Souza saem e Sérgio Dimas fica. Matéria minha no UOL: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/cbf-anuncia-saida-de-rodrigo-caetano-do-cargo-de-coordenador-da-selecao.ghtm . Fonte do caso Juan: https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/12/12/ancelotti-intervem-e-cbf-reabre-conversas-por-renovacao-com-juan-ate-a-copa-de-2030.ghtml",
-      "novoEm": "13/12 19h"
+      "inputPronto": "Roda o motor sobre Ancelotti ter feito a CBF reabrir a conversa com Juan, enquanto Rodrigo Caetano e Cícero Souza saem e Sérgio Dimas fica. Matéria minha no UOL: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/cbf-anuncia-saida-de-rodrigo-caetano-do-cargo-de-coordenador-da-selecao.ghtm . Fonte do caso Juan: https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/12/12/ancelotti-intervem-e-cbf-reabre-conversas-por-renovacao-com-juan-ate-a-copa-de-2030.ghtml"
     },
     {
       "id": "motsepe-mamelodi-conselho-fifa",
@@ -4610,8 +4692,7 @@ window.VIRADA_QUENTE = {
           "url": "https://www.timeslive.co.za/sport/soccer/2026-11-21-caf-endorses-infantino-for-re-election-as-fifa-president/"
         }
       ],
-      "inputPronto": "Roda o motor sobre Patrice Motsepe, dono do Mamelodi Sundowns, que eliminou o Palmeiras, e presidente da Confederação Africana, aliado de Infantino na eleição da Fifa. Sem sugerir influência no jogo. Fonte: https://www.espn.com.br/futebol/artigo/_/id/17628615/dono-mamelodi-sundowns-palmeiras-bilionario-mineracao-tambem-preside-confederacao-africana",
-      "novoEm": "13/12 5h"
+      "inputPronto": "Roda o motor sobre Patrice Motsepe, dono do Mamelodi Sundowns, que eliminou o Palmeiras, e presidente da Confederação Africana, aliado de Infantino na eleição da Fifa. Sem sugerir influência no jogo. Fonte: https://www.espn.com.br/futebol/artigo/_/id/17628615/dono-mamelodi-sundowns-palmeiras-bilionario-mineracao-tambem-preside-confederacao-africana"
     },
     {
       "id": "final-copa-do-brasil-2026",
@@ -4695,17 +4776,24 @@ window.VIRADA_QUENTE = {
           "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/03/final-da-copa-do-brasil-tera-camera-no-arbitro-cbf-quer-aproveitar-vitrine.ghtm"
         }
       ],
-      "inputPronto": "Roda o motor sobre a Supercopa de 24/1: o Flamengo se reapresenta em 4/1, o Palmeiras em 6/1 e sem Abel nas primeiras semanas, e Vitor Roque é julgado no STJD na quarta (16/12). Fontes: https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/13/palmeiras-marca-data-de-reapresentacao-do-elenco-em-2027.ghtml e https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/12/apos-fracasso-da-ultima-excursao-flamengo-muda-planos-e-vai-com-grupo-principal-no-inicio-do-carioca.ghtml",
-      "novoEm": "13/12 19h"
+      "inputPronto": "Roda o motor sobre a Supercopa de 24/1: o Flamengo se reapresenta em 4/1, o Palmeiras em 6/1 e sem Abel nas primeiras semanas, e Vitor Roque é julgado no STJD na quarta (16/12). Fontes: https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/13/palmeiras-marca-data-de-reapresentacao-do-elenco-em-2027.ghtml e https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/12/apos-fracasso-da-ultima-excursao-flamengo-muda-planos-e-vai-com-grupo-principal-no-inicio-do-carioca.ghtml"
     },
     {
       "id": "corinthians-salarios",
       "titulo": "Sete transfer bans, seis pontos em risco, Yuri livre e posse suspensa: o Corinthians até 31/12",
-      "quando": "Novo (UOL, 13/12, 22h23): Armando Mendonça, presidente em exercício, provocou o Palmeiras pela queda no Intercontinental, em entrevista à Rádio Bandeirantes, com as contas do clube ainda em aberto. Novo (ge, 13/12): mesmo com a posse suspensa, Janikian monta a diretoria. O advogado Luiz Alberto Bussab, nomeado na sexta (11/12) pelo presidente em exercício, Armando Mendonça, segue como diretor jurídico em 2027; Celso Campello fica com as finanças, Ricardinho será executivo-técnico do futebol e o delegado aposentado Marcelo Borsio cuida de combate à corrupção e governança. O jurídico herda o debate sobre recuperação judicial e o desejo do Ministério Público de intervenção judicial no clube. Novo (ge, 13/12): se a XP não liberar logo os R$ 65 milhões, o presidente em exercício, Armando Mendonça, antecipa a renovação com o BMG, que rende R$ 7 milhões por mais 12 meses; a prioridade é a comissão de Vítor Pereira, por causa dos seis pontos. Novo (ge, 12/12): o clube depositou R$ 6 milhões ao Toluca, por Pedro Raul, para evitar um novo transfer ban de cerca de R$ 20 milhões; Mendonça garante o time na Série A e diz que metade da dívida com a comissão de Vítor Pereira já foi paga e a outra metade está reservada. A lista da Fifa, lida nesta rodada, ainda mostra oito punições [CONFIRMAR baixa]. Na ação, Yuri pede cerca de R$ 158 milhões, o valor restante do contrato; a multa prevista é de R$ 500 milhões para o Brasil e 100 milhões de euros para o exterior, e pode servir de referência numa cobrança do Zenit (ge, 12/12). Novo (ge, 12/12): o Zenit tem 50% dos direitos econômicos de Yuri e pode cobrar o Corinthians na Fifa se a rescisão for confirmada; a audiência de instrução é só em 30/4/2027, e cabe recurso da liminar. Novo (ESPN, 12/12): o juiz rejeitou os argumentos de guerra, bets e Copa e escreveu que o clube não pode passar ao empregado o custo do próprio desequilíbrio financeiro. Novo (UOL, 11/12, noite): o Corinthians pagou 500 mil euros (R$ 3,1 milhões) a Lourenço Beirão e derrubou um transfer ban; restam sete, cinco deles com risco de perda de seis pontos se não forem pagos até 31/12, e o clube promete quitar na próxima semana. Novo (ESPN, 11/12, 21h56): na audiência de Yuri Alberto, o clube o acusou de \"oportunismo\" para escapar da multa de R$ 500 milhões, citou o Flamengo como possível destino e pede R$ 96 milhões; a liminar o liberou, e CBF e FPF têm 48 horas para tirar o vínculo do BID. Novo (ge, 11/12): o Corinthians assinou com a Ticketmaster e recebeu R$ 30 milhões adiantados; pagou o salário CLT de outubro, a primeira parcela do 13º e parte das dívidas dos transfer bans, mas ainda deve ao elenco um mês de salário, quatro de imagem, férias e prêmios, e os R$ 65 milhões da XP não caíram. No mesmo dia, o juiz Bruno José Perusso, da 77ª Vara do Trabalho de São Paulo, deu liminar a Yuri Alberto e deu 48 horas a CBF e FPF para liberar o registro (FGTS de junho a outubro sem depósito e R$ 6,53 milhões de imagem em atraso), enquanto o TRT da 2ª Região suspendeu a liminar de André, que volta a ter vínculo até 2029. Novo (ge, 11/12): credores pedem que a Fifa seja avisada da decisão judicial que suspendeu o transfer ban e a cobrança de R$ 862 milhões. Novo (ESPN, 11/12): o clube pede que a Justiça derrube a suspensão da posse de Janikian. Novo (ge e UOL, 10/12, à tarde): o juiz Guilherme Augusto de Oliveira Barna, da 4ª Vara Cível do Tatuapé, suspendeu a posse de Sergio Janikian, marcada para 4/1, e a dos 200 conselheiros eleitos, até a perícia sobre a eleição de 28/11; ele ressaltou que a eleição não foi anulada. Stabile pediu licença, e o vice Armando Mendonça assume; o relator da Comissão de Ética, Leonardo Pantaleão, recomendou a destituição e dez anos de inelegibilidade de Stabile pelos contratos da Mega Assessoria e da Bear Security (ge). Pela leitura estatutária ouvida pelo UOL, Romeu Tuma Jr., presidente do Conselho, pode comandar o clube em janeiro [CONFIRMAR, depende de recurso]. Novo (UOL, 10/12): o Corinthians antecipou R$ 65 milhões com a XP sobre a cota de TV paga pela FFU e prioriza quitar os oito transfer bans, cujos seis últimos podem custar pontos se não forem pagos até 31/12. No mesmo dia, Osmar Stabile pediu licença a 21 dias do fim do mandato; o vice Armando Mendonça assume e precisa assinar o acordo com a Ticketmaster (R$ 50 milhões, R$ 30 milhões ainda em 2026). O ge contou que o clube recusou vender André três vezes antes de perdê-lo de graça na Justiça. Novo (UOL, 9/12): a 4ª Vara do Trabalho de São Paulo deu liminar a André e mandou tirar o vínculo dele dos sistemas da CBF e da FPF em 48 horas; o volante alegou salários de setembro a novembro sem pagamento e FGTS sem depósito desde junho, e fica livre enquanto a liminar valer. A decisão saiu no meio da negociação com o Napoli, de 15 milhões de euros mais 5 milhões em metas. Novo (ge, 9/12): a pedido do MP, a juíza da 1ª Vara Cível do Tatuapé deu cinco dias para a gestão Stabile detalhar dívidas com o elenco, transfer bans, receitas antecipadas e o contrato com a BPC. O Amazonas, com 10 transfer bans, passou o Corinthians, que tem oito (ge, 9/12). Novo (UOL, 8/12, 15h): Marcelo Paz, ex-dirigente do clube, disse no De Primeira que o Corinthians precisa \"no curtíssimo prazo\" de aporte de capital e que a decisão de não vender André no início do ano virou \"efeito borboleta\": sem caixa, atrasos, transfer ban em série. Agora o clube encaminha a venda de André ao Napoli (UOL, 8/12), por R$ 92,5 milhões segundo a ESPN. Novo (UOL, 8/12, 17h): Diego Cerri recusou ser diretor de estratégia de mercado ao lado de Ricardinho e fica no Bragantino; pesaram o projeto do clube e a multa rescisória alta. O Corinthians volta ao mercado e tem Rodrigo Caetano, que deixa a CBF, como \"sonho\" difícil (Samir Carvalho). Novo (UOL, 8/12): déficit de R$ 392,2 milhões até outubro, mais de três vezes o previsto, e passivo a descoberto de R$ 1,166 bilhão. Novo (ge, 7/12): o Corinthians não pagou as parcelas de novembro da transação tributária com a PGFN e chegou a seis meses de inadimplência, com R$ 32,9 milhões em atraso; três parcelas em atraso já permitem rescindir o acordo, que reduziu a dívida com a União de R$ 1,2 bilhão para R$ 679 milhões, e a Justiça estadual não pode proteger o clube nesse ponto, porque a PGFN é da União. Na quarta (9/12), 15h30, a 7ª Comissão do STJD julga o clube pelo art. 206 (atraso no início) em Remo x Corinthians (edital do STJD). Novo (UOL e ESPN, 7/12): o Corinthians voltou a atrasar os salários em carteira de jogadores, comissão e funcionários, que venciam no sábado (5/12); o clube confirmou ao UOL e não tem previsão de pagar. Somando quatro meses de imagem e prêmios, a dívida com o elenco chega a cerca de R$ 90 milhões, segundo o UOL, acima dos R$ 50 milhões citados por Janikian no domingo. Pela Lei Geral do Esporte, dois meses de atraso permitem pedir rescisão. Na Justiça, a juíza da 1ª Vara Cível do Tatuapé disse (4/12) que a comunicação de contratos acima de R$ 5 milhões é só informativa, depois que um patrocinador condicionou pagamento a aval judicial; o clube tem dois patrocínios do masculino encaminhados, e antecipações ficam limitadas a 30% das receitas do primeiro ano da gestão seguinte (ESPN). Novo (6/12): o presidente eleito, Sérgio Janikian, confirmou Julio Cesar e Seedorf em 2027 e disse buscar recursos para reduzir os atrasos ao elenco, admitindo \"clima muito difícil\" (UOL e ESPN, 6/12); atletas aguardam a nova diretoria para decidir o futuro (ge, 6/12). Novo (UOL, 6/12): o presidente eleito Sérgio Janikian manteve Julio Cesar e Seedorf para 2027 e prometeu \"amenizar um pouco\" o atraso salarial nesta semana; a dívida com o elenco gira em torno de R$ 50 milhões, entre salários, imagem, férias e prêmios, e ele assume só em 1º/1, com Osmar Stabile até 31/12. Sobre Yuri Alberto, que pediu rescisão na Justiça do Trabalho, disse que foi pego de surpresa. Novo (UOL e ge, 6/12): o presidente eleito, Sergio Janikian (posse em 4/1), manteve Julio Cesar e Seedorf, diz que \"nesta semana\" ameniza os atrasos e calcula a dívida com o elenco em cerca de R$ 50 milhões (UOL); o clube deve um mês de CLT e quatro de direitos de imagem, e os empresários esperam a nova diretoria antes de decidir (ge). (ge e UOL, 1/12): a Fifa registrou mais seis transfer bans contra o Corinthians, por US$ 1 milhão (R$ 5,57 milhões) devidos a Vítor Pereira, à comissão dele e ao empresário Lourenço Beirão (negócio de Carrillo); já eram dois (Charles e José Martínez). Pelo ge, se não pagar até 31/12, o clube pode perder seis pontos no Brasileiro; a gestão diz que paga antes. Novo (ESPN, 1/12): a Justiça deu 48 horas para o clube contratar auditoria externa da eleição de 28/11 e cinco dias para entregar lista de votantes, atas e custódia das urnas; o pedido de suspensão da eleição ainda não foi decidido. Na mesma terça, o Inter obteve na Vara Regional Empresarial de Porto Alegre 60 dias de suspensão de cobranças, com 181 credores, e pode ir à recuperação judicial (UOL, Rodrigo Mattos). Pela frente: Remo x Corinthians (2/12, 21h30), prazo da auditoria (até 3/12) e prazo da Fifa (31/12). Novo (4/12): Yuri Alberto foi à Justiça pedir rescisão e atrai West Ham e Atalanta (ge); a diretoria busca dinheiro para pagar atrasados e conter o elenco (ge); o clube tenta renegociar R$ 60 milhões com Memphis (ESPN). Novo (5/12): o Napoli ofereceu R$ 92 milhões por André (UOL), e o Santos levou o quinto transfer ban, por cobrança do Caracas ligada a Soteldo, que diz já ter pago (ge). Prazo da Fifa para pagar e evitar a perda de seis pontos: 31/12.",
+      "quando": "Novo (UOL, 14/12): o orçamento prevê R$ 69 milhões a menos em patrocínios em 2027, mesmo com um máster novo. Novo (ge, 14/12): o clube travou negociações com campeões do Brasileirão Sub-17; Osmar Stabile não assinou o primeiro contrato profissional de Miguel Moscardo porque o agente teria 5% de uma venda futura mesmo se deixasse de representá-lo. Novo (UOL, 13/12, 22h23): Armando Mendonça, presidente em exercício, provocou o Palmeiras pela queda no Intercontinental, em entrevista à Rádio Bandeirantes, com as contas do clube ainda em aberto. Novo (ge, 13/12): mesmo com a posse suspensa, Janikian monta a diretoria. O advogado Luiz Alberto Bussab, nomeado na sexta (11/12) pelo presidente em exercício, Armando Mendonça, segue como diretor jurídico em 2027; Celso Campello fica com as finanças, Ricardinho será executivo-técnico do futebol e o delegado aposentado Marcelo Borsio cuida de combate à corrupção e governança. O jurídico herda o debate sobre recuperação judicial e o desejo do Ministério Público de intervenção judicial no clube. Novo (ge, 13/12): se a XP não liberar logo os R$ 65 milhões, o presidente em exercício, Armando Mendonça, antecipa a renovação com o BMG, que rende R$ 7 milhões por mais 12 meses; a prioridade é a comissão de Vítor Pereira, por causa dos seis pontos. Novo (ge, 12/12): o clube depositou R$ 6 milhões ao Toluca, por Pedro Raul, para evitar um novo transfer ban de cerca de R$ 20 milhões; Mendonça garante o time na Série A e diz que metade da dívida com a comissão de Vítor Pereira já foi paga e a outra metade está reservada. A lista da Fifa, lida nesta rodada, ainda mostra oito punições [CONFIRMAR baixa]. Na ação, Yuri pede cerca de R$ 158 milhões, o valor restante do contrato; a multa prevista é de R$ 500 milhões para o Brasil e 100 milhões de euros para o exterior, e pode servir de referência numa cobrança do Zenit (ge, 12/12). Novo (ge, 12/12): o Zenit tem 50% dos direitos econômicos de Yuri e pode cobrar o Corinthians na Fifa se a rescisão for confirmada; a audiência de instrução é só em 30/4/2027, e cabe recurso da liminar. Novo (ESPN, 12/12): o juiz rejeitou os argumentos de guerra, bets e Copa e escreveu que o clube não pode passar ao empregado o custo do próprio desequilíbrio financeiro. Novo (UOL, 11/12, noite): o Corinthians pagou 500 mil euros (R$ 3,1 milhões) a Lourenço Beirão e derrubou um transfer ban; restam sete, cinco deles com risco de perda de seis pontos se não forem pagos até 31/12, e o clube promete quitar na próxima semana. Novo (ESPN, 11/12, 21h56): na audiência de Yuri Alberto, o clube o acusou de \"oportunismo\" para escapar da multa de R$ 500 milhões, citou o Flamengo como possível destino e pede R$ 96 milhões; a liminar o liberou, e CBF e FPF têm 48 horas para tirar o vínculo do BID. Novo (ge, 11/12): o Corinthians assinou com a Ticketmaster e recebeu R$ 30 milhões adiantados; pagou o salário CLT de outubro, a primeira parcela do 13º e parte das dívidas dos transfer bans, mas ainda deve ao elenco um mês de salário, quatro de imagem, férias e prêmios, e os R$ 65 milhões da XP não caíram. No mesmo dia, o juiz Bruno José Perusso, da 77ª Vara do Trabalho de São Paulo, deu liminar a Yuri Alberto e deu 48 horas a CBF e FPF para liberar o registro (FGTS de junho a outubro sem depósito e R$ 6,53 milhões de imagem em atraso), enquanto o TRT da 2ª Região suspendeu a liminar de André, que volta a ter vínculo até 2029. Novo (ge, 11/12): credores pedem que a Fifa seja avisada da decisão judicial que suspendeu o transfer ban e a cobrança de R$ 862 milhões. Novo (ESPN, 11/12): o clube pede que a Justiça derrube a suspensão da posse de Janikian. Novo (ge e UOL, 10/12, à tarde): o juiz Guilherme Augusto de Oliveira Barna, da 4ª Vara Cível do Tatuapé, suspendeu a posse de Sergio Janikian, marcada para 4/1, e a dos 200 conselheiros eleitos, até a perícia sobre a eleição de 28/11; ele ressaltou que a eleição não foi anulada. Stabile pediu licença, e o vice Armando Mendonça assume; o relator da Comissão de Ética, Leonardo Pantaleão, recomendou a destituição e dez anos de inelegibilidade de Stabile pelos contratos da Mega Assessoria e da Bear Security (ge). Pela leitura estatutária ouvida pelo UOL, Romeu Tuma Jr., presidente do Conselho, pode comandar o clube em janeiro [CONFIRMAR, depende de recurso]. Novo (UOL, 10/12): o Corinthians antecipou R$ 65 milhões com a XP sobre a cota de TV paga pela FFU e prioriza quitar os oito transfer bans, cujos seis últimos podem custar pontos se não forem pagos até 31/12. No mesmo dia, Osmar Stabile pediu licença a 21 dias do fim do mandato; o vice Armando Mendonça assume e precisa assinar o acordo com a Ticketmaster (R$ 50 milhões, R$ 30 milhões ainda em 2026). O ge contou que o clube recusou vender André três vezes antes de perdê-lo de graça na Justiça. Novo (UOL, 9/12): a 4ª Vara do Trabalho de São Paulo deu liminar a André e mandou tirar o vínculo dele dos sistemas da CBF e da FPF em 48 horas; o volante alegou salários de setembro a novembro sem pagamento e FGTS sem depósito desde junho, e fica livre enquanto a liminar valer. A decisão saiu no meio da negociação com o Napoli, de 15 milhões de euros mais 5 milhões em metas. Novo (ge, 9/12): a pedido do MP, a juíza da 1ª Vara Cível do Tatuapé deu cinco dias para a gestão Stabile detalhar dívidas com o elenco, transfer bans, receitas antecipadas e o contrato com a BPC. O Amazonas, com 10 transfer bans, passou o Corinthians, que tem oito (ge, 9/12). Novo (UOL, 8/12, 15h): Marcelo Paz, ex-dirigente do clube, disse no De Primeira que o Corinthians precisa \"no curtíssimo prazo\" de aporte de capital e que a decisão de não vender André no início do ano virou \"efeito borboleta\": sem caixa, atrasos, transfer ban em série. Agora o clube encaminha a venda de André ao Napoli (UOL, 8/12), por R$ 92,5 milhões segundo a ESPN. Novo (UOL, 8/12, 17h): Diego Cerri recusou ser diretor de estratégia de mercado ao lado de Ricardinho e fica no Bragantino; pesaram o projeto do clube e a multa rescisória alta. O Corinthians volta ao mercado e tem Rodrigo Caetano, que deixa a CBF, como \"sonho\" difícil (Samir Carvalho). Novo (UOL, 8/12): déficit de R$ 392,2 milhões até outubro, mais de três vezes o previsto, e passivo a descoberto de R$ 1,166 bilhão. Novo (ge, 7/12): o Corinthians não pagou as parcelas de novembro da transação tributária com a PGFN e chegou a seis meses de inadimplência, com R$ 32,9 milhões em atraso; três parcelas em atraso já permitem rescindir o acordo, que reduziu a dívida com a União de R$ 1,2 bilhão para R$ 679 milhões, e a Justiça estadual não pode proteger o clube nesse ponto, porque a PGFN é da União. Na quarta (9/12), 15h30, a 7ª Comissão do STJD julga o clube pelo art. 206 (atraso no início) em Remo x Corinthians (edital do STJD). Novo (UOL e ESPN, 7/12): o Corinthians voltou a atrasar os salários em carteira de jogadores, comissão e funcionários, que venciam no sábado (5/12); o clube confirmou ao UOL e não tem previsão de pagar. Somando quatro meses de imagem e prêmios, a dívida com o elenco chega a cerca de R$ 90 milhões, segundo o UOL, acima dos R$ 50 milhões citados por Janikian no domingo. Pela Lei Geral do Esporte, dois meses de atraso permitem pedir rescisão. Na Justiça, a juíza da 1ª Vara Cível do Tatuapé disse (4/12) que a comunicação de contratos acima de R$ 5 milhões é só informativa, depois que um patrocinador condicionou pagamento a aval judicial; o clube tem dois patrocínios do masculino encaminhados, e antecipações ficam limitadas a 30% das receitas do primeiro ano da gestão seguinte (ESPN). Novo (6/12): o presidente eleito, Sérgio Janikian, confirmou Julio Cesar e Seedorf em 2027 e disse buscar recursos para reduzir os atrasos ao elenco, admitindo \"clima muito difícil\" (UOL e ESPN, 6/12); atletas aguardam a nova diretoria para decidir o futuro (ge, 6/12). Novo (UOL, 6/12): o presidente eleito Sérgio Janikian manteve Julio Cesar e Seedorf para 2027 e prometeu \"amenizar um pouco\" o atraso salarial nesta semana; a dívida com o elenco gira em torno de R$ 50 milhões, entre salários, imagem, férias e prêmios, e ele assume só em 1º/1, com Osmar Stabile até 31/12. Sobre Yuri Alberto, que pediu rescisão na Justiça do Trabalho, disse que foi pego de surpresa. Novo (UOL e ge, 6/12): o presidente eleito, Sergio Janikian (posse em 4/1), manteve Julio Cesar e Seedorf, diz que \"nesta semana\" ameniza os atrasos e calcula a dívida com o elenco em cerca de R$ 50 milhões (UOL); o clube deve um mês de CLT e quatro de direitos de imagem, e os empresários esperam a nova diretoria antes de decidir (ge). (ge e UOL, 1/12): a Fifa registrou mais seis transfer bans contra o Corinthians, por US$ 1 milhão (R$ 5,57 milhões) devidos a Vítor Pereira, à comissão dele e ao empresário Lourenço Beirão (negócio de Carrillo); já eram dois (Charles e José Martínez). Pelo ge, se não pagar até 31/12, o clube pode perder seis pontos no Brasileiro; a gestão diz que paga antes. Novo (ESPN, 1/12): a Justiça deu 48 horas para o clube contratar auditoria externa da eleição de 28/11 e cinco dias para entregar lista de votantes, atas e custódia das urnas; o pedido de suspensão da eleição ainda não foi decidido. Na mesma terça, o Inter obteve na Vara Regional Empresarial de Porto Alegre 60 dias de suspensão de cobranças, com 181 credores, e pode ir à recuperação judicial (UOL, Rodrigo Mattos). Pela frente: Remo x Corinthians (2/12, 21h30), prazo da auditoria (até 3/12) e prazo da Fifa (31/12). Novo (4/12): Yuri Alberto foi à Justiça pedir rescisão e atrai West Ham e Atalanta (ge); a diretoria busca dinheiro para pagar atrasados e conter o elenco (ge); o clube tenta renegociar R$ 60 milhões com Memphis (ESPN). Novo (5/12): o Napoli ofereceu R$ 92 milhões por André (UOL), e o Santos levou o quinto transfer ban, por cobrança do Caracas ligada a Soteldo, que diz já ter pago (ge). Prazo da Fifa para pagar e evitar a perda de seis pontos: 31/12.",
       "sinal": "\"yuri alberto bayern\" com 5 mil+ buscas em 7 dias (Google Trends, Esportes, lido às 17h39 de 11/12). \"jogador andre corinthians\" com 50 mil+ buscas em 7 dias, alta de 400% (Google Trends, Esportes, 11/12, 9h05). \"andré corinthians\" passou de 10 mil buscas em 7 dias (Google Trends, Esportes, lido em 10/12 às 10h49); manchete do UOL e do ge em 10/12. Novo (7/12): a matéria do atraso está na home do UOL Esporte e entre as mais lidas do UOL nesta tarde. Novo (UOL, 17/11): o pedido de tutela cautelar está na home do UOL Esporte e do Futebol nesta tarde. Novo (UOL, 15/11): pela UFMG, o Corinthians tem 50,7% de chance de queda, 17º com 37 pontos, e recebe o Botafogo na quarta (18/11), 21h30. São Paulo x Corinthians passou de 1 milhão de buscas na leitura de 08/11 (Trends). No UOL de 10/11, o debate \"CBF ferrou Corinthians?\" e a frase de Arnaldo Ribeiro (\"se o Corinthians cair com essa tabela, é muita incompetência\") estão na home. Busca específica por salários: [CONFIRMAR]. Em 12/11, o UOL deu o sumiço de Stabile irritando o elenco e a coluna do PVC ouviu o ex-interventor do Bahia; Milton Neves (UOL) titulou \"Está sem assunto? Chama o Corinthians!\". Atualizado em 20/11: Corinthians x Botafogo com 2 mi+ buscas em 7 dias (Trends).",
       "redes": "Explicador: a proteção de 60 dias na Justiça não alcança a Fifa. São oito transfer bans e um prazo, 31/12, que pode custar seis pontos. Cartela com as duas listas: o que está congelado e o que continua cobrando.",
       "uol": "Matéria: o que a recuperação na Justiça comum protege e o que fica de fora (Fifa, CNRD, salários), agora com dois grandes no mesmo caminho (Corinthians e Inter), e o calendário de prazos até 31/12.",
       "fontes": [
+        {
+          "nome": "UOL, 14/12 (orçamento)",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/corinthians-preve-perder-r-69-mi-em-patrocinios-apos-saida-das-bets.ghtm"
+        },
+        {
+          "nome": "ge, 14/12 (base)",
+          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/14/corinthians-freia-negociacoes-para-renovar-com-jovens-da-base-e-gera-incomodo-em-pais-e-empresarios.ghtml"
+        },
         {
           "nome": "ge, 13/12 (diretoria de Janikian)",
           "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/13/luiz-alberto-bussab-sera-o-diretor-juridico-do-corinthians-na-gestao-de-sergio-janikian.ghtml"
@@ -4844,60 +4932,7 @@ window.VIRADA_QUENTE = {
         }
       ],
       "inputPronto": "Roda o motor sobre os seis novos transfer bans do Corinthians (US$ 1 milhão a Vítor Pereira, comissão e empresário de Carrillo), o risco de perder seis pontos se não pagar até 31/12 e a auditoria da eleição mandada pela Justiça. Fontes: https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/01/corinthians-sofre-mais-seis-transfer-bans-da-fifa-e-chega-a-oito-punicoes.ghtml e https://www.espn.com.br/futebol/corinthians/artigo/_/id/17588158/justica-48-horas-corinthians-para-contratar-auditoria-investigar-eleicao",
-      "valeAte": "2026-12-31T23:59:00-03:00",
-      "novoEm": "13/12 19h"
-    },
-    {
-      "id": "copa-feminina-ingressos-sorteio",
-      "titulo": "Brasil no Grupo A da Copa Feminina: Nova Zelândia, Coreia do Norte e Áustria ou El Salvador, e a pré-venda abre segunda",
-      "quando": "Pela frente: pré-venda para cartões Visa de segunda (14/12), 10h, a 21/12, 6h (ge, 9/12). Sua matéria no UOL (12/12): o governo federal projeta R$ 710 milhões para a Copa, cerca de R$ 500 milhões deles em segurança e o restante basicamente em telecomunicações, sem contar estados e municípios; no Maracanã, o Consórcio Fla-Flu acha que o aluguel combinado não paga as instalações provisórias, e a Fifa diz que está tudo resolvido. Novo (ge, 12/12): o secretário-geral da Fifa, Mattias Grafstrom, prometeu novidades sobre a premiação em breve. Novo (ge, 11/12): o sorteio pôs o Brasil no Grupo A com Nova Zelândia (24/6, abertura no Maracanã), Coreia do Norte (29/6) e Áustria ou El Salvador (4/7), vaga decidida na repescagem entre 23/2 e 6/3. Nas oitavas, o grupo cruza com o B (Inglaterra, Marrocos, Colômbia e Dinamarca): em 10/7, no Castelão, se o Brasil for primeiro, ou em 11/7, no Mineirão, se for segundo; o caminho pode ter Espanha nas quartas e Alemanha na semifinal. Sua matéria no UOL (11/12): a Fifa flexibilizou a regra de marketing e liberou acarajé na Fonte Nova; as Fan Fests podem ter patrocínio local, e a de Belo Horizonte está orçada em R$ 12 milhões para 28 dias. Sua matéria no UOL (11/12): Copa barata, sem portal de transparência, com governo estimando de R$ 500 milhões a R$ 1 bilhão e a Fifa prometendo cerca de R$ 4 bilhões. Novo (UOL, 10/12): saiu a repescagem: Áustria x El Salvador, Haiti x Gana e Venezuela x África do Sul, em jogo único entre 23/2 e 6/3/2027; as três vagas entram no pote 4, e o Brasil pode pegar a vencedora dos dois primeiros duelos, mas não a de Venezuela x África do Sul, pela trava da Conmebol. Se cair uma vaga da repescagem no Grupo A, o Brasil só conhece a adversária em março. Novo (manchete do The Athletic, 10/12): Philippe Diallo, rival de Infantino, desistiu de vir ao sorteio no Rio [CONFIRMAR motivo]. Novo (ge, 9/12): a Fifa abre na segunda (14/12), às 10h, nova pré-venda de ingressos, para cartões Visa, até 21/12, às 6h. Novo (The Guardian, 9/12, resumo do RSS): a Fifa vai obrigar as federações a repassar às jogadoras ao menos 30% da premiação projetada de US$ 220 milhões; o acordo com a Fifpro é de princípio, antes do sorteio [CONFIRMAR anúncio oficial]. Novo (ge, 8/12): a Fifa diz que mais de 500 mil ingressos foram vendidos nas primeiras 24 horas e prevê nova alta depois do sorteio (Jill Ellis, diretora de futebol da Fifa); Formiga, Kaká, Rebeca Andrade e Jade Picon conduzem o sorteio, com shows de Ludmilla e Marina Sena, e o Brasil já está na posição A1. Novo (ge, 8/12): o governo do Rio declarou inválido o aditivo do Maracanã com a Fifa (US$ 200 mil por jogo) e propôs termo novo; a dupla Fla-Flu renegocia. A primeira fase de vendas abriu em 1/12, às 10h, e os pacotes dos jogos do Brasil esgotaram em 90 minutos; nova fase depois do Sorteio Final, em 11/12, no Museu de Arte Moderna do Rio. O Brasil estreia em 24/6 no Maracanã (CBF, 1/12).",
-      "valeAte": "2026-12-21T06:00:00-03:00",
-      "sinal": "\"copa do mundo feminina\" com 20 mil+ buscas, alta de 900%, puxada por \"sorteio da copa do mundo feminina 2027\" (Google Trends, Esportes, 7 dias, lido às 17h39 de 11/12). Trends 24h: \"copa do mundo feminina\" com 20 mil+ buscas (tendências da nuvem, 2/12); o ge noticiou 450 mil ingressos vendidos no primeiro dia.",
-      "redes": "Post de serviço: o que esgotou, quando abre a nova fase e onde o Brasil joga, com a pergunta \"você vai ao Maracanã na abertura?\".",
-      "uol": "Matéria de dinheiro, próximo passo da sua de 12/12: a conta que falta, dos estados e municípios, sede por sede (Fan Fest, envelopagem, reforma de CT e instalação provisória), e quem paga a do Maracanã.",
-      "fontes": [
-        {
-          "nome": "Sua matéria no UOL, 12/12 (R$ 710 milhões)",
-          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/copa-2027-tera-r-710-mi-do-governo-federal-mas-ainda-calcula-conta-final.ghtm"
-        },
-        {
-          "nome": "ge, 12/12 (Fifa)",
-          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/12/secretario-geral-da-fifa-diz-que-brasil-esta-bem-encaminhado-na-preparacao-para-a-copa-feminina.ghtml"
-        },
-        {
-          "nome": "ge, 11/12 (grupo do Brasil)",
-          "url": "https://ge.globo.com/futebol/copa-do-mundo-feminina/noticia/2026/12/11/brasil-e-cabeca-de-chave-do-grupo-a-da-copa-do-mundo-de-2027-veja-analise-dos-adversarios.ghtml"
-        },
-        {
-          "nome": "ge, 11/12 (caminho no mata-mata)",
-          "url": "https://ge.globo.com/futebol/copa-do-mundo-feminina/noticia/2026/12/11/copa-2027-sorteio-abre-caminho-para-brasil-encarar-espanha-nas-quartas-e-alemanha-nas-semis.ghtml"
-        },
-        {
-          "nome": "Sua matéria no UOL, 11/12 (Fifa libera acarajé)",
-          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/fifa-flexibiliza-regra-de-marketing-e-libera-acarajes-na-copa-feminina.ghtm"
-        },
-        {
-          "nome": "Sua matéria no UOL, 11/12",
-          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/copa-feminina-inicia-barata-e-sem-atritos-ao-contrario-do-mundial-2014.ghtm"
-        },
-        {
-          "nome": "UOL, 10/12 (repescagem)",
-          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/10/repescagem-define-confrontos-e-pode-influenciar-caminho-do-brasil-na-copa.ghtm"
-        },
-        {
-          "nome": "ge, 8/12",
-          "url": "https://ge.globo.com/futebol/copa-do-mundo-feminina/noticia/2026/12/08/diretora-da-fifa-preve-alta-na-venda-de-ingressos-apos-sorteio-da-copa-do-mundo-feminina-de-2027.ghtml"
-        },
-        {
-          "nome": "ge, 8/12 (Maracanã)",
-          "url": "https://ge.globo.com/futebol/noticia/2026/12/08/governo-considera-invalido-acordo-do-maracana-com-a-fifa-e-fla-flu-renegocia-para-copa-2027.ghtml"
-        },
-        {
-          "nome": "CBF, 1/12",
-          "url": "https://www.cbf.com.br/noticias"
-        }
-      ],
-      "inputPronto": "Pauta pra matéria no UOL: o governo federal projeta R$ 710 milhões para a Copa Feminina, mas falta somar estados e municípios. Me ajuda a estruturar o levantamento sede por sede e a disputa pelas instalações provisórias do Maracanã. Munição minha: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/copa-2027-tera-r-710-mi-do-governo-federal-mas-ainda-calcula-conta-final.ghtm"
+      "valeAte": "2026-12-31T23:59:00-03:00"
     },
     {
       "id": "anresf-ponte-denuncia-30-clubes",
@@ -5015,25 +5050,26 @@ window.VIRADA_CAMINHO = {
     {
       "dia": "Seg 14/12",
       "fatos": [
-        "Conmebol julga Jorginho por videoconferência, no caso do diurético; a decisão pode não sair no mesmo dia e até ficar para 2027 (ge, 4/12)",
+        "Conmebol ouve Jorginho em audiência virtual; o resultado não sai na hora (sua matéria no UOL, 14/12) e pode ficar para 2027 (ge, 4/12)",
         "Ferj: Departamento de Competições atende em plantão remoto de 14 a 18/12, das 10h às 18h; a federação está em recesso até 3/1 (Ferj, 11/12)",
         "CBF entra em recesso, e Rodrigo Caetano e Cícero Souza encerram o dia a dia (ge, 7/12); a saída dos dois foi confirmada em nota (CBF, 11/12); Sérgio Dimas fica e Juan negocia, com decisão até o Natal (ge, 12/12)",
-        "Fifa abre às 10h a pré-venda de ingressos da Copa Feminina para cartões Visa, até 21/12 (ge, 9/12)",
+        "Fifa abriu às 10h a pré-venda de ingressos da Copa Feminina para cartões Visa, com relatos de fila e erro (UOL, 14/12); vai até 21/12, às 6h",
         "Corinthians: perto do fim dos cinco dias que a Justiça deu para explicar dívidas, bans e receitas antecipadas (ge, 9/12) [CONFIRMAR contagem do prazo]",
         "CBF estuda inversão de mandos e pausas no calendário de 2027 para os clubes não ficarem sem estádio durante a Copa Feminina (ge, 11/12)",
         "Inter: começa a transição, com reunião entre Roberto Melo e Alessandro Barcellos (ge, 13/12)",
         "Inter: anúncios de Jair Ventura, Júlio Rondinelli e da permanência de Abel Braga são esperados para o início da semana (ge e ESPN, 13/12)",
         "Flamengo: Papa e quatro auxiliares são esperados no Rio para assinar, sem data divulgada (ge, 13/12) [CONFIRMAR dia]",
-        "Último dia de Boto: a ESPN (11/12) falou em domingo, 13/12; sua matéria de 3/12 diz 15/12 [CONFIRMAR]",
-        "Santos: resposta de Cuca sobre 2027 é esperada nesta semana; a ESPN relata reunião marcada com Ramón Díaz (ge e ESPN, 13/12) [CONFIRMAR dia]",
-        "Corinthians promete quitar o resto dos transfer bans nesta semana (UOL, 11/12); a lista da Fifa ainda mostrava oito punições na noite de 13/12"
+        "Boto se despediu do Ninho no sábado, e o Flamengo divide a função dele entre Barroca, Rodrigo Monteiro e Danilo (ge, 14/12)",
+        "Santos: Cuca tem reunião com a diretoria à tarde; a ESPN aponta saída, e PVC, no UOL, vê tendência de permanência (14/12)",
+        "Corinthians promete quitar o resto dos transfer bans nesta semana (UOL, 11/12); a lista da Fifa ainda mostrava oito punições na noite de 13/12",
+        "Universidad Católica x Everton, no Chile, vale vaga na Pré-Libertadores (UOL, 14/12)"
       ],
       "foco": "Julgamento de Jorginho de manhã e apuração do choque entre Carioca e Supercopa"
     },
     {
       "dia": "Ter 15/12",
       "fatos": [
-        "Último dia de José Boto no Flamengo, em transição (sua matéria no UOL, 3/12)",
+        "Fim da transição de José Boto no Flamengo (sua matéria no UOL, 3/12); ele já se despediu do Ninho (ge, 14/12)",
         "Semana do Conselho da Fifa em Doha (The Guardian, 11/12), previsto para 16/12 [CONFIRMAR dia]",
         "Dia seguinte ao julgamento de Jorginho na Conmebol; a decisão pode ficar para 2027 (ge, 4/12)",
         "Supercopa Sub-17: Corinthians x Athletico, às 20h, na Neo Química Arena (CBF, 7/12)",
@@ -5058,7 +5094,7 @@ window.VIRADA_CAMINHO = {
         "Fair play: a Anresf analisa a denúncia de 47 clubes contra a Ponte Preta, protocolada em 10/12, e vai comunicar CBF, Conmebol e Fifa; a Ponte tem prazo para se manifestar [CONFIRMAR prazo] (ge, 11/12)",
         "Conmebol sorteia a fase preliminar da Libertadores 2027, às 12h, em Luque, com Athletico e Santos entrando na segunda fase (UOL, 10/12)",
         "Libertadores 2027: com a vaga do River Plate, o Grêmio deve perder o posto de cabeça de chave na fase de grupos, segundo projeções (UOL, 13/12)",
-        "Libertadores 2027: com o River Plate, todos os cabeças de chave estão definidos e restam três vagas abertas (ESPN, 12/12)",
+        "Libertadores 2027: 45 dos 47 participantes definidos; faltam uma vaga do Chile e uma da Colômbia (UOL, 14/12)",
         "Véspera do Conselho Técnico da Série A, na CBF: última chance de publicar a prévia"
       ],
       "foco": "Sorteio da Pré-Libertadores e prévia do Conselho Técnico"
@@ -5099,20 +5135,21 @@ window.VIRADA_CAMINHO = {
       "dia": "Seg 21/12",
       "fatos": [
         "Fecha às 6h a pré-venda de ingressos da Copa Feminina para cartões Visa (ge, 9/12)",
+        "Às 10h, a Fifa abre a venda de ingressos da Copa Feminina para todos os torcedores, até 23/3/2027 (ge, 14/12)",
         "Corinthians a dez dias do prazo da Fifa (31/12) para quitar os transfer bans e evitar a perda de seis pontos (UOL, 11/12)",
         "Última semana antes do Natal para a decisão sobre Juan na CBF (ge, 12/12)",
         "Flamengo a duas semanas da reapresentação, em 4/1, já com Papa (ge, 12/12)"
       ],
-      "foco": "Desdobramentos do Jogo Solidário e o prazo do Corinthians"
+      "foco": "Venda aberta de ingressos da Copa Feminina e o prazo do Corinthians"
     }
   ]
 };
 </script>
 <script>/* Transfer bans da Fifa para clubes brasileiros. Gerado por meu-sistema/fifa-transfer-ban.py; não edite à mão. */
 window.VIRADA_BANS = {
- "lidoEm": "2026-12-13T22:34",
+ "lidoEm": "2026-12-14T11:40",
  "fonte": "https://knowledge.fifa.com/registration-bans",
- "totalMundo": 1445,
+ "totalMundo": 1443,
  "totalBrasil": 37,
  "clubes": [
   {
@@ -5736,7 +5773,7 @@ window.VIRADA_PEDIDOS = {
  * sugeridos (opcional): [{ quando, evento, local, porque, fonte, url }] eventos abertos à imprensa que o radar achou.
  * Proibido travessão. Fato sem fonte leva [CONFIRMAR]. */
 window.VIRADA_AGENDA = {
-  "atualizadoEm": "2026-12-13T22:48:07-03:00",
+  "atualizadoEm": "2026-12-14T11:52:04-03:00",
   "eventos": [
     {
       "id": "conselho-tecnico-serie-a-2027",
@@ -5796,6 +5833,14 @@ window.VIRADA_AGENDA = {
         {
           "para": "Samir Xaud",
           "pergunta": "Juan fica na seleção? Quem assume as funções de Rodrigo Caetano e Cícero Souza?"
+        },
+        {
+          "para": "Presidente do Flamengo, Bap",
+          "pergunta": "Sem diretor executivo, quem dá a palavra final numa contratação? Danilo vai opinar sobre colegas enquanto jogar?"
+        },
+        {
+          "para": "Dirigentes de Fluminense e Corinthians [CONFIRMAR presença]",
+          "pergunta": "Quanto o clube perde sem as bets em 2027, e quem pode ser vendido para fechar a conta?"
         }
       ],
       "curtoPrazo": [
@@ -5808,6 +5853,11 @@ window.VIRADA_AGENDA = {
           "titulo": "O regulamento publicado contra o que foi aprovado",
           "porque": "Comparar o texto final do regulamento específico com o que os clubes votaram na reunião.",
           "quando": "Quando a CBF publicar [CONFIRMAR data]"
+        },
+        {
+          "titulo": "O buraco das bets, clube a clube",
+          "porque": "Corinthians prevê R$ 69 milhões a menos em patrocínios (UOL, 14/12), e o Fluminense estima perder R$ 86 milhões por ano (ESPN, 14/12). A reunião junta os clubes no mesmo lugar.",
+          "quando": "Até 18/12"
         }
       ],
       "medioPrazo": [
@@ -5846,6 +5896,18 @@ window.VIRADA_AGENDA = {
         {
           "nome": "UOL, 25/11 (Bap e os rebaixados)",
           "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/25/flamengo-bap-reducao-rebaixados-brasileiro.ghtm"
+        },
+        {
+          "nome": "ge, 14/12 (estrutura do Flamengo)",
+          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/flamengo-define-nova-estrutura-do-futebol-para-2027-e-planeja-danilo-em-transicao-para-futuro-dirigente.ghtml"
+        },
+        {
+          "nome": "UOL, 14/12 (orçamento do Corinthians)",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/corinthians-preve-perder-r-69-mi-em-patrocinios-apos-saida-das-bets.ghtm"
+        },
+        {
+          "nome": "ESPN, 14/12 (Fluminense)",
+          "url": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17639931/fluminense-sem-busca-reforcos-martinelli-tres-ativos-mercado-precos-definidos"
         }
       ],
       "inputPronto": "Vou cobrir o Conselho Técnico da Série A de 2027, sexta, 18/12, às 11h, na sede da CBF. Me ajuda a montar o roteiro: o que pode ser votado no regulamento, o que valia em 2026, perguntas para Samir Xaud e para os presidentes dos clubes, um post para o X na hora e a estrutura da matéria no UOL. Já decidido pelos clubes: fim do limite de partidas para transferência e teto de oito estrangeiros por jogo em 2027 (UOL, 8/12). Em aberto: rebaixados e gramado sintético [CONFIRMAR]. Marque [CONFIRMAR] no que não tiver fonte. Fontes: https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/08/clubes-abrem-mercado-diante-de-crise-fair-play-e-nova-regra-para-gringos.ghtm , https://www.correiodamanha.com.br/esporte/esportes/2026/11/amp/336353-cbf-define-e-aprova-mudancas-drasticas-para-o-futebol-brasileiro-a-partir-de-2027.html e https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/25/flamengo-bap-reducao-rebaixados-brasileiro.ghtm"
@@ -5857,7 +5919,7 @@ window.VIRADA_AGENDA = {
       "quando": "Domingo, 20/12, a partir das 13h (jogo às 16h)",
       "local": "Instituto Philippe Coutinho, Estrada dos Bandeirantes, 8042, Camorim, Jacarepaguá, Rio",
       "evento": "1º Jogo Solidário do Instituto Philippe Coutinho",
-      "contexto": "Partida de futsal com renda para o projeto social, que atende cerca de 350 crianças (site do Instituto, 10/12). Jogadores confirmados no Instagram do Instituto até 13/12: Neymar, Gabigol, Vegetti, Lucas Piton, Tchê Tchê, Allan, Fábio (ex-Manchester United) e Souza. O site cita ainda Rodinei e Arthur, do Santos, que não apareceram nos posts de confirmados [CONFIRMAR]. Influenciadores no Instagram: Lucas Tylty, Negrete, Léo Macaé, El Barba, Gol do Rayo, Rennan Bragança e Vitor ZZ. O Instituto avisa que ainda vai anunciar nomes. Horário: o site diz abertura às 13h e jogo às 16h; o Correio da Manhã publicou jogo às 13h. Acesso da imprensa e zona mista: [CONFIRMAR com o Instituto]. Novo (ge e ESPN, 13/12): o Santos espera nesta semana a resposta de Cuca e monitora Renato Gaúcho, Fernando Diniz e Dorival Júnior; a ESPN diz que há reunião marcada com Ramón Díaz.",
+      "contexto": "Partida de futsal com renda para o projeto social, que atende cerca de 350 crianças (site do Instituto, 10/12). Jogadores confirmados no Instagram do Instituto até 13/12: Neymar, Gabigol, Vegetti, Lucas Piton, Tchê Tchê, Allan, Fábio (ex-Manchester United) e Souza. O site cita ainda Rodinei e Arthur, do Santos, que não apareceram nos posts de confirmados [CONFIRMAR]. Influenciadores no Instagram: Lucas Tylty, Negrete, Léo Macaé, El Barba, Gol do Rayo, Rennan Bragança e Vitor ZZ. O Instituto avisa que ainda vai anunciar nomes. Horário: o site diz abertura às 13h e jogo às 16h; o Correio da Manhã publicou jogo às 13h. Acesso da imprensa e zona mista: [CONFIRMAR com o Instituto]. Novo (14/12): Cuca tem reunião com a diretoria do Santos nesta tarde. A ESPN apurou que o clube já se prepara para 2027 sem ele e avalia Renato Gaúcho, Dorival Júnior e a dupla Ramón e Emiliano Díaz; PVC, no UOL, escreve que a tendência é de permanência.",
       "noEvento": [
         {
           "ideia": "O Santos de 2027 na mesma quadra: Neymar, Coutinho e Gabigol têm o futuro em aberto no clube. Buscar a fala de cada um.",
@@ -5949,6 +6011,14 @@ window.VIRADA_AGENDA = {
         {
           "nome": "ge, 13/12 (técnico do Santos)",
           "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/13/santos-aguarda-decisao-de-cuca-e-tem-tres-tecnicos-na-mira.ghtml"
+        },
+        {
+          "nome": "ESPN, 14/12 (Cuca de saída)",
+          "url": "https://www.espn.com.br/futebol/santos/artigo/_/id/17639813/desgaste-chateacao-criticas-motivos-fazem-cuca-querer-descansar-colocar-santos-libertadores"
+        },
+        {
+          "nome": "PVC, UOL, 14/12 (Cuca pode ficar)",
+          "url": "https://www.uol.com.br/esporte/colunas/pvc/2026/12/14/santos-confia-em-permanencia-de-cuca-e-decisao-deve-acontecer-nesta-segunda.htm"
         }
       ],
       "inputPronto": "Vou cobrir o 1º Jogo Solidário do Instituto Philippe Coutinho, domingo, 20/12, em Jacarepaguá, a partir das 13h, com jogo às 16h. Me ajuda a montar o roteiro: perguntas curtas para Coutinho, Neymar e Gabigol sobre o futuro no Santos, um Reel com a fala do Coutinho, um post para o X na hora e a estrutura da matéria no UOL. Marque [CONFIRMAR] no que não tiver fonte. Fontes: https://institutophilippecoutinho.com/philippe-coutinho-e-aine-coutnho-convidam-empresas-a-apoiarem-o-primeiro-jogo-solidario-do-iphc-dia-20-de-dezembro-renda-sera-destinada-ao-projeto-social/ , https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/13/divida-bilionaria-renovacoes-e-mais-veja-os-principais-desafios-de-marcelo-teixeira-reeleito-no-santos.ghtml , https://www.espn.com.br/futebol/santos/artigo/_/id/17630358/marcelo-teixeira-reeleito-presidente-santos-deve-seguir-neymar-pai-como-braco-direito-nova-gestao , https://jornaldaorla.com.br/noticias/coutinho-quer-seguir-no-santos-e-aponta-motivo-que-pode-pesar-na-decisao/"
