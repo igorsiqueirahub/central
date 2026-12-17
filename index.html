@@ -6393,6 +6393,7 @@ window.VIRADA_CAMINHO = {
       "dia": "Sex 18/12",
       "fatos": [
         "Conselho Técnico da Série A de 2027, às 11h, na sede da CBF, na Barra da Tijuca: está na sua agenda presencial [CONFIRMAR pauta e acesso]",
+        "Julgamento de Jefté, do Palmeiras, por doping no TJD-AD, às 12h30: está na sua agenda, à distância (informação sua)",
         "A reunião acontece quatro dias depois da publicação do regulamento, que mantém quatro rebaixados (art. 8º) e libera gramado sintético (art. 24); confirmar o que sobrou para votar [CONFIRMAR]",
         "Último dia do plantão da Ferj antes das festas; volta de 28 a 30/12 (Ferj, 11/12)",
         "Corinthians espera a Fifa retirar os bans pagos; em 16/12, o clube estimou até três dias (ge, 16/12)",
@@ -7070,7 +7071,7 @@ window.VIRADA_PEDIDOS = {
  * sugeridos (opcional): [{ quando, evento, local, porque, fonte, url }] eventos abertos à imprensa que o radar achou.
  * Proibido travessão. Fato sem fonte leva [CONFIRMAR]. */
 window.VIRADA_AGENDA = {
-  "atualizadoEm": "2026-12-16T19:20:00-03:00",
+  "atualizadoEm": "2026-12-16T23:10:55-03:00",
   "eventos": [
     {
       "id": "convocacao-sub20-sul-americano",
@@ -7446,6 +7447,89 @@ window.VIRADA_AGENDA = {
         }
       ],
       "inputPronto": "Vou cobrir o Conselho Técnico da Série A de 2027, sexta, 18/12, às 11h, na sede da CBF. O regulamento já foi publicado em 14/12. Me ajuda a montar o roteiro: perguntas sobre o art. 36, que faz o clube renunciar à Justiça comum contra a Anresf, sobre as listas de 30 e 20 atletas e sobre o limite de estrangeiros, que não está nesse texto; um post para o X na hora e a estrutura da matéria no UOL. Marque [CONFIRMAR] no que não tiver fonte. Fontes: https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/REC_Brasileiro_Serie_A_2027_bf53ea2cb5.pdf , https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/REC_Brasileiro_SA_rie_A_2026_v15_12_2025_final_02692c1077.pdf e https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/em-novo-regulamento-cbf-resolve-duvida-que-mexeu-com-briga-contra-o-z4.ghtm"
+    },
+    {
+      "id": "julgamento-jefte-tjdad",
+      "modo": "distância",
+      "inicio": "2026-12-18T12:30:00-03:00",
+      "valeAte": "2026-12-18T23:59:00-03:00",
+      "quando": "Sexta, 18/12, às 12h30",
+      "local": "TJD-AD, você acompanha à distância [CONFIRMAR formato da sessão]",
+      "evento": "Julgamento de Jefté, do Palmeiras, por doping",
+      "contexto": "Data e hora informadas por você; não achei publicação com essa data até a noite de 16/12. Atenção: começa uma hora e meia depois do Conselho Técnico (11h), que você cobre na CBF. Jefté testou positivo para furosemida, um diurético, em exame fora de competição no início de agosto. O Palmeiras divulgou o caso em 8/10: o lateral diz que o uso foi involuntário, fora do clube e sem conhecimento do Núcleo de Saúde, e aceitou a suspensão provisória (Nosso Palestra, 8/10). Em 9/10, ele disse que nunca trapaceou (Jogada10, no Terra). Ele se recuperava de lesão no joelho e foi tratar fora do clube (ESPN, 9/10). Dois dias antes do julgamento, Jorginho pegou quatro meses na Conmebol, também por diurético (sua matéria no UOL, 16/12). São tribunais diferentes.",
+      "noEvento": [
+        {
+          "ideia": "O resultado na hora: pena ou absolvição, placar dos votos e a data em que ele pode voltar.",
+          "onde": "Redes e UOL",
+          "formato": "Post no X e matéria no UOL"
+        },
+        {
+          "ideia": "Jefté e Jorginho: dois casos de diurético na mesma semana, em tribunais diferentes. O que muda no rito, na prova e na pena.",
+          "onde": "Redes e UOL",
+          "formato": "Reel falando pra câmera e matéria"
+        }
+      ],
+      "perguntas": [
+        {
+          "para": "Defesa de Jefté [CONFIRMAR quem é]",
+          "pergunta": "Como a furosemida entrou no corpo dele? Que prova vocês levaram?"
+        },
+        {
+          "para": "Defesa de Jefté [CONFIRMAR quem é]",
+          "pergunta": "A defesa vai usar a pena de quatro meses do Jorginho e a orientação da Fifa como argumento?"
+        },
+        {
+          "para": "TJD-AD",
+          "pergunta": "O resultado sai no mesmo dia? O tempo de suspensão provisória é descontado da pena, e a partir de que data?"
+        },
+        {
+          "para": "ABCD",
+          "pergunta": "Que pena a acusação pediu? Se ela for menor, a ABCD recorre ao Pleno?"
+        },
+        {
+          "para": "Palmeiras",
+          "pergunta": "O clube pagou salário durante a suspensão? O contrato segue até o fim ou depende do resultado?"
+        }
+      ],
+      "curtoPrazo": [
+        {
+          "titulo": "A data do julgamento de Jefté",
+          "porque": "Não achei a data publicada. Se você confirmar com uma segunda fonte, dá para noticiar antes de sexta.",
+          "quando": "17/12"
+        },
+        {
+          "titulo": "Quanto o TJD-AD costuma dar por furosemida",
+          "porque": "A busca aponta decisões no futebol de 8 meses (acórdão 13/2021) e 12 meses (acórdão 105/2018), mas não consegui abrir os documentos [CONFIRMAR com o TJD-AD].",
+          "quando": "Antes de sexta"
+        }
+      ],
+      "medioPrazo": [
+        {
+          "titulo": "O recurso no Pleno do TJD-AD",
+          "porque": "Acompanhar se a ABCD ou a defesa recorre e se a pena muda na segunda instância.",
+          "quando": "Primeiro trimestre de 2027"
+        }
+      ],
+      "levar": "Combinar antes com a defesa, o Palmeiras e o TJD-AD quem te avisa do resultado, porque você estará na CBF. Deixar pronto o texto com as duas hipóteses, pena e absolvição.",
+      "fontes": [
+        {
+          "nome": "Nosso Palestra, 8/10 (caso e furosemida)",
+          "url": "https://nossopalestra.com.br/noticias/palmeiras-entenda-o-que-e-a-furosemida-substancia-detectada-em-exame-antidoping-de-jefte/"
+        },
+        {
+          "nome": "Jogada10, no Terra, 9/10 (defesa de Jefté)",
+          "url": "https://www.terra.com.br/esportes/palmeiras/flagrado-no-antidoping-jefte-se-defende-nunca-trapaceei,6691aaf8c4bc77705776ee9c98cee911gggsn0r4.html"
+        },
+        {
+          "nome": "ESPN, 9/10 (manchete: aguarda julgamento)",
+          "url": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17359189/afastado-palmeiras-jefte-aguarda-julgamento-doping-continuara-tratamento-joelho-fora-clube"
+        },
+        {
+          "nome": "Sua matéria no UOL, 16/12 (Jorginho)",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/16/jorginho-do-flamengo-pega-quatro-meses-de-suspensao-em-caso-de-doping.ghtm"
+        }
+      ],
+      "inputPronto": "Vou acompanhar à distância o julgamento de Jefté, do Palmeiras, no TJD-AD, sexta, 18/12, às 12h30, enquanto cubro o Conselho Técnico na CBF. Me ajuda a deixar pronto: a matéria do UOL em duas versões, com pena e com absolvição, um post para o X de cada uma e um quadro comparando com o caso Jorginho. Marque [CONFIRMAR] no que não tiver fonte. Fontes: https://nossopalestra.com.br/noticias/palmeiras-entenda-o-que-e-a-furosemida-substancia-detectada-em-exame-antidoping-de-jefte/ , https://www.terra.com.br/esportes/palmeiras/flagrado-no-antidoping-jefte-se-defende-nunca-trapaceei,6691aaf8c4bc77705776ee9c98cee911gggsn0r4.html e https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/16/jorginho-do-flamengo-pega-quatro-meses-de-suspensao-em-caso-de-doping.ghtm"
     },
     {
       "id": "jogo-solidario-coutinho",
